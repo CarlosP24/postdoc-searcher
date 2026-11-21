@@ -60,52 +60,9 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": "open",
   "notified_on": "2026-11-10"
- },
- {
-  "id": "95907d1c1d0d",
-  "kind": "position",
-  "title": "Postdoc position in quantum matter theory with specialization in unconventional superconductivity",
-  "institution": "Uppsala University, Department of Physics and Astronomy",
-  "country": "Sweden",
-  "location": "Uppsala",
-  "pi": "Annica Black-Schaffer",
-  "matched_pis": [
-   "Annica Black-Schaffer"
-  ],
-  "pi_notes": {
-   "Annica Black-Schaffer": "★ PI of this offer"
-  },
-  "topics": [
-   "Theoretical & computational condensed matter (broad)",
-   "Topological superconductivity & Majorana modes"
-  ],
-  "relevance": 88,
-  "relevance_reason": "This is a funded theory post with a PI on your list, working on superconductivity and topological matter, but the deadline is only days away and your PhD isn't due until March 2027.",
-  "summary": "Two-year, full-time postdoc (possible one-year extension) in Annica Black-Schaffer's Quantum Matter Theory program, combining numerical simulations and analytical work on unconventional superconductivity and quantum geometry. Starts 1 May 2027 or as agreed; salary not stated. Prior postdoc experience and mixed analytical/numerical skills are advantageous. Apply via uu.varbi.com (job ID 978180, ref. UFV-PA 2026/3056) with CV, publication list, research statement and answers to application questions by 20 November 2026.",
-  "eligibility": "PhD in physics or closely related subject obtained by start of employment and no more than three years before the deadline (extendable for parental/sick leave); strong background in unconventional superconductivity and quantum geometry; fluent English.",
-  "duration": "2 years (possible 1-year extension)",
-  "salary": null,
-  "start_date": "2027-05-01",
-  "call_opens": "2026-10-22",
-  "deadline": "2026-11-20",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "open",
-  "url": "https://jobrxiv.org/job/postdoc-position-in-quantum-matter-theory-with-specialization-in-unconventional-superconductivity/",
-  "sources": [
-   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-   "Web search (topic: Quantum transport in mesoscopic systems)",
-   "Web search (topic: Theoretical & computational condensed matter (broad))"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-07",
-  "last_seen": "2026-11-14",
-  "notified_status": "open",
-  "notified_on": "2026-11-07"
  },
  {
   "id": "af9f4467c894",
@@ -512,7 +469,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -547,7 +504,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -581,7 +538,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -619,7 +576,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -662,7 +619,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -854,21 +811,24 @@
   "location": "Berlin",
   "pi": "Piet Brouwer",
   "matched_pis": [
+   "Felix von Oppen",
    "Piet Brouwer"
   ],
   "pi_notes": {
-   "Piet Brouwer": "★ PI of this offer"
+   "Piet Brouwer": "★ PI of this offer",
+   "Felix von Oppen": "★ PI of this offer"
   },
   "topics": [
+   "Hybrid semiconductor–superconductor nanostructures",
    "Quantum transport in mesoscopic systems",
    "Theoretical & computational condensed matter (broad)",
    "Topological superconductivity & Majorana modes"
   ],
   "relevance": 75,
   "relevance_reason": "An open-all-year independent fellowship you could hold in a listed PI's group once your PhD is done, though a full proposal and the host's agreement are required.",
-  "summary": "This individual postdoctoral fellowship from the Humboldt Foundation lets you carry out your own project with a host in Germany, here Piet Brouwer at FU Berlin. Applications are accepted at any time. You need the completed PhD, a research proposal agreed with the host, and expert reports. I did not check this page during this search, so confirm the current conditions on the Foundation's site.",
+  "summary": "An independent postdoctoral fellowship with a rolling application deadline, held at a German host institution, which here could be von Oppen's group. You apply directly to the Humboldt Foundation with a research proposal and the host's agreement. FU Berlin also runs a seed fund to help applicants prepare Humboldt Fellowship applications. Check the current monthly rate and conditions on the Humboldt Foundation website.",
   "eligibility": "Open to researchers who are not German nationals and have completed a doctorate. Carlos could apply only after defending his PhD (expected March 2027). The host must confirm support.",
-  "duration": null,
+  "duration": "6-24 months",
   "salary": null,
   "start_date": null,
   "call_opens": null,
@@ -879,11 +839,12 @@
   "status": "rolling",
   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
   "sources": [
+   "Web search (pi: Felix von Oppen)",
    "Web search (pi: Piet Brouwer)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-11-21",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -955,7 +916,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -1032,7 +993,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -1097,7 +1058,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1162,7 +1123,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1227,7 +1188,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1286,6 +1247,7 @@
   "pi": "Karsten Flensberg",
   "matched_pis": [
    "Bernard van Heck",
+   "Felix von Oppen",
    "Karsten Flensberg",
    "Martin Leijnse",
    "Piet Brouwer"
@@ -1294,7 +1256,8 @@
    "Karsten Flensberg": "★ PI of this offer",
    "Piet Brouwer": "★ PI of this offer",
    "Martin Leijnse": "★ PI of this offer",
-   "Bernard van Heck": "★ PI of this offer"
+   "Bernard van Heck": "★ PI of this offer",
+   "Felix von Oppen": "★ PI of this offer"
   },
   "topics": [
    "Hybrid semiconductor–superconductor nanostructures",
@@ -1320,13 +1283,14 @@
   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
   "sources": [
    "Web search (pi: Bernard van Heck)",
+   "Web search (pi: Felix von Oppen)",
    "Web search (pi: Karsten Flensberg)",
    "Web search (pi: Martin Leijnse)",
    "Web search (pi: Piet Brouwer)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-19",
+  "last_seen": "2026-11-21",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1410,7 +1374,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1479,23 +1443,26 @@
   "matched_pis": [
    "Anton Akhmerov",
    "Felix von Oppen",
+   "Michele Burrello",
    "Piet Brouwer"
   ],
   "pi_notes": {
    "Felix von Oppen": "★ PI of this offer",
    "Anton Akhmerov": "★ PI of this offer",
-   "Piet Brouwer": "★ PI of this offer"
+   "Piet Brouwer": "★ PI of this offer",
+   "Michele Burrello": "★ PI of this offer"
   },
   "topics": [
    "Hybrid semiconductor–superconductor nanostructures",
    "Non-Hermitian physics & open quantum systems",
    "Quantum transport in mesoscopic systems",
    "Theoretical & computational condensed matter (broad)",
+   "Theory of quantum devices & qubits",
    "Topological superconductivity & Majorana modes"
   ],
   "relevance": 85,
   "relevance_reason": "This is a well-funded independent fellowship in the group of a PI you listed, and the group's work on Majoranas, hybrid devices, quantum transport and Kwant fits your research closely. It is not a funded position, though, and the call has not opened yet.",
-  "summary": "This is an EU-funded individual fellowship (HORIZON-MSCA-2027-PF-01) that you write together with a host supervisor. The call is expected to open on 7 April 2027 and close on 8 September 2027, but both dates are still provisional. The Quantum Tinkerer 'Work with us' page says there are no open positions right now. It also says researchers with their own fellowship can email Anton Akhmerov (contact@antonakhmerov.org) or Michael Wimmer with a CV and a short statement of research interests. The fellowship covers the researcher's living, mobility and family allowances plus research costs, at standard MSCA rates.",
+  "summary": "This is an individual Horizon Europe fellowship that a postdoc writes together with a host supervisor. The provisional call dates are 7 April 2027 to 8 September 2027, and the EC lists them as indicative. Michele Burrello's condensed matter theory group at NBI, which works on topological phases, anyons and Majorana box qubits, would be a natural host. The NBI setting also offers strong experimental links through the Center for Quantum Devices. The fellowship covers a living allowance, a mobility allowance and research costs at standard MSCA rates, and the proposal is submitted through the EU Funding & Tenders Portal.",
   "eligibility": "Must hold a PhD by the call deadline and have at most 8 years of research experience since the PhD. Standard mobility rule: no more than 12 months of residence in Germany in the 36 months before the deadline. Open to any nationality.",
   "duration": "12-24 months (European Fellowship)",
   "salary": null,
@@ -1510,11 +1477,12 @@
   "sources": [
    "Web search (pi: Anton Akhmerov)",
    "Web search (pi: Felix von Oppen)",
+   "Web search (pi: Michele Burrello)",
    "Web search (pi: Piet Brouwer)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-08",
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-11-21",
   "notified_status": "upcoming",
   "notified_on": "2026-11-08"
  },
@@ -1591,7 +1559,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -1625,7 +1593,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -1660,7 +1628,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -1695,7 +1663,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -1729,7 +1697,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -1748,25 +1716,25 @@
   "topics": [],
   "relevance": 20,
   "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-  "summary": "The Junior Leader Incoming 2027 call opened on 1 July 2026 and closed on 23 September 2026 at 14:00 Spanish time. The foundation's Spanish page now marks it 'Cerrada' (closed). Shortlisting is due 12 January 2027, interviews 16–17 February 2027 and results 10 March 2027. Fellows start between 1 May and 31 December 2027. Dates for the next call (Incoming 2028) have not been announced. Based on past cycles, it should open around July 2027 and close in late September or early October 2027. The fellowship lasts up to 3 years and is worth up to €320,100 in total. That covers employment costs of up to €64,000 a year (minimum gross salary €47,000 a year) and €38,500 a year for research costs, plus family and mobility allowances. Carlos is NOT currently eligible, for two reasons. (1) His PhD is expected in March 2027, but the PhD must be at least 2 years old at the deadline, so the earliest call he could apply to is the one with a deadline around September 2029. (2) He has lived in Spain all his life, so he fails the Incoming mobility rule for Spanish hosts: no more than 12 months of residence or main activity in Spain in the 3 years before the deadline. He could become eligible for a Spanish host, such as a Severo Ochoa or María de Maeztu centre, after about 2 or more years of postdoc work abroad. Alternatively, he could apply to a host in Portugal, because the mobility rule there is about time spent in Portugal, which he would meet once the PhD-age rule is satisfied. The sister 'Retaining' modality requires at least 12 months in Spain plus at least 6 months of research abroad, and has the same rule that the PhD must be 2–7 years old.",
-  "eligibility": "Any nationality. PhD obtained 2–7 years before the call deadline; for the 2027 call that meant between 23 September 2019 and 23 September 2024, with extensions in specific cases. Incoming mobility rule: no more than 12 months of residence or main activity in Spain in the 3 years before the deadline if the host is in Spain; the same rule applies to Portugal for Portuguese hosts. The project must be in a STEM field at an eligible accredited university or research centre in Spain or Portugal.",
-  "duration": "Up to 3 years",
-  "salary": "Up to €320,100 in total (2027 call). Employment costs up to €64,000 a year, with a minimum gross salary of €47,000 a year. Research costs of €38,500 a year, covering consumables, equipment, travel, conferences and staff. Family allowance of €1,200 a year per dependent child. Mobility allowance of €5,400 for researchers who relocate. These figures come from the 2027 call (20 fellowships per modality).",
+  "summary": "The 2027 Incoming call is closed. It ran from about 20 July 2026 to 23 September 2026 (14:00 CEST). Its timeline: interview shortlist on 12 January 2027, online interviews on 24–25 February 2027, results on 10 March 2027, and fellowships starting between May and December 2027. The 2028 call has not been announced. Based on earlier cycles (the 2026 call closed on 25 September 2025 and the 2027 call on 23 September 2026), it should open around mid-July 2027 and close in late September 2027; these dates are estimates. Carlos is NOT eligible for the next call, for two reasons. First, his PhD is expected in March 2027, but the PhD must have been awarded 2–7 years before the deadline. Second, as a Spanish researcher who has lived in Spain the whole time, he fails the Incoming mobility rule (no more than 12 months of residence or main activity in Spain in the 3 years before the deadline). He could become eligible around the call closing in about September 2029 (2030 call), but only if he spends roughly 2 of the 3 years before that deadline abroad, for example in a postdoc in Copenhagen or Germany starting in 2027. If he stays in Spain, the sister 'Junior Leader – Retaining' call is the relevant one. It also needs a PhD 2–7 years old, plus at least 6 months of international stays.",
+  "eligibility": "Any nationality; research in STEM fields. The PhD must be awarded 2–7 years before the call deadline. For the 2027 call that meant a defence date between 23 September 2019 and 23 September 2024; extensions apply for parental leave, long-term illness or military service. Mobility rule: no more than 12 months of residence or main activity in Spain in the 3 years before the deadline. Hosts must be accredited research centres or units in Spain or Portugal, such as Severo Ochoa or María de Maeztu units, or highly rated Portuguese units. The host signs a Letter of Expression of Interest and a host researcher or group supports the application; institutions often run internal expression-of-interest calls in July–August. Carlos is currently ineligible because his PhD is too recent and he fails the mobility rule.",
+  "duration": "3 years",
+  "salary": "A full employment contract with a host-paid salary of at least €47,000 gross per year (2027 call guidance). Research budget of up to €115,500 over 3 years (€38,500 per year). €1,200 per year for each dependent child and a one-off relocation allowance of €5,400 where applicable. The average total cost per fellowship in the 2026 call was about €320,100. Optional teaching up to 100 hours per year, a secondment of up to 6 months, and a training programme. 20 Incoming fellowships were offered in the 2027 call.",
   "start_date": null,
   "call_opens": "2027-07",
   "deadline": "2027-09",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-11-06T13:10:05+00:00",
+  "dates_checked": "2026-11-21T13:39:53+00:00",
   "status": "upcoming",
-  "url": "https://fundacionlacaixa.org/es/becas-posdoctorado-junior-leader-convocatoria-incoming",
+  "url": "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-incoming-call",
   "sources": [
    "fellowship catalog",
    "web check"
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -1803,7 +1771,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
  },
@@ -2075,9 +2043,52 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-21",
   "notified_status": null,
   "notified_on": null
+ },
+ {
+  "id": "95907d1c1d0d",
+  "kind": "position",
+  "title": "Postdoc position in quantum matter theory with specialization in unconventional superconductivity",
+  "institution": "Uppsala University, Department of Physics and Astronomy",
+  "country": "Sweden",
+  "location": "Uppsala",
+  "pi": "Annica Black-Schaffer",
+  "matched_pis": [
+   "Annica Black-Schaffer"
+  ],
+  "pi_notes": {
+   "Annica Black-Schaffer": "★ PI of this offer"
+  },
+  "topics": [
+   "Theoretical & computational condensed matter (broad)",
+   "Topological superconductivity & Majorana modes"
+  ],
+  "relevance": 88,
+  "relevance_reason": "This is a funded theory post with a PI on your list, working on superconductivity and topological matter, but the deadline is only days away and your PhD isn't due until March 2027.",
+  "summary": "Two-year, full-time postdoc (possible one-year extension) in Annica Black-Schaffer's Quantum Matter Theory program, combining numerical simulations and analytical work on unconventional superconductivity and quantum geometry. Starts 1 May 2027 or as agreed; salary not stated. Prior postdoc experience and mixed analytical/numerical skills are advantageous. Apply via uu.varbi.com (job ID 978180, ref. UFV-PA 2026/3056) with CV, publication list, research statement and answers to application questions by 20 November 2026.",
+  "eligibility": "PhD in physics or closely related subject obtained by start of employment and no more than three years before the deadline (extendable for parental/sick leave); strong background in unconventional superconductivity and quantum geometry; fluent English.",
+  "duration": "2 years (possible 1-year extension)",
+  "salary": null,
+  "start_date": "2027-05-01",
+  "call_opens": "2026-10-22",
+  "deadline": "2026-11-20",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://jobrxiv.org/job/postdoc-position-in-quantum-matter-theory-with-specialization-in-unconventional-superconductivity/",
+  "sources": [
+   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
+   "Web search (topic: Quantum transport in mesoscopic systems)",
+   "Web search (topic: Theoretical & computational condensed matter (broad))"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-11-14",
+  "notified_status": "open",
+  "notified_on": "2026-11-07"
  },
  {
   "id": "53db7a097f28",
