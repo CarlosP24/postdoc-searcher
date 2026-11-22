@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-11-21T13:39:53+00:00",
+ "generated_at": "2026-11-22T13:31:59+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,52 +64,9 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": "open",
    "notified_on": "2026-11-10"
-  },
-  {
-   "id": "95907d1c1d0d",
-   "kind": "position",
-   "title": "Postdoc position in quantum matter theory with specialization in unconventional superconductivity",
-   "institution": "Uppsala University, Department of Physics and Astronomy",
-   "country": "Sweden",
-   "location": "Uppsala",
-   "pi": "Annica Black-Schaffer",
-   "matched_pis": [
-    "Annica Black-Schaffer"
-   ],
-   "pi_notes": {
-    "Annica Black-Schaffer": "★ PI of this offer"
-   },
-   "topics": [
-    "Theoretical & computational condensed matter (broad)",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 88,
-   "relevance_reason": "This is a funded theory post with a PI on your list, working on superconductivity and topological matter, but the deadline is only days away and your PhD isn't due until March 2027.",
-   "summary": "Two-year, full-time postdoc (possible one-year extension) in Annica Black-Schaffer's Quantum Matter Theory program, combining numerical simulations and analytical work on unconventional superconductivity and quantum geometry. Starts 1 May 2027 or as agreed; salary not stated. Prior postdoc experience and mixed analytical/numerical skills are advantageous. Apply via uu.varbi.com (job ID 978180, ref. UFV-PA 2026/3056) with CV, publication list, research statement and answers to application questions by 20 November 2026.",
-   "eligibility": "PhD in physics or closely related subject obtained by start of employment and no more than three years before the deadline (extendable for parental/sick leave); strong background in unconventional superconductivity and quantum geometry; fluent English.",
-   "duration": "2 years (possible 1-year extension)",
-   "salary": null,
-   "start_date": "2027-05-01",
-   "call_opens": "2026-10-22",
-   "deadline": "2026-11-20",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "closed",
-   "url": "https://jobrxiv.org/job/postdoc-position-in-quantum-matter-theory-with-specialization-in-unconventional-superconductivity/",
-   "sources": [
-    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-    "Web search (topic: Quantum transport in mesoscopic systems)",
-    "Web search (topic: Theoretical & computational condensed matter (broad))"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-07",
-   "last_seen": "2026-11-14",
-   "notified_status": "open",
-   "notified_on": "2026-11-07"
   },
   {
    "id": "af9f4467c894",
@@ -516,7 +473,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -551,7 +508,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -585,7 +542,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -623,7 +580,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -666,7 +623,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -963,7 +920,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -1040,7 +997,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1105,7 +1062,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1170,7 +1127,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1235,7 +1192,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1337,7 +1294,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1421,7 +1378,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1606,7 +1563,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -1640,7 +1597,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -1675,7 +1632,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -1710,7 +1667,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -1744,7 +1701,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -1781,7 +1738,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -1800,16 +1757,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 20,
    "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-   "summary": "The Retaining call that opened in 2026 (called the 'Retaining Call 2027') closed on 2026-09-23 at 14:00 Peninsular Spain time. Pre-selection results and interview invitations are due on 2027-01-12, interviews on 2027-02-24/25 and final results on 2027-03-10. The next Retaining call has not been announced. Based on past cycles it should open around July 2027 and close in late September 2027; these dates are estimates. Carlos is NOT eligible yet: the PhD must have been awarded 2–7 years before the closing date, and his defence is expected in March 2027. That gives him only about 6 months by a September 2027 deadline. The first call he can enter is the one closing around September 2029, or later. To use the Retaining route he must also have lived or worked in Spain for more than 12 months of the 3 years before that deadline. If he does a postdoc abroad from 2027 to 2029 he will probably fail that rule, and the Incoming call (for people who spent less than 12 months in Spain in the last 3 years, hosted at Severo Ochoa or María de Maeztu centres) would fit him instead. He also needs at least 6 months of research stays outside Spain. His 2025 Copenhagen visit counts only if it, plus any other stays abroad, adds up to 6 months.",
-   "eligibility": "Any nationality. PhD awarded 2–7 years before the call's closing date, counted from the thesis defence; extended limits apply for career interruptions. For a Spanish host: lived in Spain, or worked/studied there as the main activity, for more than 12 months in the 3 years before the deadline (the same rule applies to Portugal for Portuguese hosts). At least 6 months of research stays abroad (outside the host country) during the PhD or postdoc, continuous or cumulative, before the closing date. STEM fields, including physics.",
-   "duration": "Up to 3 years (employment contract)",
-   "salary": "Up to €320,100 in total per fellowship over 3 years, covering salary plus research costs. The sources found do not give the exact split between salary and research budget.",
+   "summary": "This call is closed. The latest Retaining call, labelled \"2027\", opened on 3 July 2026 and closed on 23 September 2026. Pre-selection results are due on 12 January 2027 and final results on 10 March 2027. It offers 20 three-year fellowships worth €320,100 in total each, at any university or research centre in Spain or Portugal. The next call has not been announced. Based on past cycles, it should open around early July 2027 and close around late September 2027 (estimated). Carlos is NOT eligible yet. His PhD is expected in March 2027, but applicants need a PhD awarded 2–7 years before the deadline. The first call he could likely enter is the one closing around September 2029, which would open around July 2029. He meets the residence rule (more than 12 months in Spain during the 3 years before the deadline), but only if he is still in Spain or has recently returned at that point. If he does a postdoc abroad first, the Incoming call might suit him better.",
+   "eligibility": "PhD awarded 2–7 years before the call deadline (for the call closing in September 2026, that meant between 23 September 2019 and 23 September 2024). To join a Spanish host centre, the applicant must have lived or mainly worked in Spain for more than 12 months in the 3 years before the deadline. Any nationality. Host: any university or research centre in Spain or Portugal, chosen by the applicant.",
+   "duration": "3 years",
+   "salary": "€320,100 total per fellowship over 3 years. The breakdown between salary and research costs could not be confirmed from the pages I could access. 20 fellowships per call.",
    "start_date": null,
    "call_opens": "2027-07",
    "deadline": "2027-09",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-11-07T11:56:21+00:00",
+   "dates_checked": "2026-11-22T13:31:59+00:00",
    "status": "upcoming",
    "url": "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-retaining-call",
    "sources": [
@@ -1818,7 +1775,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
   },
@@ -2090,9 +2047,52 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-22",
    "notified_status": null,
    "notified_on": null
+  },
+  {
+   "id": "95907d1c1d0d",
+   "kind": "position",
+   "title": "Postdoc position in quantum matter theory with specialization in unconventional superconductivity",
+   "institution": "Uppsala University, Department of Physics and Astronomy",
+   "country": "Sweden",
+   "location": "Uppsala",
+   "pi": "Annica Black-Schaffer",
+   "matched_pis": [
+    "Annica Black-Schaffer"
+   ],
+   "pi_notes": {
+    "Annica Black-Schaffer": "★ PI of this offer"
+   },
+   "topics": [
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 88,
+   "relevance_reason": "This is a funded theory post with a PI on your list, working on superconductivity and topological matter, but the deadline is only days away and your PhD isn't due until March 2027.",
+   "summary": "Two-year, full-time postdoc (possible one-year extension) in Annica Black-Schaffer's Quantum Matter Theory program, combining numerical simulations and analytical work on unconventional superconductivity and quantum geometry. Starts 1 May 2027 or as agreed; salary not stated. Prior postdoc experience and mixed analytical/numerical skills are advantageous. Apply via uu.varbi.com (job ID 978180, ref. UFV-PA 2026/3056) with CV, publication list, research statement and answers to application questions by 20 November 2026.",
+   "eligibility": "PhD in physics or closely related subject obtained by start of employment and no more than three years before the deadline (extendable for parental/sick leave); strong background in unconventional superconductivity and quantum geometry; fluent English.",
+   "duration": "2 years (possible 1-year extension)",
+   "salary": null,
+   "start_date": "2027-05-01",
+   "call_opens": "2026-10-22",
+   "deadline": "2026-11-20",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "closed",
+   "url": "https://jobrxiv.org/job/postdoc-position-in-quantum-matter-theory-with-specialization-in-unconventional-superconductivity/",
+   "sources": [
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
+    "Web search (topic: Quantum transport in mesoscopic systems)",
+    "Web search (topic: Theoretical & computational condensed matter (broad))"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-07",
+   "last_seen": "2026-11-14",
+   "notified_status": "open",
+   "notified_on": "2026-11-07"
   },
   {
    "id": "53db7a097f28",
@@ -2203,6 +2203,47 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
+  },
+  {
+   "id": "4ca39c3d0fae",
+   "kind": "fellowship",
+   "title": "UZH Postdoc Grant 2027 call (University of Zurich internal postdoc funding, can be hosted in the Neupert group)",
+   "institution": "University of Zurich (Research & Grants Office), host: Department of Physics, Neupert group",
+   "country": "Switzerland",
+   "location": "Zurich",
+   "pi": "Titus Neupert",
+   "matched_pis": [
+    "Titus Neupert"
+   ],
+   "pi_notes": {
+    "Titus Neupert": "★ PI of this offer"
+   },
+   "topics": [
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 50,
+   "relevance_reason": "Neupert's group could host this, and his topological and superconductivity theory overlaps with the candidate's work, but the grant is short and internal, and his PhD (expected March 2027) may not be finished by the 1 February 2027 deadline, which could rule him out.",
+   "summary": "UZH's own grant for early-career postdocs. It mainly pays salary so the holder has protected time for their own research project at UZH. The 2027 call opens on 2026-12-01 and closes on 2027-02-01. In 2026, Faculty of Science grants lasted 12 months and funding could start between September of the call year and September of the following year. You apply with a host, which here would be Titus Neupert, and questions go to support@research.uzh.ch.",
+   "eligibility": "Early-career postdoctoral researchers proposing a project at UZH. The rules for the 2027 call are being revised and were due out in late November 2026, so the PhD-completion requirement and the rules for external applicants are not yet confirmed.",
+   "duration": null,
+   "salary": null,
+   "start_date": null,
+   "call_opens": "2026-12-01",
+   "deadline": "2027-02-01",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "upcoming",
+   "url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
+   "sources": [
+    "Web search (pi: Titus Neupert)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-22",
+   "last_seen": "2026-11-22",
+   "notified_status": null,
+   "notified_on": null
   }
  ],
  "pis": [
@@ -2284,7 +2325,7 @@ window.POSTDOC_DATA = {
    "country": "Switzerland",
    "website": "https://www.physik.uzh.ch/en/groups/neupert.html",
    "priority": "normal",
-   "last_searched": "2026-11-09T14:06:14+00:00"
+   "last_searched": "2026-11-22T13:30:35+00:00"
   },
   {
    "name": "Pascal Simon",
@@ -2292,7 +2333,7 @@ window.POSTDOC_DATA = {
    "country": "France",
    "website": "https://www.universite-paris-saclay.fr/en/pascal-simon",
    "priority": "normal",
-   "last_searched": "2026-11-09T14:07:47+00:00"
+   "last_searched": "2026-11-22T13:31:27+00:00"
   },
   {
    "name": "Martin Leijnse",
@@ -2300,7 +2341,7 @@ window.POSTDOC_DATA = {
    "country": "Sweden",
    "website": "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/",
    "priority": "high",
-   "last_searched": "2026-11-17T14:43:38+00:00"
+   "last_searched": "2026-11-22T13:29:41+00:00"
   },
   {
    "name": "Bruno Amorim",
@@ -3377,6 +3418,58 @@ window.POSTDOC_DATA = {
     "web_searches": 14,
     "web_fetches": 0,
     "cost_usd": 0.8566,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 31
+  },
+  {
+   "date": "2026-11-22T13:27:07+00:00",
+   "ai_enabled": true,
+   "raw_items": 233,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "I couldn't fetch the lu.se vacancies page, so I used lunduniversity.lu.se/vacancies instead. Searches used: 4 of 5. Page fetches used: 3 of 4 (one failed).\n\nMartin Leijnse's group at Lund has no postdoc vacancy open right now (checked 2026-11-22).\n- **Lund University vacancies list:** it has no phy…"
+    },
+    {
+     "task": "pi:Titus Neupert",
+     "found": 1,
+     "notes": "Sources checked: the Neupert group page, which lists no openings and has no jobs page; web searches of job boards for Neupert postdoc ads; and the UZH Postdoc Grant page. I found no new postdoc ad from the Neupert group beyond the one already known (PostDoc-Neupert-20260923.pdf). That PDF could not…"
+    },
+    {
+     "task": "pi:Pascal Simon",
+     "found": 0,
+     "notes": "I found no open or soon-to-open postdoc opportunity with Pascal Simon at LPS Orsay (Université Paris-Saclay / CNRS UMR8502) as of 2026-11-22.\n- His group: the only theory postdoc he has advertised is from 2023, on unconventional and topological superconductivity, co-supervised with Andrej Mesaros (…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "la-caixa-junior-leader-retaining",
+     "status": "closed",
+     "deadline": "2027-09"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 44,
+    "output_tokens": 9869,
+    "cache_read_tokens": 176296,
+    "cache_write_tokens": 41447,
+    "web_searches": 13,
+    "web_fetches": 0,
+    "cost_usd": 0.7358,
     "refusals": 0,
     "backend": "claude-code"
    },

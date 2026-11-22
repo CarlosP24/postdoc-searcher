@@ -550,18 +550,31 @@
   "37f5bc4e912c": "2026-11-21",
   "3c31b2be4a29": "2026-11-21",
   "35862d77b349": "2026-11-21",
-  "9f832aed2080": "2026-11-21"
+  "9f832aed2080": "2026-11-21",
+  "5147756a5954": "2026-11-22",
+  "1757ef7700bd": "2026-11-22",
+  "8b3d5ccfb428": "2026-11-22",
+  "f7495c92152e": "2026-11-22",
+  "f968b6bcb841": "2026-11-22",
+  "461b8435827e": "2026-11-22",
+  "43f034699f92": "2026-11-22",
+  "d32c01eee1c4": "2026-11-22",
+  "854b14cee73c": "2026-11-22",
+  "8898298ea97d": "2026-11-22",
+  "f95df3d6fa51": "2026-11-22",
+  "e0e3ac500ece": "2026-11-22",
+  "771133dfd19f": "2026-11-22"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-11-21T13:35:34+00:00",
+   "checked": "2026-11-22T13:28:22+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-11-21T13:35:35+00:00",
+   "checked": "2026-11-22T13:28:24+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -571,52 +584,52 @@
   },
   "https://www.tudelft.nl/staff/m.t.wimmer": {
    "hash": "38d67d8868f32a638d24",
-   "checked": "2026-11-21T13:35:41+00:00",
+   "checked": "2026-11-22T13:28:29+00:00",
    "pi": "Michael Wimmer"
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "6c0cf3a9722181c2b24f",
-   "checked": "2026-11-21T13:35:41+00:00",
+   "checked": "2026-11-22T13:28:30+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-11-21T13:35:45+00:00",
+   "checked": "2026-11-22T13:28:34+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-11-21T13:35:47+00:00",
+   "checked": "2026-11-22T13:28:37+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
    "hash": "1bb659f691d0f138ca91",
-   "checked": "2026-11-21T13:35:48+00:00",
+   "checked": "2026-11-22T13:28:37+00:00",
    "pi": "Martin Leijnse"
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-11-21T13:35:48+00:00",
+   "checked": "2026-11-22T13:28:38+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-11-21T13:35:35+00:00",
+   "checked": "2026-11-22T13:28:24+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-11-21T13:35:42+00:00",
+   "checked": "2026-11-22T13:28:31+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-11-21T13:35:49+00:00",
+   "checked": "2026-11-22T13:28:39+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "3ca638b3553c9b78f420",
-   "checked": "2026-11-21T13:35:44+00:00",
+   "checked": "2026-11-22T13:28:32+00:00",
    "pi": "Michele Burrello"
   }
  },
@@ -626,7 +639,7 @@
   "pi:Bernard van Heck": "2026-11-19T14:33:56+00:00",
   "pi:Michael Wimmer": "2026-11-19T14:34:58+00:00",
   "pi:Anton Akhmerov": "2026-11-19T14:35:58+00:00",
-  "pi:Martin Leijnse": "2026-11-17T14:43:38+00:00",
+  "pi:Martin Leijnse": "2026-11-22T13:29:41+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-11-20T14:12:02+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-11-20T14:13:03+00:00",
   "topic:Quantum transport in mesoscopic systems": "2026-11-14T12:23:00+00:00",
@@ -637,8 +650,8 @@
   "pi:Felix von Oppen": "2026-11-21T13:36:52+00:00",
   "pi:Annica Black-Schaffer": "2026-11-21T13:37:46+00:00",
   "pi:Michele Burrello": "2026-11-21T13:39:01+00:00",
-  "pi:Titus Neupert": "2026-11-09T14:06:14+00:00",
-  "pi:Pascal Simon": "2026-11-09T14:07:47+00:00",
+  "pi:Titus Neupert": "2026-11-22T13:30:35+00:00",
+  "pi:Pascal Simon": "2026-11-22T13:31:27+00:00",
   "pi:Bruno Amorim": "2026-11-09T14:08:43+00:00",
   "pi:Jelena Klinovaja": "2026-11-10T13:40:00+00:00"
  },
@@ -719,21 +732,21 @@
    ]
   },
   "la-caixa-junior-leader-retaining": {
-   "checked": "2026-11-07T11:56:21+00:00",
+   "checked": "2026-11-22T13:31:59+00:00",
    "status": "closed",
    "call_opens": "2027-07",
    "deadline": "2027-09",
    "dates_estimated": true,
-   "summary": "The Retaining call that opened in 2026 (called the 'Retaining Call 2027') closed on 2026-09-23 at 14:00 Peninsular Spain time. Pre-selection results and interview invitations are due on 2027-01-12, interviews on 2027-02-24/25 and final results on 2027-03-10. The next Retaining call has not been announced. Based on past cycles it should open around July 2027 and close in late September 2027; these dates are estimates. Carlos is NOT eligible yet: the PhD must have been awarded 2–7 years before the closing date, and his defence is expected in March 2027. That gives him only about 6 months by a September 2027 deadline. The first call he can enter is the one closing around September 2029, or later. To use the Retaining route he must also have lived or worked in Spain for more than 12 months of the 3 years before that deadline. If he does a postdoc abroad from 2027 to 2029 he will probably fail that rule, and the Incoming call (for people who spent less than 12 months in Spain in the last 3 years, hosted at Severo Ochoa or María de Maeztu centres) would fit him instead. He also needs at least 6 months of research stays outside Spain. His 2025 Copenhagen visit counts only if it, plus any other stays abroad, adds up to 6 months.",
-   "eligibility": "Any nationality. PhD awarded 2–7 years before the call's closing date, counted from the thesis defence; extended limits apply for career interruptions. For a Spanish host: lived in Spain, or worked/studied there as the main activity, for more than 12 months in the 3 years before the deadline (the same rule applies to Portugal for Portuguese hosts). At least 6 months of research stays abroad (outside the host country) during the PhD or postdoc, continuous or cumulative, before the closing date. STEM fields, including physics.",
-   "duration": "Up to 3 years (employment contract)",
-   "funding": "Up to €320,100 in total per fellowship over 3 years, covering salary plus research costs. The sources found do not give the exact split between salary and research budget.",
+   "summary": "This call is closed. The latest Retaining call, labelled \"2027\", opened on 3 July 2026 and closed on 23 September 2026. Pre-selection results are due on 12 January 2027 and final results on 10 March 2027. It offers 20 three-year fellowships worth €320,100 in total each, at any university or research centre in Spain or Portugal. The next call has not been announced. Based on past cycles, it should open around early July 2027 and close around late September 2027 (estimated). Carlos is NOT eligible yet. His PhD is expected in March 2027, but applicants need a PhD awarded 2–7 years before the deadline. The first call he could likely enter is the one closing around September 2029, which would open around July 2029. He meets the residence rule (more than 12 months in Spain during the 3 years before the deadline), but only if he is still in Spain or has recently returned at that point. If he does a postdoc abroad first, the Incoming call might suit him better.",
+   "eligibility": "PhD awarded 2–7 years before the call deadline (for the call closing in September 2026, that meant between 23 September 2019 and 23 September 2024). To join a Spanish host centre, the applicant must have lived or mainly worked in Spain for more than 12 months in the 3 years before the deadline. Any nationality. Host: any university or research centre in Spain or Portugal, chosen by the applicant.",
+   "duration": "3 years",
+   "funding": "€320,100 total per fellowship over 3 years. The breakdown between salary and research costs could not be confirmed from the pages I could access. 20 fellowships per call.",
    "url": "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-retaining-call",
    "sources": [
     "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-retaining-call",
-    "https://nf-pogo-alumni.org/24072026-3/",
-    "https://www.uam.es/uam/en/investigacion/ofertas-empleo/juniorleader2026",
-    "https://lacaixafoundation.org/en/junior-leader"
+    "https://www.irsjd.org/en/research/announcements/4392/postdoctorals-junior-leader-fellowships-2027-retaining",
+    "https://mesamalaria.org/updates/la-caixa-call-for-applications-junior-leader-postdoctoral-fellowships-retaining-2026/",
+    "https://www.cnb.csic.es/en/call-for-applications-la-caixa-foundation-cnb/"
    ]
   },
   "nwo-veni": {
@@ -1919,6 +1932,58 @@
     "web_searches": 14,
     "web_fetches": 0,
     "cost_usd": 0.8566,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 31
+  },
+  {
+   "date": "2026-11-22T13:27:07+00:00",
+   "ai_enabled": true,
+   "raw_items": 233,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "I couldn't fetch the lu.se vacancies page, so I used lunduniversity.lu.se/vacancies instead. Searches used: 4 of 5. Page fetches used: 3 of 4 (one failed).\n\nMartin Leijnse's group at Lund has no postdoc vacancy open right now (checked 2026-11-22).\n- **Lund University vacancies list:** it has no phy…"
+    },
+    {
+     "task": "pi:Titus Neupert",
+     "found": 1,
+     "notes": "Sources checked: the Neupert group page, which lists no openings and has no jobs page; web searches of job boards for Neupert postdoc ads; and the UZH Postdoc Grant page. I found no new postdoc ad from the Neupert group beyond the one already known (PostDoc-Neupert-20260923.pdf). That PDF could not…"
+    },
+    {
+     "task": "pi:Pascal Simon",
+     "found": 0,
+     "notes": "I found no open or soon-to-open postdoc opportunity with Pascal Simon at LPS Orsay (Université Paris-Saclay / CNRS UMR8502) as of 2026-11-22.\n- His group: the only theory postdoc he has advertised is from 2023, on unconventional and topological superconductivity, co-supervised with Andrej Mesaros (…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "la-caixa-junior-leader-retaining",
+     "status": "closed",
+     "deadline": "2027-09"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 44,
+    "output_tokens": 9869,
+    "cache_read_tokens": 176296,
+    "cache_write_tokens": 41447,
+    "web_searches": 13,
+    "web_fetches": 0,
+    "cost_usd": 0.7358,
     "refusals": 0,
     "backend": "claude-code"
    },
