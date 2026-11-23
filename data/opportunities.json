@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -181,44 +181,6 @@
   "fellowship_id": null,
   "first_seen": "2026-11-20",
   "last_seen": "2026-11-20",
-  "notified_status": null,
-  "notified_on": null
- },
- {
-  "id": "a887d526bf26",
-  "kind": "position",
-  "title": "Postdoctoral Research Positions in Condensed Matter and Quantum Information Theory at TU Munich",
-  "institution": "Technische Universität München (TUM), Physics Department",
-  "country": "Germany",
-  "location": "Garching (Munich), Germany",
-  "pi": "Laura Classen, Michael Knap, Johannes Knolle, Barbara Kraus, Sanjay Moudgalya, Marko Ljubotina, Frank Pollmann, Peter Rabl",
-  "matched_pis": [],
-  "pi_notes": {},
-  "topics": [
-   "Theoretical & computational condensed matter (broad)",
-   "Topological superconductivity & Majorana modes"
-  ],
-  "relevance": 60,
-  "relevance_reason": "A strong broad condensed-matter theory call that includes topological phases and superconductivity, but none of the groups focuses on hybrid nanowire devices or works closely with such experiments.",
-  "summary": "A joint call for postdoctoral positions across the TUM theory groups of Classen, Knap, Knolle, Kraus, Moudgalya, Ljubotina, Pollmann and Rabl. Topics include quantum many-body systems, topological phases, superconductivity, quantum materials and the verification of quantum devices. Start is Fall 2027 (flexible) and pay follows TV-L. Apply on AcademicJobsOnline with a CV, research statement, publication list and two reference letters by 22 Nov 2026; later applications may also be considered.",
-  "eligibility": "PhD in physics or a related field",
-  "duration": null,
-  "salary": "TV-L (German public-sector pay scale)",
-  "start_date": "2027-09",
-  "call_opens": "2026-09-03",
-  "deadline": "2026-11-22",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "open",
-  "url": "https://academicjobsonline.org/ajo/jobs/32594",
-  "sources": [
-   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-   "Web search (topic: Quantum transport in mesoscopic systems)"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-06",
-  "last_seen": "2026-11-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -469,7 +431,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -504,7 +466,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -538,7 +500,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -576,7 +538,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -619,7 +581,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -916,7 +878,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -993,7 +955,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -1058,7 +1020,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1123,7 +1085,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1188,7 +1150,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1290,7 +1252,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1356,25 +1318,25 @@
   "topics": [],
   "relevance": 87,
   "relevance_reason": "Could be hosted by Michael Wimmer, Anton Akhmerov from your PI list.",
-  "summary": "The Veni 2026 Science (ENW) round is closed to new applicants. Pre-proposals were due on 1 September 2026 at 14:00 CEST, and only shortlisted applicants submit full proposals, due 26 January 2027. The call was published around early July 2026. Veni 2027 has not been announced. Based on the 2026 cycle, it should open around July 2027, with pre-proposals due around early September 2027 and full proposals around January 2028; these dates are estimates. Veni is a personal grant of up to €320k for up to 3 years of research at a Dutch institution, with no mobility requirement. Carlos cannot apply to the 2026 round because his PhD is expected in March 2027, after the 2 September 2026 cutoff. He should be well inside the window for Veni 2027 if he defends before that pre-proposal deadline. Hosts at TU Delft, such as Wimmer or Akhmerov at QuTech/Kavli, fit his work closely.",
-  "eligibility": "Veni 2026 rule: the PhD must have been awarded within the 3 years before the reference date (1 Jan 2026), or between 1 Jan 2026 and 2 Sep 2026, the day after the pre-proposal deadline. The window can be extended for parental leave, illness, care duties and similar (call section 3.2.1). Researchers of any nationality, based in the Netherlands or abroad, can apply, tenured or not. There is no mobility rule; the research must be done at a Dutch knowledge institution. Expect similar rules in 2027, shifted by one year.",
-  "duration": "Up to 3 years. Part-time work can stretch this to at most 4 years, with no change in budget.",
-  "salary": "Personal grant of up to €320,000 covering salary and research costs; shorter projects get a proportionally smaller maximum. The 2026 Science domain budget was €11.79M, for about 37 awards.",
+  "summary": "The Veni 2026 round, which covers the Science (ENW) domain, is closed to new applicants. Its pre-proposal deadline was 1 September 2026 at 14:00 CEST, and full proposals from applicants who passed the pre-proposal stage are due in January 2027. The 2027 round has not been announced yet. Earlier cycles (2025 and 2026) suggest the call opens around June 2027, pre-proposals are due in early September 2027 (NWO says the pre-application deadline is in September each year) and full proposals in January 2028. Veni is a two-stage personal grant of up to €320,000. The first stage judges the researcher on a narrative CV and a short research idea (ENW allows up to 500 words in its current pilot). The second stage judges the full research proposal. Carlos's PhD is expected in March 2027, so he cannot apply to the 2026 round. He does look eligible for Veni 2027 if he defends before the September 2027 pre-proposal deadline, because the rules accept a PhD earned up to 3 years before the 1 January reference date or between that date and the deadline. Veni has no nationality or mobility restriction, so he would need a Dutch host such as Wimmer or Akhmerov at TU Delft/QuTech, which fits his work on Majoranas and hybrid nanowires very well.",
+  "eligibility": "You must hold a PhD obtained no more than 3 years before the round's reference date (1 January of the call year, so 1 January 2027 for the 2027 round), or between that date and the pre-proposal deadline. The NWO extension clause can push the deadline back for career breaks such as parental leave or illness, by up to 5 years in total for the Talent Programme. Veni has no nationality or mobility requirement, but the research must be done at a recognised Dutch research institution. Carlos (PhD expected 2027-03) would qualify for Veni 2027 if he has defended before the pre-proposal deadline.",
+  "duration": "Up to 3 years of full-time research. Secondary sources mention spreading it over up to 4 years, which I could not confirm in the official call text.",
+  "salary": "Personal grant of up to €320,000, covering the applicant's salary and research costs. In 2026 the ENW budget was about €11.79M, enough for roughly 37 grants.",
   "start_date": null,
-  "call_opens": "2027-07",
-  "deadline": "2027-09",
+  "call_opens": "2027-06",
+  "deadline": "2027-09-01",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-11-08T12:08:52+00:00",
+  "dates_checked": "2026-11-23T16:17:18+00:00",
   "status": "upcoming",
-  "url": "https://www.nwo.nl/en/calls/nwo-talent-programme-veni-science-2026",
+  "url": "https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme",
   "sources": [
    "fellowship catalog",
    "web check"
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1600,7 +1562,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1634,7 +1596,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1669,7 +1631,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1704,7 +1666,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1738,7 +1700,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1775,7 +1737,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1812,7 +1774,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -2084,7 +2046,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-11-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -2168,6 +2130,44 @@
   "last_seen": "2026-11-12",
   "notified_status": "open",
   "notified_on": "2026-11-12"
+ },
+ {
+  "id": "a887d526bf26",
+  "kind": "position",
+  "title": "Postdoctoral Research Positions in Condensed Matter and Quantum Information Theory at TU Munich",
+  "institution": "Technische Universität München (TUM), Physics Department",
+  "country": "Germany",
+  "location": "Garching (Munich), Germany",
+  "pi": "Laura Classen, Michael Knap, Johannes Knolle, Barbara Kraus, Sanjay Moudgalya, Marko Ljubotina, Frank Pollmann, Peter Rabl",
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theoretical & computational condensed matter (broad)",
+   "Topological superconductivity & Majorana modes"
+  ],
+  "relevance": 60,
+  "relevance_reason": "A strong broad condensed-matter theory call that includes topological phases and superconductivity, but none of the groups focuses on hybrid nanowire devices or works closely with such experiments.",
+  "summary": "A joint call for postdoctoral positions across the TUM theory groups of Classen, Knap, Knolle, Kraus, Moudgalya, Ljubotina, Pollmann and Rabl. Topics include quantum many-body systems, topological phases, superconductivity, quantum materials and the verification of quantum devices. Start is Fall 2027 (flexible) and pay follows TV-L. Apply on AcademicJobsOnline with a CV, research statement, publication list and two reference letters by 22 Nov 2026; later applications may also be considered.",
+  "eligibility": "PhD in physics or a related field",
+  "duration": null,
+  "salary": "TV-L (German public-sector pay scale)",
+  "start_date": "2027-09",
+  "call_opens": "2026-09-03",
+  "deadline": "2026-11-22",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://academicjobsonline.org/ajo/jobs/32594",
+  "sources": [
+   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
+   "Web search (topic: Quantum transport in mesoscopic systems)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-06",
+  "last_seen": "2026-11-06",
+  "notified_status": null,
+  "notified_on": null
  },
  {
   "id": "20e0a778773e",
