@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T16:17:18+00:00",
+ "generated_at": "2026-11-24T16:05:09+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -185,44 +185,6 @@
    "fellowship_id": null,
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
-   "id": "a887d526bf26",
-   "kind": "position",
-   "title": "Postdoctoral Research Positions in Condensed Matter and Quantum Information Theory at TU Munich",
-   "institution": "Technische Universität München (TUM), Physics Department",
-   "country": "Germany",
-   "location": "Garching (Munich), Germany",
-   "pi": "Laura Classen, Michael Knap, Johannes Knolle, Barbara Kraus, Sanjay Moudgalya, Marko Ljubotina, Frank Pollmann, Peter Rabl",
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Theoretical & computational condensed matter (broad)",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 60,
-   "relevance_reason": "A strong broad condensed-matter theory call that includes topological phases and superconductivity, but none of the groups focuses on hybrid nanowire devices or works closely with such experiments.",
-   "summary": "A joint call for postdoctoral positions across the TUM theory groups of Classen, Knap, Knolle, Kraus, Moudgalya, Ljubotina, Pollmann and Rabl. Topics include quantum many-body systems, topological phases, superconductivity, quantum materials and the verification of quantum devices. Start is Fall 2027 (flexible) and pay follows TV-L. Apply on AcademicJobsOnline with a CV, research statement, publication list and two reference letters by 22 Nov 2026; later applications may also be considered.",
-   "eligibility": "PhD in physics or a related field",
-   "duration": null,
-   "salary": "TV-L (German public-sector pay scale)",
-   "start_date": "2027-09",
-   "call_opens": "2026-09-03",
-   "deadline": "2026-11-22",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "closed",
-   "url": "https://academicjobsonline.org/ajo/jobs/32594",
-   "sources": [
-    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-    "Web search (topic: Quantum transport in mesoscopic systems)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -473,7 +435,7 @@
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -508,7 +470,7 @@
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -542,7 +504,7 @@
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -562,16 +524,16 @@
    "topics": [],
    "relevance": 20,
    "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-   "summary": "The SNSF Ambizione 2026 call was the last one. It opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET, so it has been closed since 6 days before today (2026-11-09). There will be no Ambizione call in 2027. The SNSF is replacing Ambizione and Postdoc.Mobility with a new combined postdoctoral scheme, which it says will launch in 2028. Details on the 2027 transition were expected by the end of 2026, so the '2028' opening is an estimate and no deadline has been announced. Carlos is not eligible for Ambizione and would not have been eligible for the 2026 call. His PhD is only expected in March 2027, and the scheme required at least 12 months of research after the PhD by the deadline. It also requires a Swiss link: Swiss nationality, a Swiss master's or PhD, or at least 12 months of research at a Swiss institution after the doctorate. He is Spanish, trained in Spain, and has no Swiss research stay. He should watch for the 2028 successor scheme, whose eligibility rules are not yet published. A Swiss link may well apply again, which a postdoc in Switzerland, for example in Titus Neupert's group in Zurich, could provide.",
-   "eligibility": "2026 call (final): applicants needed a PhD and had to apply no more than 4 years after the PhD defence (up to 9 years after the medical exam for MDs with at least 3 years of clinical work). Time-window extensions were possible for reasons in Clause 1.11 of the regulations. They needed at least 12 months of research after the PhD by the deadline, with no exceptions. A Swiss link was mandatory: Swiss nationality, a Swiss degree (master's, doctorate, medical diploma or FMH title), or at least 12 months of research at a Swiss institution between the doctorate and the deadline. A statement of mobility justifying the choice of host and describing past and planned mobility was required and counted in the evaluation. Rejected applicants could resubmit once, and Ambizione 2026 applicants cannot apply for SNSF Starting Grants 2027. Carlos does not meet these rules: his PhD is expected in March 2027 and he has no Swiss link.",
-   "duration": "Up to 4 years. Part-time work at a minimum of 0.8 FTE is possible for family care reasons. Projects selected in the 2026 call start between 1 September 2027 and 1 September 2028.",
-   "salary": "The grant pays the grantee's own salary for up to 4 years plus project funds of up to about CHF 250,000. The CHF 250,000 figure comes from USI's summary of the call, not the SNSF page itself. Project funds can cover a research stay abroad of up to 1 year, conferences, and technicians or scientific collaborators, but not PhD students or postdocs. An \"Ambizione project grant\" variant covers project funds only.",
+   "summary": "The 2026 Ambizione call opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET, so it is now closed. The SNSF says it was the last Ambizione call: there will be no 2027 call. A new postdoctoral scheme replacing both Ambizione and Postdoc.Mobility is planned to launch in early 2028 for researchers who want to lead their own project at a Swiss institution. No call date is given yet, and full eligibility criteria are due by the end of 2026. Carlos could not have applied anyway: his PhD is expected in March 2027, Ambizione requires at least 12 months of research after the PhD, and he has no Swiss link (no Swiss nationality, no Swiss degree, no 12 months of research in Switzerland). Ambizione itself is no longer an option, so he should watch for the new SNSF postdoc scheme (first call expected in 2028). It could suit him, for example with Jelena Klinovaja in Basel or Titus Neupert in Zurich, if its eligibility rules fit his profile.",
+   "eligibility": "2026 (final) call rules: a PhD, with the application made within 4 years of the PhD defence; at least 12 months of research after the doctorate, with no exceptions; a Swiss link, meaning Swiss nationality, a Swiss degree, or at least 12 months of research at a Swiss institution between the PhD and the deadline; and a mobility statement justifying the choice of host institution, which is evaluated. The new 2028 scheme will target R2 (postdoc-level) researchers, with eligibility based on achievements rather than fixed time windows; details are due by the end of 2026.",
+   "duration": "Up to 4 years (projects starting between 1 Sep 2027 and 1 Sep 2028 for the 2026 call)",
+   "salary": "Covers the applicant's own salary plus project funds (an 'Ambizione project grant' variant covers project funds only). The page states no amounts. Part-time work of at least 0.8 FTE is possible for family care duties.",
    "start_date": null,
    "call_opens": "2026-09-01",
    "deadline": "2026-11-30",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-11-09T14:09:22+00:00",
+   "dates_checked": "2026-11-24T16:05:09+00:00",
    "status": "open",
    "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
    "sources": [
@@ -580,7 +542,7 @@
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -623,7 +585,7 @@
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -920,7 +882,7 @@
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -997,7 +959,7 @@
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1062,7 +1024,7 @@
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1127,7 +1089,7 @@
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1192,7 +1154,7 @@
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1218,7 +1180,7 @@
    ],
    "relevance": 88,
    "relevance_reason": "Akhmerov is a listed PI whose group (Kwant, Majoranas, mesoscopic transport) closely matches your work, and the group explicitly welcomes people bringing their own fellowship; the call is not open yet, so this is a scheduled opportunity rather than a funded post.",
-   "summary": "The Quantum Tinkerer group has no open positions, but its 'Work with us' page invites people applying for their own fellowship to get in touch by sending a CV and a short statement of research interests. The MSCA PF 2027 call is scheduled to open on 2027-04-07 with a deadline of 2027-09-08; both dates are still marked as indicative. The fellowship funds 1-2 years in Delft with Akhmerov as host. The proposal is written together with the host, so contact the group in early 2027.",
+   "summary": "This is an EU Marie Skłodowska-Curie fellowship for a 1-2 year project that you write with the host. The planned 2027 call opens on 7 April 2027 and closes on 8 September 2027; both dates are still indicative. The Quantum Tinkerer group (Akhmerov and Wimmer) has no open positions but invites people applying for their own fellowships to send a CV and a short statement of research interests (applications@antonakhmerov.org). Pay follows the standard MSCA living, mobility and family allowances.",
    "eligibility": "Must hold a PhD by the call deadline; MSCA mobility rule (no more than 12 months' residence in the Netherlands in the previous 36 months) is met by the candidate. The 2026 call closed 2026-09-09; the 2027 call is not yet announced.",
    "duration": "12-24 months (MSCA European Fellowship)",
    "salary": "MSCA living, mobility and family allowances, paid at the Netherlands country coefficient",
@@ -1237,7 +1199,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-24",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1378,7 +1340,7 @@
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1446,6 +1408,7 @@
    "pi": "Felix von Oppen",
    "matched_pis": [
     "Anton Akhmerov",
+    "Bernard van Heck",
     "Felix von Oppen",
     "Michele Burrello",
     "Piet Brouwer"
@@ -1454,7 +1417,8 @@
     "Felix von Oppen": "★ PI of this offer",
     "Anton Akhmerov": "★ PI of this offer",
     "Piet Brouwer": "★ PI of this offer",
-    "Michele Burrello": "★ PI of this offer"
+    "Michele Burrello": "★ PI of this offer",
+    "Bernard van Heck": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1480,13 +1444,14 @@
    "url": "https://www.ffg.at/en/europa/heu/msca/calls/PF_2027",
    "sources": [
     "Web search (pi: Anton Akhmerov)",
+    "Web search (pi: Bernard van Heck)",
     "Web search (pi: Felix von Oppen)",
     "Web search (pi: Michele Burrello)",
     "Web search (pi: Piet Brouwer)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-24",
    "notified_status": "upcoming",
    "notified_on": "2026-11-08"
   },
@@ -1604,7 +1569,7 @@
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1638,7 +1603,7 @@
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1673,7 +1638,7 @@
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1708,7 +1673,7 @@
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1742,7 +1707,7 @@
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1779,7 +1744,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1816,7 +1781,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -2088,7 +2053,7 @@
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -2172,6 +2137,44 @@
    "last_seen": "2026-11-12",
    "notified_status": "open",
    "notified_on": "2026-11-12"
+  },
+  {
+   "id": "a887d526bf26",
+   "kind": "position",
+   "title": "Postdoctoral Research Positions in Condensed Matter and Quantum Information Theory at TU Munich",
+   "institution": "Technische Universität München (TUM), Physics Department",
+   "country": "Germany",
+   "location": "Garching (Munich), Germany",
+   "pi": "Laura Classen, Michael Knap, Johannes Knolle, Barbara Kraus, Sanjay Moudgalya, Marko Ljubotina, Frank Pollmann, Peter Rabl",
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 60,
+   "relevance_reason": "A strong broad condensed-matter theory call that includes topological phases and superconductivity, but none of the groups focuses on hybrid nanowire devices or works closely with such experiments.",
+   "summary": "A joint call for postdoctoral positions across the TUM theory groups of Classen, Knap, Knolle, Kraus, Moudgalya, Ljubotina, Pollmann and Rabl. Topics include quantum many-body systems, topological phases, superconductivity, quantum materials and the verification of quantum devices. Start is Fall 2027 (flexible) and pay follows TV-L. Apply on AcademicJobsOnline with a CV, research statement, publication list and two reference letters by 22 Nov 2026; later applications may also be considered.",
+   "eligibility": "PhD in physics or a related field",
+   "duration": null,
+   "salary": "TV-L (German public-sector pay scale)",
+   "start_date": "2027-09",
+   "call_opens": "2026-09-03",
+   "deadline": "2026-11-22",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "closed",
+   "url": "https://academicjobsonline.org/ajo/jobs/32594",
+   "sources": [
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
+    "Web search (topic: Quantum transport in mesoscopic systems)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-06",
+   "last_seen": "2026-11-06",
+   "notified_status": null,
+   "notified_on": null
   },
   {
    "id": "20e0a778773e",
@@ -2285,7 +2288,7 @@
    "country": "Italy",
    "website": "https://www.roma1.infn.it/~vanheckb/",
    "priority": "high",
-   "last_searched": "2026-11-19T14:33:56+00:00"
+   "last_searched": "2026-11-24T16:02:21+00:00"
   },
   {
    "name": "Michael Wimmer",
@@ -2293,7 +2296,7 @@
    "country": "Netherlands",
    "website": "https://www.tudelft.nl/staff/m.t.wimmer",
    "priority": "high",
-   "last_searched": "2026-11-19T14:34:58+00:00"
+   "last_searched": "2026-11-24T16:03:24+00:00"
   },
   {
    "name": "Anton Akhmerov",
@@ -2301,7 +2304,7 @@
    "country": "Netherlands",
    "website": "https://quantumtinkerer.tudelft.nl/",
    "priority": "high",
-   "last_searched": "2026-11-19T14:35:58+00:00"
+   "last_searched": "2026-11-24T16:04:21+00:00"
   },
   {
    "name": "Annica Black-Schaffer",
@@ -3536,6 +3539,72 @@
     "web_searches": 16,
     "web_fetches": 0,
     "cost_usd": 0.9289,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 30
+  },
+  {
+   "date": "2026-11-24T15:59:25+00:00",
+   "ai_enabled": true,
+   "raw_items": 207,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 2,
+   "search_tasks": [
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "I found no advertised postdoc opening in Bernard van Heck's group at Sapienza. His group website (roma1.infn.it/~vanheckb) could not be fetched because of an SSL certificate error. Searches of AcademicJobsOnline, EURAXESS-type listings and the web found no current group posting or recent social-med…"
+    },
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 0,
+     "notes": "Checked (5 searches, 4 fetches): QuTech careers and job-opportunities pages, TU Delft careers portal, AcademicJobsOnline and general web/arXiv results for Michael Wimmer's group (QuTech / Kavli Institute of Nanoscience, TU Delft). I found no open or announced postdoc position in Wimmer's group as o…"
+    },
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 1,
+     "notes": "I found no open postdoc position in Anton Akhmerov's Quantum Tinkerer group at TU Delft. The group's \"Work with us\" page (https://quantumtinkerer.tudelft.nl/join/) says: \"We do not have open positions at the moment.\" It also asks anyone applying for their own fellowship to get in touch with a CV an…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "snsf-ambizione",
+     "status": "closed",
+     "deadline": "2026-11-03"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.jobs.ac.uk/search/?keywords=topological+superconductivity&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=topological+s…",
+    "https://www.jobs.ac.uk/search/?keywords=Majorana&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=Majorana&sortOrder=1 (Caused by Re…",
+    "https://www.jobs.ac.uk/search/?keywords=Andreev&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=Andreev&sortOrder=1 (Caused by Resp…",
+    "https://www.jobs.ac.uk/search/?keywords=Josephson+junction&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=Josephson+junction&sortO…",
+    "https://www.jobs.ac.uk/search/?keywords=hybrid+nanowires&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=hybrid+nanowires&sortOrder…",
+    "https://www.jobs.ac.uk/search/?keywords=quantum+transport&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=quantum+transport&sortOrd…",
+    "https://www.jobs.ac.uk/search/?keywords=mesoscopic+physics&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=mesoscopic+physics&sortO…",
+    "https://www.jobs.ac.uk/search/?keywords=non-Hermitian&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=non-Hermitian&sortOrder=1 (Ca…",
+    "https://www.jobs.ac.uk/search/?keywords=open+quantum+systems&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=open+quantum+systems&s…",
+    "https://www.jobs.ac.uk/search/?keywords=condensed+matter+theory&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=condensed+matter+th…",
+    "https://www.jobs.ac.uk/search/?keywords=theoretical+condensed+matter+physics&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=theore…",
+    "https://www.jobs.ac.uk/search/?keywords=qubit+theory+postdoc&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=qubit+theory+postdoc&s…",
+    "https://www.jobs.ac.uk/search/?keywords=quantum+devices+theory&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=quantum+devices+theo…",
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 44,
+    "output_tokens": 8555,
+    "cache_read_tokens": 166157,
+    "cache_write_tokens": 49167,
+    "web_searches": 14,
+    "web_fetches": 0,
+    "cost_usd": 0.7711,
     "refusals": 0,
     "backend": "claude-code"
    },
