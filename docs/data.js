@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-11-24T16:05:09+00:00",
+ "generated_at": "2026-11-25T15:55:21+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -46,25 +46,25 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-   "summary": "The Branco Weiss Fellowship 2027 call is open now. The registration portal is live, and applications close on 15 January 2027 at 5 p.m. CET. Shortlisting happens in May 2027, Zoom interviews and final decisions on 7–9 June 2027, and fellowships start between 1 October and 31 December 2027. Carlos does NOT appear eligible for this round: applicants must officially hold the PhD (defence passed) by 15 January 2027, and his PhD is expected in March 2027. He would be eligible for the following call. Based on this cycle, its deadline would be around mid-January 2028 (estimated, not announced). The project must also clearly depart from mainstream research in its field and engage with social, cultural, political or economic issues beyond the discipline. A mainstream Majorana or hybrid-nanowire theory proposal would probably not be funded.",
-   "eligibility": "Applicants must hold the PhD by the deadline (15 Jan 2027 for this round) and have obtained it no more than 5 years before that date. Only parental leave or illness/accident leave can extend this, by up to 1 year in total, and the confirmation must be emailed before applying. Applicants must not hold or have held a faculty-equivalent or independent PI position. Any field and any nationality can apply. There is no mobility or residence rule, but applicants must be able to travel to the Greater Zurich Area for the annual symposium in person. The project must be unconventional and outside the mainstream, show society engagement, and come with an outstanding track record. The applicant chooses any host institution worldwide. The chosen mentor or host may support only one applicant per round. Unsuccessful applicants may reapply.",
-   "duration": "Up to 5 years: a 2.5-year pioneer phase, a review with a site visit before the end of year 2, then a 2.5-year exploitation phase. The fellowship continues if the fellow takes up a faculty position after year 1.",
-   "salary": "Up to CHF 600,000 over up to 5 years. It covers legitimate research costs, such as the fellow's salary, equipment, travel, consumables and personnel.",
+   "summary": "The call for the 2027 intake is open now, and the online portal closes on 15 January 2027 at 17:00 CET. The site does not say when the portal opened. Shortlisted candidates hear in May 2027, Zoom interviews with a Zurich panel run 7–9 June 2027, and fellows start between 1 October and 31 December 2027. Carlos does not appear eligible for this round because he must have passed his PhD defence by 15 January 2027, and his PhD is expected in March 2027. He should aim for the next call (2028 intake). Its deadline is not announced, but based on this cycle it will probably be around 15 January 2028. He would be well within the five-year limit after his PhD. One caveat: the programme wants projects that depart from the mainstream of their discipline and include engagement with society, so a standard Majorana or hybrid-device proposal would need a clearly unconventional angle.",
+   "eligibility": "You must officially hold a PhD (defence passed) by the deadline, 15 January 2027 for this round. The PhD must be no more than 5 years old on that date, extendable by up to 1 year only for parental leave or illness. You must not hold, or have held, a faculty-equivalent or permanent academic post, and you need an outstanding scientific record. The project can be in any field but must depart from the mainstream of the discipline, and the proposal must show willingness to engage with social, cultural, political or economic issues. The rules set no nationality or mobility restriction on where you come from. You must be able to travel to the Greater Zurich Area for the annual symposium. Your chosen mentor can back only one candidate per round. The fellowship is run from ETH Zurich, and you can carry out the project at a host institution anywhere in the world. Carlos is not eligible for the 2027 round (PhD expected 2027-03) but should be for the 2028 round.",
+   "duration": "Up to 5 years. The first 2.5 years are a \"pioneer phase\", reviewed with a site visit before the end of year 2. If the review is positive, the remaining 2.5 years are an \"exploitation phase\". The fellowship continues if the fellow takes up a faculty post after the first year.",
+   "salary": "Up to CHF 600,000 over up to 5 years. It covers all legitimate research costs, including the fellow's salary, equipment, travel, consumables and staff.",
    "start_date": null,
    "call_opens": null,
    "deadline": "2027-01-15",
    "rolling": false,
    "dates_estimated": false,
-   "dates_checked": "2026-11-10T13:47:52+00:00",
+   "dates_checked": "2026-11-25T15:55:21+00:00",
    "status": "open",
-   "url": "https://brancoweissfellowship.org/",
+   "url": "https://brancoweissfellowship.org/eligibility",
    "sources": [
     "fellowship catalog",
     "web check"
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -435,7 +435,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -470,7 +470,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -504,7 +504,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -542,7 +542,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -585,7 +585,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -706,7 +706,7 @@ window.POSTDOC_DATA = {
    "salary": null,
    "start_date": null,
    "call_opens": "2026-01-15",
-   "deadline": "2026-12-01",
+   "deadline": "2026-12-31",
    "rolling": true,
    "dates_estimated": false,
    "dates_checked": null,
@@ -720,7 +720,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-17",
+   "last_seen": "2026-11-25",
    "notified_status": "rolling",
    "notified_on": "2026-11-10"
   },
@@ -882,7 +882,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -959,7 +959,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1024,7 +1024,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1089,7 +1089,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1154,7 +1154,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1340,7 +1340,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1569,7 +1569,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1603,7 +1603,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1638,7 +1638,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1673,7 +1673,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1707,7 +1707,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1744,7 +1744,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1781,7 +1781,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -2053,7 +2053,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -2247,6 +2247,76 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
+  },
+  {
+   "id": "7e752b03885c",
+   "kind": "position",
+   "title": "Postdoc in Quantum Estimation Theory and Metrology",
+   "institution": "University of Luxembourg",
+   "country": "Luxembourg",
+   "location": "Luxembourg (Canton), Luxembourg",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [],
+   "relevance": 42,
+   "relevance_reason": "This is a quantum theory postdoc in a preferred country, but quantum estimation and metrology is far from your work on hybrid nanowires and transport.",
+   "summary": "Postdoc in quantum estimation theory and metrology at the University of Luxembourg. The salary is listed as negotiable. The excerpt gives no details on duration, requirements or how to apply.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "Negotiable",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://www.nature.com/naturecareers/job/12867174/postdoc-in-quantum-estimation-theory-and-metrology/?TrackID=12&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "sources": [
+    "Nature Careers"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-11-25",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "46d6183b49a6",
+   "kind": "position",
+   "title": "Research Fellow in Quantum Electronic Structure Theory",
+   "institution": "University of Southampton",
+   "country": "United Kingdom",
+   "location": "Southampton, United Kingdom",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 42,
+   "relevance_reason": "This is a theory post in the UK, but electronic structure theory leans towards chemistry and only loosely overlaps with your mesoscopic superconductivity background.",
+   "summary": "Research Fellow in theoretical chemistry or physics, developing electronic structure methods. The salary is £37,369–£40,704. The excerpt gives no duration or deadline.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "£37,369 to £40,704",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418009/research-fellow-in-quantum-electronic-structure-theory/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "sources": [
+    "Times Higher Education Jobs"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-11-25",
+   "notified_status": null,
+   "notified_on": null
   }
  ],
  "pis": [
@@ -2352,7 +2422,7 @@ window.POSTDOC_DATA = {
    "country": "Portugal",
    "website": "https://amorimbruno.weebly.com/",
    "priority": "normal",
-   "last_searched": "2026-11-09T14:08:43+00:00"
+   "last_searched": "2026-11-25T15:52:53+00:00"
   },
   {
    "name": "Jelena Klinovaja",
@@ -2360,7 +2430,7 @@ window.POSTDOC_DATA = {
    "country": "Switzerland",
    "website": "https://www.quantumtheory.unibas.ch/people/klinovaja/#",
    "priority": "normal",
-   "last_searched": "2026-11-10T13:40:00+00:00"
+   "last_searched": "2026-11-25T15:53:45+00:00"
   }
  ],
  "topics": [
@@ -2378,7 +2448,7 @@ window.POSTDOC_DATA = {
   },
   {
    "name": "Non-Hermitian physics & open quantum systems",
-   "last_searched": "2026-11-17T14:42:42+00:00"
+   "last_searched": "2026-11-25T15:54:38+00:00"
   },
   {
    "name": "Theoretical & computational condensed matter (broad)",
@@ -3609,6 +3679,73 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 30
+  },
+  {
+   "date": "2026-11-25T15:46:50+00:00",
+   "ai_enabled": true,
+   "raw_items": 208,
+   "candidates": 2,
+   "triaged": 2,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Bruno Amorim",
+     "found": 0,
+     "notes": "No open or upcoming postdoc opportunities found in Bruno Amorim's group (CF-UM-UP, Universidade do Minho). His group site (amorimbruno.weebly.com) lists no openings. Recent CF-UM-UP postdoctoral grant (BIPD) calls (16/ECUM/CFUM/2026 SelfDetect4Health, 22/ECUM/CFUM/2026 MuSSHeal, 28/ECUM/CFUM/2026 L…"
+    },
+    {
+     "task": "pi:Jelena Klinovaja",
+     "found": 1,
+     "notes": "I found one new opportunity in or around Klinovaja's group: the NCCR SPIN Postdoctoral Fellowship (AJO #27103).\n\n**NCCR SPIN fellowship.** This is the one to act on. I read the AcademicJobsOnline page on 2026-11-25. It was updated on 2026-11-20 and gives a deadline of 2026-12-31, accepting applicat…"
+    },
+    {
+     "task": "topic:Non-Hermitian physics & open quantum systems",
+     "found": 0,
+     "notes": "I found no open postdoc or fellowship on non-Hermitian physics or open quantum systems in an allowed country that fits you, so the list is empty. I used all 5 searches but only 1 of the 4 page fetches.\n\nLeads I looked at and left out:\n- **Gdańsk (ICTQT, Michał Horodecki's group), open-systems theor…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "branco-weiss",
+     "status": "open",
+     "deadline": "2027-01-15"
+    }
+   ],
+   "new_positions": 2,
+   "emailed": 0,
+   "errors": [
+    "https://www.jobs.ac.uk/search/?keywords=topological+superconductivity&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=topological+s…",
+    "https://www.jobs.ac.uk/search/?keywords=Majorana&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=Majorana&sortOrder=1 (Caused by Re…",
+    "https://www.jobs.ac.uk/search/?keywords=Andreev&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=Andreev&sortOrder=1 (Caused by Resp…",
+    "https://www.jobs.ac.uk/search/?keywords=Josephson+junction&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=Josephson+junction&sortO…",
+    "https://www.jobs.ac.uk/search/?keywords=hybrid+nanowires&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=hybrid+nanowires&sortOrder…",
+    "https://www.jobs.ac.uk/search/?keywords=quantum+transport&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=quantum+transport&sortOrd…",
+    "https://www.jobs.ac.uk/search/?keywords=mesoscopic+physics&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=mesoscopic+physics&sortO…",
+    "https://www.jobs.ac.uk/search/?keywords=non-Hermitian&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=non-Hermitian&sortOrder=1 (Ca…",
+    "https://www.jobs.ac.uk/search/?keywords=open+quantum+systems&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=open+quantum+systems&s…",
+    "https://www.jobs.ac.uk/search/?keywords=condensed+matter+theory&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=condensed+matter+th…",
+    "https://www.jobs.ac.uk/search/?keywords=theoretical+condensed+matter+physics&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=theore…",
+    "https://www.jobs.ac.uk/search/?keywords=qubit+theory+postdoc&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=qubit+theory+postdoc&s…",
+    "https://www.jobs.ac.uk/search/?keywords=quantum+devices+theory&sortOrder=1: HTTPSConnectionPool(host='www.jobs.ac.uk', port=443): Max retries exceeded with url: /search/?keywords=quantum+devices+theo…",
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 38,
+    "output_tokens": 9491,
+    "cache_read_tokens": 138009,
+    "cache_write_tokens": 48691,
+    "web_searches": 13,
+    "web_fetches": 0,
+    "cost_usd": 0.769,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 32
   }
  ]
 };
