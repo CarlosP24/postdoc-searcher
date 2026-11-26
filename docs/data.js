@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-11-25T15:55:21+00:00",
+ "generated_at": "2026-11-26T15:35:09+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -435,7 +435,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -470,7 +470,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -504,7 +504,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -542,7 +542,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -585,7 +585,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -882,7 +882,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -959,7 +959,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1024,7 +1024,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1089,7 +1089,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1136,25 +1136,25 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-   "summary": "The last call (XXXVIII, academic year 2026-2027, published in BOE on 21 Jan 2026) took online applications from about 21 January to 23 February 2026 and is now closed. Its awards were announced in May 2026 and the grants run from 1 Oct 2026. The next call (2027-2028) has not been announced. Going by the 2025 and 2026 cycles, it should open around late January 2027 and close around late February 2027 (estimated dates). The grant pays €2,800 a month net for one year, extendable by a second year, plus one economy return flight per year and travel/medical insurance through the Foundation's travel agency. Carlos meets the nationality rule (Spanish), the field fits (Physics & Mathematics), and his 2025 Copenhagen visit was presumably under a year, so it would not count as a disqualifying stay abroad. The problem is timing: applicants must already hold the PhD when they apply, and his defence is expected in March 2027, just after the probable February 2027 deadline. He is therefore likely ineligible for the 2027 call unless he defends before the deadline. He would be well placed for the 2028 call (around Jan–Feb 2028, start Oct 2028), as long as he has not spent a year or more abroad by then.",
-   "eligibility": "Spanish nationality. Applicants must hold a PhD (Spanish or foreign) at the time of application, counted by thesis defence date, with priority for doctorates from the last ~4 years (2022–2026 in the 2026 call). The grant is meant as a first postdoctoral stay abroad: anyone who has already spent one year or more abroad (by 30 June of the call year) is excluded. Applicants need excellent English or the host country's language and cannot hold other scholarships or similar aid. Fields: Biomedicine, Physics & Mathematics, Chemistry, Biosphere preservation. The host must be a centre abroad that issues an acceptance letter.",
-   "duration": "1 year (1 Oct – 30 Sep), extendable by one more year on request with a favourable report from the Foundation's Scientific Council",
-   "salary": "€2,800/month net, paid to the grantee (or via the host institution, which must pass on the full amount). Also one round-trip economy flight per academic year and travel/medical insurance, both arranged through the Foundation's travel agency. Host PI role: provide an acceptance/incorporation letter for the academic year confirming that no lab bench fees are charged.",
+   "summary": "The 2026-2027 call (XXXVIII, Ciencias de la Vida y de la Materia, which includes Physics) ran from 21 January to 23 February 2026 (BOE 21/01/2026) and is now closed. Grants under it run from 1 October 2026 to 30 September 2027. The next call (XXXIX, 2027-2028) is not announced yet. Based on past cycles (27 Jan to 3 Mar 2025; 21 Jan to 23 Feb 2026), it should open in late January 2027 and close in late February or early March 2027. Carlos meets the Spanish-nationality rule and has not had a long stay abroad. However, applicants must already hold the PhD when they apply, and his is expected in March 2027, so he is likely not eligible for the 2027 call unless he defends before the deadline. His realistic target is the 2028 call (around January to March 2028), with a host such as Flensberg's group in Copenhagen.",
+   "eligibility": "Spanish nationality. Must hold the PhD when applying. Must know English or the host country's language. The grant is meant for a first postdoctoral stay abroad: under the 2025 rules, anyone who had already spent a year or more abroad was excluded. Requires an acceptance or invitation letter from a foreign university or research centre. Fields: Biomedicine, Physics and Mathematics, Chemistry, Biosphere Preservation. No limit on years since the PhD was found.",
+   "duration": "1 year, renewable for a second year on request with a favourable report from the Foundation's Scientific Council (October to September academic year)",
+   "salary": "Monthly stipend (amount not confirmed in the sources found) plus a return economy flight paid by the Foundation; insurance not confirmed",
    "start_date": null,
    "call_opens": "2027-01",
    "deadline": "2027-02",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-11-11T12:56:27+00:00",
+   "dates_checked": "2026-11-26T15:35:09+00:00",
    "status": "upcoming",
-   "url": "https://www.fundacionareces.es/",
+   "url": "https://www.fundacionareces.es/fundacionareces/es/tratarAplicacionConvocatoria.do",
    "sources": [
     "fellowship catalog",
     "web check"
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1256,7 +1256,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-11-26",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1340,7 +1340,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1410,6 +1410,7 @@ window.POSTDOC_DATA = {
     "Anton Akhmerov",
     "Bernard van Heck",
     "Felix von Oppen",
+    "Martin Leijnse",
     "Michele Burrello",
     "Piet Brouwer"
    ],
@@ -1418,7 +1419,8 @@ window.POSTDOC_DATA = {
     "Anton Akhmerov": "★ PI of this offer",
     "Piet Brouwer": "★ PI of this offer",
     "Michele Burrello": "★ PI of this offer",
-    "Bernard van Heck": "★ PI of this offer"
+    "Bernard van Heck": "★ PI of this offer",
+    "Martin Leijnse": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1446,12 +1448,13 @@ window.POSTDOC_DATA = {
     "Web search (pi: Anton Akhmerov)",
     "Web search (pi: Bernard van Heck)",
     "Web search (pi: Felix von Oppen)",
+    "Web search (pi: Martin Leijnse)",
     "Web search (pi: Michele Burrello)",
     "Web search (pi: Piet Brouwer)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-26",
    "notified_status": "upcoming",
    "notified_on": "2026-11-08"
   },
@@ -1569,7 +1572,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1603,7 +1606,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1638,7 +1641,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1673,7 +1676,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1707,7 +1710,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1744,7 +1747,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1781,7 +1784,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1990,6 +1993,76 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
+   "id": "46d6183b49a6",
+   "kind": "position",
+   "title": "Research Fellow in Quantum Electronic Structure Theory",
+   "institution": "University of Southampton",
+   "country": "United Kingdom",
+   "location": "Southampton, United Kingdom",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 42,
+   "relevance_reason": "This is a theory post in the UK, but electronic structure theory leans towards chemistry and only loosely overlaps with your mesoscopic superconductivity background.",
+   "summary": "Research Fellow in theoretical chemistry or physics, developing electronic structure methods. The salary is £37,369–£40,704. The excerpt gives no duration or deadline.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "£37,369 to £40,704",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418009/research-fellow-in-quantum-electronic-structure-theory/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "sources": [
+    "Times Higher Education Jobs"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-11-25",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "7e752b03885c",
+   "kind": "position",
+   "title": "Postdoc in Quantum Estimation Theory and Metrology",
+   "institution": "University of Luxembourg",
+   "country": "Luxembourg",
+   "location": "Luxembourg (Canton), Luxembourg",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [],
+   "relevance": 42,
+   "relevance_reason": "This is a quantum theory postdoc in a preferred country, but quantum estimation and metrology is far from your work on hybrid nanowires and transport.",
+   "summary": "Postdoc in quantum estimation theory and metrology at the University of Luxembourg. The salary is listed as negotiable. The excerpt gives no details on duration, requirements or how to apply.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "Negotiable",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://www.nature.com/naturecareers/job/12867174/postdoc-in-quantum-estimation-theory-and-metrology/?TrackID=12&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "sources": [
+    "Nature Careers"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-11-25",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "e54dbba03613",
    "kind": "position",
    "title": "Postdoctoral Fellow in Quantum Mathematics",
@@ -2053,7 +2126,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-25",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -2150,6 +2223,7 @@ window.POSTDOC_DATA = {
    "pi_notes": {},
    "topics": [
     "Theoretical & computational condensed matter (broad)",
+    "Theory of quantum devices & qubits",
     "Topological superconductivity & Majorana modes"
    ],
    "relevance": 60,
@@ -2161,18 +2235,19 @@ window.POSTDOC_DATA = {
    "start_date": "2027-09",
    "call_opens": "2026-09-03",
    "deadline": "2026-11-22",
-   "rolling": false,
+   "rolling": true,
    "dates_estimated": false,
    "dates_checked": null,
    "status": "closed",
    "url": "https://academicjobsonline.org/ajo/jobs/32594",
    "sources": [
     "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-    "Web search (topic: Quantum transport in mesoscopic systems)"
+    "Web search (topic: Quantum transport in mesoscopic systems)",
+    "Web search (topic: Theory of quantum devices & qubits)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-11-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -2247,76 +2322,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
-  },
-  {
-   "id": "7e752b03885c",
-   "kind": "position",
-   "title": "Postdoc in Quantum Estimation Theory and Metrology",
-   "institution": "University of Luxembourg",
-   "country": "Luxembourg",
-   "location": "Luxembourg (Canton), Luxembourg",
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [],
-   "relevance": 42,
-   "relevance_reason": "This is a quantum theory postdoc in a preferred country, but quantum estimation and metrology is far from your work on hybrid nanowires and transport.",
-   "summary": "Postdoc in quantum estimation theory and metrology at the University of Luxembourg. The salary is listed as negotiable. The excerpt gives no details on duration, requirements or how to apply.",
-   "eligibility": null,
-   "duration": null,
-   "salary": "Negotiable",
-   "start_date": null,
-   "call_opens": null,
-   "deadline": null,
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "unknown",
-   "url": "https://www.nature.com/naturecareers/job/12867174/postdoc-in-quantum-estimation-theory-and-metrology/?TrackID=12&utm_source=rss&utm_medium=feed&utm_campaign=general",
-   "sources": [
-    "Nature Careers"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
-   "id": "46d6183b49a6",
-   "kind": "position",
-   "title": "Research Fellow in Quantum Electronic Structure Theory",
-   "institution": "University of Southampton",
-   "country": "United Kingdom",
-   "location": "Southampton, United Kingdom",
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 42,
-   "relevance_reason": "This is a theory post in the UK, but electronic structure theory leans towards chemistry and only loosely overlaps with your mesoscopic superconductivity background.",
-   "summary": "Research Fellow in theoretical chemistry or physics, developing electronic structure methods. The salary is £37,369–£40,704. The excerpt gives no duration or deadline.",
-   "eligibility": null,
-   "duration": null,
-   "salary": "£37,369 to £40,704",
-   "start_date": null,
-   "call_opens": null,
-   "deadline": null,
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "unknown",
-   "url": "https://www.timeshighereducation.com/unijobs/listing/418009/research-fellow-in-quantum-electronic-structure-theory/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
-   "sources": [
-    "Times Higher Education Jobs"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "notified_status": null,
-   "notified_on": null
   }
  ],
  "pis": [
@@ -2326,7 +2331,7 @@ window.POSTDOC_DATA = {
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "high",
-   "last_searched": "2026-11-23T16:13:59+00:00"
+   "last_searched": "2026-11-26T15:33:32+00:00"
   },
   {
    "name": "Fabian Hassler",
@@ -2414,7 +2419,7 @@ window.POSTDOC_DATA = {
    "country": "Sweden",
    "website": "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/",
    "priority": "high",
-   "last_searched": "2026-11-22T13:29:41+00:00"
+   "last_searched": "2026-11-26T15:30:58+00:00"
   },
   {
    "name": "Bruno Amorim",
@@ -2456,7 +2461,7 @@ window.POSTDOC_DATA = {
   },
   {
    "name": "Theory of quantum devices & qubits",
-   "last_searched": "2026-11-17T14:44:46+00:00"
+   "last_searched": "2026-11-26T15:32:05+00:00"
   }
  ],
  "runs": [
@@ -3742,6 +3747,61 @@ window.POSTDOC_DATA = {
     "web_searches": 13,
     "web_fetches": 0,
     "cost_usd": 0.769,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 32
+  },
+  {
+   "date": "2026-11-26T15:28:05+00:00",
+   "ai_enabled": true,
+   "raw_items": 198,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 1,
+   "search_tasks": [
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "I found no open postdoc in Martin Leijnse's group as of 26 Nov 2026.\n\n- **Lund job portal:** I checked every postdoc currently listed on lu.varbi.com. None is in solid state physics, NanoLund or condensed-matter theory.\n- **Past posting:** An earlier ad, \"Postdoctoral Position in Theory of Supercon…"
+    },
+    {
+     "task": "topic:Theory of quantum devices & qubits",
+     "found": 1,
+     "notes": "Searches covered EURAXESS-style queries, AcademicJobsOnline, the qt.eu jobs board and institutional pages, and turned up few new theory openings. Excluded because the deadline has passed: Sherbrooke/Blais (AJO 28229, Oct/Nov 2026), Aalto cQED theory (June 2026), Palacký Olomouc (Jan 2026), NQCP Cop…"
+    },
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "I found no theory postdoc in Flensberg's group that I could confirm is open as of 2026-11-26. A Jobdanmark mirror (https://jobdanmark.dk/job/postdoctoral-fellowship-in-theoretical-condensed-matter-physics) lists an ERC Synergy-funded theory postdoc at the Center for Quantum Devices on superconducto…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "ramon-areces-abroad",
+     "status": "upcoming",
+     "deadline": "2027-02"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://jobrxiv.org/?feed=job_feed: HTTP 403",
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 62,
+    "output_tokens": 13636,
+    "cache_read_tokens": 317894,
+    "cache_write_tokens": 58591,
+    "web_searches": 19,
+    "web_fetches": 0,
+    "cost_usd": 1.0644,
     "refusals": 0,
     "backend": "claude-code"
    },

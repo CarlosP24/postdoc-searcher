@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -431,7 +431,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -466,7 +466,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -500,7 +500,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -538,7 +538,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -581,7 +581,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -878,7 +878,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -955,7 +955,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -1020,7 +1020,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1085,7 +1085,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1132,25 +1132,25 @@
   "topics": [],
   "relevance": 95,
   "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-  "summary": "The last call (XXXVIII, academic year 2026-2027, published in BOE on 21 Jan 2026) took online applications from about 21 January to 23 February 2026 and is now closed. Its awards were announced in May 2026 and the grants run from 1 Oct 2026. The next call (2027-2028) has not been announced. Going by the 2025 and 2026 cycles, it should open around late January 2027 and close around late February 2027 (estimated dates). The grant pays €2,800 a month net for one year, extendable by a second year, plus one economy return flight per year and travel/medical insurance through the Foundation's travel agency. Carlos meets the nationality rule (Spanish), the field fits (Physics & Mathematics), and his 2025 Copenhagen visit was presumably under a year, so it would not count as a disqualifying stay abroad. The problem is timing: applicants must already hold the PhD when they apply, and his defence is expected in March 2027, just after the probable February 2027 deadline. He is therefore likely ineligible for the 2027 call unless he defends before the deadline. He would be well placed for the 2028 call (around Jan–Feb 2028, start Oct 2028), as long as he has not spent a year or more abroad by then.",
-  "eligibility": "Spanish nationality. Applicants must hold a PhD (Spanish or foreign) at the time of application, counted by thesis defence date, with priority for doctorates from the last ~4 years (2022–2026 in the 2026 call). The grant is meant as a first postdoctoral stay abroad: anyone who has already spent one year or more abroad (by 30 June of the call year) is excluded. Applicants need excellent English or the host country's language and cannot hold other scholarships or similar aid. Fields: Biomedicine, Physics & Mathematics, Chemistry, Biosphere preservation. The host must be a centre abroad that issues an acceptance letter.",
-  "duration": "1 year (1 Oct – 30 Sep), extendable by one more year on request with a favourable report from the Foundation's Scientific Council",
-  "salary": "€2,800/month net, paid to the grantee (or via the host institution, which must pass on the full amount). Also one round-trip economy flight per academic year and travel/medical insurance, both arranged through the Foundation's travel agency. Host PI role: provide an acceptance/incorporation letter for the academic year confirming that no lab bench fees are charged.",
+  "summary": "The 2026-2027 call (XXXVIII, Ciencias de la Vida y de la Materia, which includes Physics) ran from 21 January to 23 February 2026 (BOE 21/01/2026) and is now closed. Grants under it run from 1 October 2026 to 30 September 2027. The next call (XXXIX, 2027-2028) is not announced yet. Based on past cycles (27 Jan to 3 Mar 2025; 21 Jan to 23 Feb 2026), it should open in late January 2027 and close in late February or early March 2027. Carlos meets the Spanish-nationality rule and has not had a long stay abroad. However, applicants must already hold the PhD when they apply, and his is expected in March 2027, so he is likely not eligible for the 2027 call unless he defends before the deadline. His realistic target is the 2028 call (around January to March 2028), with a host such as Flensberg's group in Copenhagen.",
+  "eligibility": "Spanish nationality. Must hold the PhD when applying. Must know English or the host country's language. The grant is meant for a first postdoctoral stay abroad: under the 2025 rules, anyone who had already spent a year or more abroad was excluded. Requires an acceptance or invitation letter from a foreign university or research centre. Fields: Biomedicine, Physics and Mathematics, Chemistry, Biosphere Preservation. No limit on years since the PhD was found.",
+  "duration": "1 year, renewable for a second year on request with a favourable report from the Foundation's Scientific Council (October to September academic year)",
+  "salary": "Monthly stipend (amount not confirmed in the sources found) plus a return economy flight paid by the Foundation; insurance not confirmed",
   "start_date": null,
   "call_opens": "2027-01",
   "deadline": "2027-02",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-11-11T12:56:27+00:00",
+  "dates_checked": "2026-11-26T15:35:09+00:00",
   "status": "upcoming",
-  "url": "https://www.fundacionareces.es/",
+  "url": "https://www.fundacionareces.es/fundacionareces/es/tratarAplicacionConvocatoria.do",
   "sources": [
    "fellowship catalog",
    "web check"
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1252,7 +1252,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-23",
+  "last_seen": "2026-11-26",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1336,7 +1336,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1406,6 +1406,7 @@
    "Anton Akhmerov",
    "Bernard van Heck",
    "Felix von Oppen",
+   "Martin Leijnse",
    "Michele Burrello",
    "Piet Brouwer"
   ],
@@ -1414,7 +1415,8 @@
    "Anton Akhmerov": "★ PI of this offer",
    "Piet Brouwer": "★ PI of this offer",
    "Michele Burrello": "★ PI of this offer",
-   "Bernard van Heck": "★ PI of this offer"
+   "Bernard van Heck": "★ PI of this offer",
+   "Martin Leijnse": "★ PI of this offer"
   },
   "topics": [
    "Hybrid semiconductor–superconductor nanostructures",
@@ -1442,12 +1444,13 @@
    "Web search (pi: Anton Akhmerov)",
    "Web search (pi: Bernard van Heck)",
    "Web search (pi: Felix von Oppen)",
+   "Web search (pi: Martin Leijnse)",
    "Web search (pi: Michele Burrello)",
    "Web search (pi: Piet Brouwer)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-08",
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-11-26",
   "notified_status": "upcoming",
   "notified_on": "2026-11-08"
  },
@@ -1565,7 +1568,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1599,7 +1602,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1634,7 +1637,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1669,7 +1672,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1703,7 +1706,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1740,7 +1743,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1777,7 +1780,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -2119,7 +2122,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -2216,6 +2219,7 @@
   "pi_notes": {},
   "topics": [
    "Theoretical & computational condensed matter (broad)",
+   "Theory of quantum devices & qubits",
    "Topological superconductivity & Majorana modes"
   ],
   "relevance": 60,
@@ -2227,18 +2231,19 @@
   "start_date": "2027-09",
   "call_opens": "2026-09-03",
   "deadline": "2026-11-22",
-  "rolling": false,
+  "rolling": true,
   "dates_estimated": false,
   "dates_checked": null,
   "status": "closed",
   "url": "https://academicjobsonline.org/ajo/jobs/32594",
   "sources": [
    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-   "Web search (topic: Quantum transport in mesoscopic systems)"
+   "Web search (topic: Quantum transport in mesoscopic systems)",
+   "Web search (topic: Theory of quantum devices & qubits)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-11-06",
+  "last_seen": "2026-11-26",
   "notified_status": null,
   "notified_on": null
  },
