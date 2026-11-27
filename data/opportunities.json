@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -181,6 +181,43 @@
   "fellowship_id": null,
   "first_seen": "2026-11-20",
   "last_seen": "2026-11-20",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "e366ab019f96",
+  "kind": "position",
+  "title": "Postdoctoral Research Associate in Quantum Condensed Matter Theory (up to three positions)",
+  "institution": "University of Oxford, Rudolf Peierls Centre for Theoretical Physics (Oxford Quantum Condensed Matter Theory group)",
+  "country": "United Kingdom",
+  "location": "Oxford",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theoretical & computational condensed matter (broad)",
+   "Topological superconductivity & Majorana modes"
+  ],
+  "relevance": 55,
+  "relevance_reason": "This is a prestigious condensed-matter theory post with a topological-phases and quantum-device angle that fits your 2027 PhD timing, but it leans toward many-body and quantum-information methods rather than hybrid nanowires or transport.",
+  "summary": "Up to three 2-year fixed-term theory postdocs (extension possible) on strongly correlated topological phases, quantum information in many-body systems and non-equilibrium dynamics, including how new phases can be realised in quantum computing devices. The start date is 1 October 2027 or by agreement. Apply through Oxford's CoreHR portal, not AcademicJobsOnline, with a CV and a supporting statement that addresses the selection criteria. Two referees email tp-recruitment@physics.ox.ac.uk. The deadline is 11 Dec 2026 at noon GMT.",
+  "eligibility": "PhD/DPhil in physics or a related field, or close to completing one; strong background in theoretical physics and analytical and/or numerical methods",
+  "duration": "2 years (possible extension subject to funding)",
+  "salary": null,
+  "start_date": "2027-10-01",
+  "call_opens": null,
+  "deadline": "2026-12-11",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "open",
+  "url": "https://academicjobsonline.org/ajo/jobs/33537",
+  "sources": [
+   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -431,42 +468,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
-  "notified_status": null,
-  "notified_on": null
- },
- {
-  "id": "fellowship-juan-de-la-cierva",
-  "kind": "fellowship",
-  "title": "Ayudas Juan de la Cierva",
-  "institution": "Agencia Estatal de Investigación (Spain)",
-  "country": "Spain",
-  "location": null,
-  "pi": null,
-  "matched_pis": [],
-  "pi_notes": {},
-  "topics": [],
-  "relevance": 30,
-  "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-  "summary": "The Juan de la Cierva 2026 call is open now. The AEI approved it by resolution of 25 September 2026. Candidates fill in the form from 12 to 26 November 2026 (14:00, Spanish peninsular time). The host institution then signs and submits the application by 3 December 2026, and many universities set earlier internal deadlines. There are up to 500 three-year contracts, funded at €35,700 per year for salary plus employer social security, with an extra €15,000 for research costs.\n\nCarlos does not appear eligible for this round. The general track needs a PhD obtained between 1 January 2024 and 31 December 2026, and these calls normally require the PhD to be held by the application deadline (the pages I checked did not confirm this point). His defence is expected in March 2027, so he misses both dates.\n\nHis realistic target is the 2027 call. Going by the 2025 and 2026 cycles, it should open around November 2027 with a candidate window of about two weeks, and a PhD from 2027 should fall inside its window (estimated, not announced). He will need a host centre other than ICMM-CSIC, and a move within CSIC would probably need a written case for genuine mobility, as the 2025 call required. The tutor's and group's CVs and track record carry heavy weight in the evaluation.",
-  "eligibility": "Applicants need a doctorate obtained between 1 January 2024 and 31 December 2026 (general track and JDC-INIA-CCAA track). For the disability track (33% or more) the window runs from 1 January 2023. The window can be extended for documented interruptions such as parental leave or illness. The PhD normally has to be held by the end of the application period. Mobility rule: the hiring centre should differ from the PhD centre. The 2025 call asked for a justification report when the move was within the same public research body (such as CSIC) or a mixed centre. I could not confirm the 2026 wording on this. Host institutions are Spanish universities, public research bodies and other eligible R&D centres.",
-  "duration": "3 years, full-time employment contract",
-  "salary": "€35,700 per year from the AEI to cover salary and employer social security (the host can add to it), plus €15,000 for research costs. The total budget is €61.05M for up to 500 grants, including 9 for the disability track and 9 for the JDC-INIA-CCAA track. Minimum gross salary is about €31,200 per year, according to a secondary source.",
-  "start_date": null,
-  "call_opens": "2026-11-12",
-  "deadline": "2026-11-26",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": "2026-11-15T12:56:32+00:00",
-  "status": "open",
-  "url": "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-juan-cierva-2026",
-  "sources": [
-   "fellowship catalog",
-   "web check"
-  ],
-  "fellowship_id": "juan-de-la-cierva",
-  "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -500,7 +502,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -538,7 +540,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -581,7 +583,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -702,7 +704,7 @@
   "salary": null,
   "start_date": null,
   "call_opens": "2026-01-15",
-  "deadline": "2026-12-31",
+  "deadline": "2026-12-01",
   "rolling": true,
   "dates_estimated": false,
   "dates_checked": null,
@@ -712,11 +714,12 @@
    "Web search (pi: Jelena Klinovaja)",
    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
    "Web search (topic: Non-Hermitian physics & open quantum systems)",
-   "Web search (topic: Theory of quantum devices & qubits)"
+   "Web search (topic: Theory of quantum devices & qubits)",
+   "Web search (topic: Topological superconductivity & Majorana modes)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-10",
-  "last_seen": "2026-11-25",
+  "last_seen": "2026-11-27",
   "notified_status": "rolling",
   "notified_on": "2026-11-10"
  },
@@ -745,7 +748,7 @@
   "summary": "This is an independent postdoc fellowship from the Humboldt Foundation, held at a German host institution, with a monthly stipend plus extra allowances. You can apply at any time with a research proposal and a hosting agreement from the host (here Piet Brouwer, AG Brouwer, FU Berlin). The foundation takes about 4-7 months to decide. No current funded postdoc vacancy is posted by the group; its Brouwer-Postdoc-2026 ad closed on 2026-01-26.",
   "eligibility": "Non-German researchers who finished their PhD within the last 4 years. The PhD must be complete when you apply, so this only opens to you after your defence (expected 2027-03). You need a host agreement and research plan agreed with Piet Brouwer.",
   "duration": "6-24 months",
-  "salary": null,
+  "salary": "Humboldt monthly stipend",
   "start_date": null,
   "call_opens": null,
   "deadline": null,
@@ -756,11 +759,12 @@
   "url": "https://www.humboldt-foundation.org/en/apply/sponsorship-programmes/humboldt-research-fellowship",
   "sources": [
    "Web search (pi: Piet Brouwer)",
-   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
+   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
+   "Web search (topic: Topological superconductivity & Majorana modes)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-10",
-  "last_seen": "2026-11-12",
+  "last_seen": "2026-11-27",
   "notified_status": "rolling",
   "notified_on": "2026-11-10"
  },
@@ -878,7 +882,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -955,7 +959,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -1002,16 +1006,16 @@
   "topics": [],
   "relevance": 95,
   "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-  "summary": "The 2026 FUNDAME call for postdoctoral research grants at universities and centres abroad (30 grants) is closed. fundame.org marks it \"CONVOCATORIA CERRADA\". Its terms were published in March 2026 and applications closed in April 2026: one university office gives 17 April, another source gives an internal deadline of 23 April and an official one of 30 April. No 2027 call has been announced. Based on the 2026 cycle, the next call would likely open around March 2027 and close around late April 2027. The grant pays a monthly stipend of €2,000–3,600 depending on the destination, plus up to €3,100 for travel and travel insurance, for a 12–24 month stay. The candidate does not appear eligible. He meets the Spanish nationality rule, but the 2026 call only covered agriculture and livestock, marine sciences, health sciences and food technology, so theoretical condensed matter physics is excluded. He also expects his PhD in March 2027, so he would barely hold it, if at all, by a 2027 deadline. This call is not a realistic option unless a future call adds physics.",
-  "eligibility": "Spanish nationality. Applicants must hold a PhD from any Spanish university, or a Spanish health specialty title (MIR, BIR, FIR, PIR, QIR, RFIR); foreign degrees must be recognised in Spain. Applicants must be accepted by the host institution abroad and have a good command of the host country's language or the working language of the host centre. In 2026 the eligible fields were limited to agriculture and livestock, marine sciences, health sciences and food technology. No rule on years since PhD or mobility history was found in the sources checked.",
-  "duration": "12–24 months",
-  "salary": "Monthly stipend of €2,000–3,600 depending on destination, plus travel costs up to €3,100 and travel insurance for the duration of the stay.",
+  "summary": "The 2026 FUNDAME call for postdoctoral research grants at universities and centres abroad is closed. It offered 30 grants and ran from 2 March 2026 (09:00) to 17 April 2026; the deadline was then extended to 3 May 2026. Awards were announced at the end of September 2026 and grantees must start at the host centre in January–March 2027. The 2027 call has not been announced yet. If it follows past cycles, it should open in early March 2027 with a deadline in mid/late April 2027 (estimate). Carlos meets the formal requirements: he is Spanish, his PhD from a Spanish university is due in March 2027 (it only needs to be held by the award date), and he has not held a postdoc abroad for more than 12 months. However, the call only covers four thematic areas: Agriculture & livestock, Marine sciences, Health sciences and Food technology. Theoretical condensed matter physics is not one of them, so he is effectively not eligible unless future calls add physics.",
+  "eligibility": "Spanish nationality. A doctorate from a Spanish university (or a recognised/validated foreign one), or a health specialty title (MIR, BIR, FIR, PIR, QIR, RFIR), held by the award date. Admission to a foreign university or research centre for the requested period. Good command of the host country's language or another working language. Applicants must not have held another postdoctoral grant or contract abroad for more than 12 months. No explicit limit on years since PhD was found. Applicants choose one thematic area only, and the 2026 areas were Agriculture & livestock, Marine sciences, Health sciences and Food technology (physics is not included). Host PI role: provides proof of admission (acceptance letter) for the requested period.",
+  "duration": "12–24 months; start at the host centre in January–March of the year after the award (2027 for the 2026 call)",
+  "salary": "Monthly allowance that depends on the destination country (2026 rates): USA €3,600; UK €3,200; Switzerland €3,000; Canada €2,900; Germany, Denmark, Netherlands, France, Italy, Sweden, Norway, Finland, Belgium, Austria, Ireland €2,800. Plus a one-off travel and installation allowance of €3,100, and travel/health insurance paid by the foundation.",
   "start_date": null,
   "call_opens": "2027-03",
   "deadline": "2027-04",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-11-12T14:01:37+00:00",
+  "dates_checked": "2026-11-27T15:24:17+00:00",
   "status": "upcoming",
   "url": "https://fundame.org/convocatoria-de-becas-de-investigacion-en-universidades-y-centros-en-el-extranjero-2026/",
   "sources": [
@@ -1020,7 +1024,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1085,7 +1089,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1150,7 +1154,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1181,7 +1185,7 @@
   "duration": "12-24 months (MSCA European Fellowship)",
   "salary": "MSCA living, mobility and family allowances, paid at the Netherlands country coefficient",
   "start_date": null,
-  "call_opens": "2027-04-07",
+  "call_opens": "2027-04",
   "deadline": "2027-09-08",
   "rolling": false,
   "dates_estimated": false,
@@ -1195,7 +1199,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-11-27",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1234,7 +1238,7 @@
   "summary": "This is an EU-funded independent fellowship. You write the proposal together with a host supervisor, here Karsten Flensberg at the Niels Bohr Institute. One aggregator lists the 2027 call as planned to open on 2027-04-07 and close on 2027-09-08; these dates are provisional, so check them on the official EU Funding & Tenders portal. The fellowship pays a living allowance, a mobility allowance and research costs, all set by the EU. To apply, contact Flensberg well before the call opens to agree on a project, for example continuing your non-Hermitian transport work in hybrid devices.",
   "eligibility": "You must hold a PhD by the call deadline and have at most 8 years of experience since the PhD. Mobility rule: you can't have lived or worked in Denmark for more than 12 months in the 36 months before the deadline. A short research visit in 2025 should not break this rule.",
   "duration": "12-24 months (European Fellowship)",
-  "salary": null,
+  "salary": "EU living allowance plus mobility, research and family allowances (MSCA rates)",
   "start_date": null,
   "call_opens": "2027-04",
   "deadline": "2027-09",
@@ -1248,11 +1252,12 @@
    "Web search (pi: Felix von Oppen)",
    "Web search (pi: Karsten Flensberg)",
    "Web search (pi: Martin Leijnse)",
-   "Web search (pi: Piet Brouwer)"
+   "Web search (pi: Piet Brouwer)",
+   "Web search (topic: Topological superconductivity & Majorana modes)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1265,16 +1270,18 @@
   "location": "Delft",
   "pi": "Michael Wimmer",
   "matched_pis": [
-   "Michael Wimmer"
+   "Michael Wimmer",
+   "Piet Brouwer"
   ],
   "pi_notes": {
-   "Michael Wimmer": "★ PI of this offer"
+   "Michael Wimmer": "★ PI of this offer",
+   "Piet Brouwer": "★ PI of this offer"
   },
   "topics": [
-   "Topological superconductivity & Majorana modes",
    "Hybrid semiconductor–superconductor nanostructures",
    "Quantum transport in mesoscopic systems",
-   "Theoretical & computational condensed matter (broad)"
+   "Theoretical & computational condensed matter (broad)",
+   "Topological superconductivity & Majorana modes"
   ],
   "relevance": 88,
   "relevance_reason": "The host is a listed PI whose theory group works on Majoranas, Kitaev chains and quantum transport alongside Delft experiments, and you are eligible for MSCA mobility. It scores below 90 only because it is a competitive fellowship you would need to win, not a funded post.",
@@ -1291,11 +1298,12 @@
   "status": "upcoming",
   "url": "https://www.horizon-europe.gouv.fr/msca-postdoctoral-fellowships-2027-42993",
   "sources": [
-   "Web search (pi: Michael Wimmer)"
+   "Web search (pi: Michael Wimmer)",
+   "Web search (pi: Piet Brouwer)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-15",
-  "last_seen": "2026-11-15",
+  "last_seen": "2026-11-27",
   "notified_status": "upcoming",
   "notified_on": "2026-11-15"
  },
@@ -1336,7 +1344,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1568,7 +1576,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1602,7 +1610,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1637,7 +1645,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1672,7 +1680,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1706,7 +1714,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1743,7 +1751,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1780,7 +1788,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -2093,6 +2101,41 @@
   "notified_on": null
  },
  {
+  "id": "fellowship-juan-de-la-cierva",
+  "kind": "fellowship",
+  "title": "Ayudas Juan de la Cierva",
+  "institution": "Agencia Estatal de Investigación (Spain)",
+  "country": "Spain",
+  "location": null,
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [],
+  "relevance": 30,
+  "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
+  "summary": "The Juan de la Cierva 2026 call is open now. The AEI approved it by resolution of 25 September 2026. Candidates fill in the form from 12 to 26 November 2026 (14:00, Spanish peninsular time). The host institution then signs and submits the application by 3 December 2026, and many universities set earlier internal deadlines. There are up to 500 three-year contracts, funded at €35,700 per year for salary plus employer social security, with an extra €15,000 for research costs.\n\nCarlos does not appear eligible for this round. The general track needs a PhD obtained between 1 January 2024 and 31 December 2026, and these calls normally require the PhD to be held by the application deadline (the pages I checked did not confirm this point). His defence is expected in March 2027, so he misses both dates.\n\nHis realistic target is the 2027 call. Going by the 2025 and 2026 cycles, it should open around November 2027 with a candidate window of about two weeks, and a PhD from 2027 should fall inside its window (estimated, not announced). He will need a host centre other than ICMM-CSIC, and a move within CSIC would probably need a written case for genuine mobility, as the 2025 call required. The tutor's and group's CVs and track record carry heavy weight in the evaluation.",
+  "eligibility": "Applicants need a doctorate obtained between 1 January 2024 and 31 December 2026 (general track and JDC-INIA-CCAA track). For the disability track (33% or more) the window runs from 1 January 2023. The window can be extended for documented interruptions such as parental leave or illness. The PhD normally has to be held by the end of the application period. Mobility rule: the hiring centre should differ from the PhD centre. The 2025 call asked for a justification report when the move was within the same public research body (such as CSIC) or a mixed centre. I could not confirm the 2026 wording on this. Host institutions are Spanish universities, public research bodies and other eligible R&D centres.",
+  "duration": "3 years, full-time employment contract",
+  "salary": "€35,700 per year from the AEI to cover salary and employer social security (the host can add to it), plus €15,000 for research costs. The total budget is €61.05M for up to 500 grants, including 9 for the disability track and 9 for the JDC-INIA-CCAA track. Minimum gross salary is about €31,200 per year, according to a secondary source.",
+  "start_date": null,
+  "call_opens": null,
+  "deadline": null,
+  "rolling": false,
+  "dates_estimated": true,
+  "dates_checked": "2026-11-15T12:56:32+00:00",
+  "status": "unknown",
+  "url": "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-juan-cierva-2026",
+  "sources": [
+   "fellowship catalog",
+   "web check"
+  ],
+  "fellowship_id": "juan-de-la-cierva",
+  "first_seen": "2026-11-04",
+  "last_seen": "2026-11-27",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
   "id": "fellowship-pappalardo-mit",
   "kind": "fellowship",
   "title": "Pappalardo Fellowships in Physics (MIT)",
@@ -2122,7 +2165,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -2244,6 +2287,43 @@
   "fellowship_id": null,
   "first_seen": "2026-11-06",
   "last_seen": "2026-11-26",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "e84f95aad43b",
+  "kind": "position",
+  "title": "Postdoc position in topological-insulator-based Majorana devices (Ando group)",
+  "institution": "University of Cologne",
+  "country": "Germany",
+  "location": "Cologne",
+  "pi": "Yoichi Ando",
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Topological superconductivity & Majorana modes",
+   "Hybrid semiconductor–superconductor nanostructures"
+  ],
+  "relevance": 43,
+  "relevance_reason": "The topic matches exactly, but it is an experimental post and the deadline has passed, so it is not a realistic application.",
+  "summary": "An experimental postdoc studying the non-Abelian nature of Majorana zero modes in topological insulator–superconductor hybrid devices. The deadline (30 July 2026) has passed; it is listed only so you know the group is active.",
+  "eligibility": "Experimental postdoc",
+  "duration": null,
+  "salary": null,
+  "start_date": "2026-11-01",
+  "call_opens": null,
+  "deadline": "2026-07-30",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://www.quantiki.org/position/postdoc-position-topological-insulator-based-majorana-devices-university-cologne",
+  "sources": [
+   "Web search (topic: Topological superconductivity & Majorana modes)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-11-27",
   "notified_status": null,
   "notified_on": null
  },
