@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-11-28T14:26:22+00:00",
+ "generated_at": "2026-11-29T14:29:50+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -472,7 +472,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -489,24 +489,25 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 30,
    "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-   "summary": "Within ~4 years of the PhD viva. Check the current UK-connection requirement for applicants without a UK PhD. Duration: 3 years. Funding: 50% of salary from Leverhulme, matched by the host institution, plus research expenses. Call: Opens ~autumn; deadline ~February.",
-   "eligibility": "Within ~4 years of the PhD viva. Check the current UK-connection requirement for applicants without a UK PhD.",
-   "duration": "3 years",
-   "salary": "50% of salary from Leverhulme, matched by the host institution, plus research expenses.",
+   "summary": "The 2027 round of the Leverhulme Early Career Fellowships is not open yet. Several UK universities say the Leverhulme online form opens on 1 January 2027 and closes at 4pm on 18 February 2027. Fellowships last 3 years, must start between 1 September 2027 and 1 May 2028, and outcomes come from mid-May 2027. Most hosts run internal selection rounds that close in autumn 2026, and many of these have already passed. I could not open the official Leverhulme page (it returned an error), so these dates come from the universities' own pages. The candidate appears NOT eligible as things stand: applicants without a UK degree must have held a UK academic post that started at least 4 months before the deadline. He has a Spanish PhD and no UK post. His thesis would also have to be submitted for examination by the deadline, and his expected PhD date is March 2027. He could only become eligible in a later round, for example if he takes up a UK postdoc first, as long as he has not had 3 or more years of postdoc posts by then.",
+   "eligibility": "Thesis submitted for examination no more than 4 years before the deadline (for 2027: on or after 18 Feb 2023 and by 18 Feb 2027; career breaks can extend this), and the doctorate must be held by the time the fellowship starts. You must hold a degree from a UK university. If you do not, you must hold a UK academic post that began at least 4 months before the deadline (for 2027 this means the post must have started by October 2026). Not eligible: anyone who has held a permanent full-time academic post, or postdoc posts adding up to 3 or more years. Applicants who have not moved institution since their undergraduate studies are normally expected to choose a new host. All subjects are eligible except clinical medicine.",
+   "duration": "3 years, full-time, not renewable (start between 1 Sep 2027 and 1 May 2028)",
+   "salary": "Leverhulme pays 100% of salary in Year 1, up to £56,000, and 50% in Years 2 and 3, up to £28,000 a year. The host institution must pay the other 50% in Years 2 and 3, plus any salary above £56,000, and this match cannot come from UKRI or other public funds. Research expenses are also available; the amount was not confirmed on the pages I could read.",
    "start_date": null,
-   "call_opens": "2026-11-01",
-   "deadline": "2027-02-28",
+   "call_opens": "2027-01-01",
+   "deadline": "2027-02-18",
    "rolling": false,
-   "dates_estimated": true,
-   "dates_checked": null,
-   "status": "open",
+   "dates_estimated": false,
+   "dates_checked": "2026-11-29T14:29:50+00:00",
+   "status": "upcoming",
    "url": "https://www.leverhulme.ac.uk/early-career-fellowships",
    "sources": [
-    "fellowship catalog"
+    "fellowship catalog",
+    "web check"
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -544,7 +545,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -587,7 +588,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -886,7 +887,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -963,7 +964,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1028,7 +1029,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1093,7 +1094,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1158,7 +1159,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1261,7 +1262,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-29",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1348,7 +1349,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1405,6 +1406,49 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-19",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
+  },
+  {
+   "id": "9428e54328cc",
+   "kind": "fellowship",
+   "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by Bernard van Heck at Sapienza",
+   "institution": "Dipartimento di Fisica, Sapienza Università di Roma",
+   "country": "Italy",
+   "location": "Rome, Italy",
+   "pi": "Bernard van Heck",
+   "matched_pis": [
+    "Bernard van Heck"
+   ],
+   "pi_notes": {
+    "Bernard van Heck": "★ PI of this offer"
+   },
+   "topics": [
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Quantum transport in mesoscopic systems",
+    "Theory of quantum devices & qubits",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 85,
+   "relevance_reason": "You'd write a prestigious independent fellowship with a listed PI whose work on Majoranas and Andreev qubits is close to your full-shell nanowire research, and the 2027 call timing fits your expected PhD date.",
+   "summary": "This is a self-written Marie Skłodowska-Curie European Postdoctoral Fellowship, with Bernard van Heck (now Associate Professor at Sapienza) as host supervisor. It funds 12-24 months at the standard MSCA living, mobility and family allowances. The 2027 call has not been officially announced yet. Going by past cycles it should open around April 2027 and close around early-mid September 2027. Sapienza's International Research Office runs an MSCA-PF Grant Writing Lab and info days for applicants who choose Sapienza as host. First step is to email van Heck (bernard.vanheck@uniroma1.it) to agree a joint project.",
+   "eligibility": "PhD awarded by the call deadline; at most 8 years since PhD; MSCA mobility rule: no residence or main activity in Italy for more than 12 months in the 36 months before the deadline. Carlos (PhD expected 2027-03, has lived in Spain) should meet these.",
+   "duration": "12-24 months (European Fellowship, standard MSCA-PF rules)",
+   "salary": null,
+   "start_date": null,
+   "call_opens": "2027-04-07",
+   "deadline": "2027-09-08",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "upcoming",
+   "url": "https://www.uniroma1.it/en/pagina/mscasapienza-2026",
+   "sources": [
+    "Web search (pi: Bernard van Heck)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-11-28",
+   "notified_status": "upcoming",
+   "notified_on": "2026-11-11"
   },
   {
    "id": "b92aafeee7ae",
@@ -1465,52 +1509,9 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": "upcoming",
    "notified_on": "2026-11-08"
-  },
-  {
-   "id": "9428e54328cc",
-   "kind": "fellowship",
-   "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by Bernard van Heck at Sapienza",
-   "institution": "Dipartimento di Fisica, Sapienza Università di Roma",
-   "country": "Italy",
-   "location": "Rome, Italy",
-   "pi": "Bernard van Heck",
-   "matched_pis": [
-    "Bernard van Heck"
-   ],
-   "pi_notes": {
-    "Bernard van Heck": "★ PI of this offer"
-   },
-   "topics": [
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Quantum transport in mesoscopic systems",
-    "Theory of quantum devices & qubits",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 85,
-   "relevance_reason": "You'd write a prestigious independent fellowship with a listed PI whose work on Majoranas and Andreev qubits is close to your full-shell nanowire research, and the 2027 call timing fits your expected PhD date.",
-   "summary": "This is a self-written Marie Skłodowska-Curie European Postdoctoral Fellowship, with Bernard van Heck (now Associate Professor at Sapienza) as host supervisor. It funds 12-24 months at the standard MSCA living, mobility and family allowances. The 2027 call has not been officially announced yet. Going by past cycles it should open around April 2027 and close around early-mid September 2027. Sapienza's International Research Office runs an MSCA-PF Grant Writing Lab and info days for applicants who choose Sapienza as host. First step is to email van Heck (bernard.vanheck@uniroma1.it) to agree a joint project.",
-   "eligibility": "PhD awarded by the call deadline; at most 8 years since PhD; MSCA mobility rule: no residence or main activity in Italy for more than 12 months in the 36 months before the deadline. Carlos (PhD expected 2027-03, has lived in Spain) should meet these.",
-   "duration": "12-24 months (European Fellowship, standard MSCA-PF rules)",
-   "salary": null,
-   "start_date": null,
-   "call_opens": "2027-04-07",
-   "deadline": "2027-09-08",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "upcoming",
-   "url": "https://www.uniroma1.it/en/pagina/mscasapienza-2026",
-   "sources": [
-    "Web search (pi: Bernard van Heck)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
-   "notified_status": "upcoming",
-   "notified_on": "2026-11-11"
   },
   {
    "id": "4ca39c3d0fae",
@@ -1583,7 +1584,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1617,7 +1618,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1652,7 +1653,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1687,7 +1688,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1721,7 +1722,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1758,7 +1759,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1795,7 +1796,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -2138,7 +2139,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -2172,7 +2173,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -2272,8 +2273,8 @@ window.POSTDOC_DATA = {
     "Theory of quantum devices & qubits",
     "Topological superconductivity & Majorana modes"
    ],
-   "relevance": 60,
-   "relevance_reason": "A strong broad condensed-matter theory call that includes topological phases and superconductivity, but none of the groups focuses on hybrid nanowire devices or works closely with such experiments.",
+   "relevance": 62,
+   "relevance_reason": "This is a top theory group covering superconductivity and topological phases, though not hybrid nanowires specifically; the official deadline has passed, but late applications are still being considered.",
    "summary": "A joint call for postdoctoral positions across the TUM theory groups of Classen, Knap, Knolle, Kraus, Moudgalya, Ljubotina, Pollmann and Rabl. Topics include quantum many-body systems, topological phases, superconductivity, quantum materials and the verification of quantum devices. Start is Fall 2027 (flexible) and pay follows TV-L. Apply on AcademicJobsOnline with a CV, research statement, publication list and two reference letters by 22 Nov 2026; later applications may also be considered.",
    "eligibility": "PhD in physics or a related field",
    "duration": null,
@@ -2289,11 +2290,12 @@ window.POSTDOC_DATA = {
    "sources": [
     "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
     "Web search (topic: Quantum transport in mesoscopic systems)",
+    "Web search (topic: Theoretical & computational condensed matter (broad))",
     "Web search (topic: Theory of quantum devices & qubits)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -2405,6 +2407,82 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
+  },
+  {
+   "id": "e0a77e0f66de",
+   "kind": "position",
+   "title": "Postdoc in computational physics – Division of Condensed Matter and Materials Theory",
+   "institution": "Chalmers University of Technology",
+   "country": "Sweden",
+   "location": "Gothenburg",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 42,
+   "relevance_reason": "It is computational condensed matter, but it centres on materials and electronic-structure work rather than mesoscopic superconductivity, and the deadline is tomorrow.",
+   "summary": "This is a two-year postdoc in Chalmers' Condensed Matter and Materials Theory division, with a possible one-year extension. The work focuses on atomistic materials simulation, electronic-structure calculations and machine-learning methods. The deadline is 30 November 2026 (tomorrow), so verify on the Chalmers job portal.",
+   "eligibility": "PhD in physics or related; experience in computational materials science or condensed matter physics",
+   "duration": "2 years (possible 1-year extension)",
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2026-11-30",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://phdfinder.com/2026/11/28/sweden-postdoc-position-in-computational-physics-at-chalmers/",
+   "sources": [
+    "Web search (topic: Theoretical & computational condensed matter (broad))"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "9344b2c2ff0e",
+   "kind": "position",
+   "title": "Postdoctoral position in theoretical physics at ENS (ANR GTB project)",
+   "institution": "École Normale Supérieure, Laboratoire de Physique (LPENS)",
+   "country": "France",
+   "location": "Paris",
+   "pi": null,
+   "matched_pis": [
+    "Pascal Simon"
+   ],
+   "pi_notes": {
+    "Pascal Simon": "same institution — ask whether you could join / collaborate"
+   },
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 40,
+   "relevance_reason": "The post is mainly QFT and bootstrap work; condensed matter theory is only one of the listed areas, so the fit is weak.",
+   "summary": "This is a three-year theory postdoc at LPENS, funded by the ANR Gauge Theory Bootstrap project. The listed areas include quantum field theory, condensed matter theory, mathematical and statistical physics, and high-energy physics. It starts in September 2027. Apply on AcademicJobsOnline with a cover letter, research statement, CV and two reference letters by 20 December 2026; interviews are in mid-January 2027.",
+   "eligibility": "PhD in theoretical physics or closely related field by start date",
+   "duration": "3 years",
+   "salary": "Internationally competitive salary plus travel fund",
+   "start_date": "2027-09",
+   "call_opens": null,
+   "deadline": "2026-12-20",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://academicjobsonline.org/ajo/jobs/33109",
+   "sources": [
+    "Web search (topic: Theoretical & computational condensed matter (broad))"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified_status": null,
+   "notified_on": null
   }
  ],
  "pis": [
@@ -2414,7 +2492,7 @@ window.POSTDOC_DATA = {
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "high",
-   "last_searched": "2026-11-26T15:33:32+00:00"
+   "last_searched": "2026-11-29T14:28:05+00:00"
   },
   {
    "name": "Fabian Hassler",
@@ -2502,7 +2580,7 @@ window.POSTDOC_DATA = {
    "country": "Sweden",
    "website": "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/",
    "priority": "high",
-   "last_searched": "2026-11-26T15:30:58+00:00"
+   "last_searched": "2026-11-29T14:29:12+00:00"
   },
   {
    "name": "Bruno Amorim",
@@ -2540,7 +2618,7 @@ window.POSTDOC_DATA = {
   },
   {
    "name": "Theoretical & computational condensed matter (broad)",
-   "last_searched": "2026-11-18T14:22:25+00:00"
+   "last_searched": "2026-11-29T14:26:51+00:00"
   },
   {
    "name": "Theory of quantum devices & qubits",
@@ -3998,6 +4076,60 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 33
+  },
+  {
+   "date": "2026-11-29T14:23:43+00:00",
+   "ai_enabled": true,
+   "raw_items": 216,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "topic:Theoretical & computational condensed matter (broad)",
+     "found": 3,
+     "notes": "I used the full budget of 5 searches and 4 fetches. Two items were checked and dropped. The Uppsala postdoc on unconventional superconductivity and quantum geometry (Black-Schaffer's Quantum Matter Theory group, ref. UFV-PA 2026/3056) closed on 2026-11-20. Black-Schaffer's group also has a 'Postdoc…"
+    },
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "I found no funded postdoc in Karsten Flensberg's group that is open as of 2026-11-29. The only lead worth acting on is an MSCA fellowship with him as host.\n\n**Pages checked**\n- **QDev openings page** (https://www.qdev.nbi.ku.dk/positions/): the only postdoc listed is an experimental quantum matter…"
+    },
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "I didn't find an open postdoc position in Martin Leijnse's group. The best route is a fellowship application with him as host.\n\n**Where I looked:**\n- **Lund jobs portal (lu.varbi.com), checked 2026-11-29:** the physics postdocs open now are in astrophysics, Gaia/galactic dynamics, nuclear medicine…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "leverhulme-ecf",
+     "status": "upcoming",
+     "deadline": "2027-02-18"
+    }
+   ],
+   "new_positions": 2,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 52,
+    "output_tokens": 13484,
+    "cache_read_tokens": 256818,
+    "cache_write_tokens": 52278,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.9391,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 34
   }
  ]
 };

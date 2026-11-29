@@ -643,18 +643,28 @@
   "fd2a92b1ea22": "2026-11-28",
   "802a734d587a": "2026-11-28",
   "de3a83d53f1e": "2026-11-28",
-  "57be4865077a": "2026-11-28"
+  "57be4865077a": "2026-11-28",
+  "494a026b7985": "2026-11-29",
+  "247330298786": "2026-11-29",
+  "2db856bc3ec3": "2026-11-29",
+  "b06458c3e68e": "2026-11-29",
+  "aedb96d6b908": "2026-11-29",
+  "a45e9e66f5dd": "2026-11-29",
+  "dee28e895916": "2026-11-29",
+  "40c907446ed9": "2026-11-29",
+  "76eab7a58835": "2026-11-29",
+  "dff54d37aecb": "2026-11-29"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-11-28T14:21:35+00:00",
+   "checked": "2026-11-29T14:24:56+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-11-28T14:21:36+00:00",
+   "checked": "2026-11-29T14:24:57+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -669,17 +679,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-11-28T14:21:42+00:00",
+   "checked": "2026-11-29T14:25:04+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-11-28T14:21:46+00:00",
+   "checked": "2026-11-29T14:25:08+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-11-27T15:19:01+00:00",
+   "checked": "2026-11-29T14:25:11+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -689,43 +699,43 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-11-28T14:22:15+00:00",
+   "checked": "2026-11-29T14:25:14+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-11-28T14:21:37+00:00",
+   "checked": "2026-11-29T14:24:58+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-11-28T14:21:43+00:00",
+   "checked": "2026-11-29T14:25:05+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-11-28T14:22:17+00:00",
+   "checked": "2026-11-29T14:25:15+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "26c92a8a25e1e8410351",
-   "checked": "2026-11-28T14:21:45+00:00",
+   "checked": "2026-11-29T14:25:07+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
-  "pi:Karsten Flensberg": "2026-11-26T15:33:32+00:00",
+  "pi:Karsten Flensberg": "2026-11-29T14:28:05+00:00",
   "pi:Piet Brouwer": "2026-11-27T15:19:51+00:00",
   "pi:Bernard van Heck": "2026-11-28T14:24:02+00:00",
   "pi:Michael Wimmer": "2026-11-28T14:24:53+00:00",
   "pi:Anton Akhmerov": "2026-11-28T14:25:35+00:00",
-  "pi:Martin Leijnse": "2026-11-26T15:30:58+00:00",
+  "pi:Martin Leijnse": "2026-11-29T14:29:12+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-11-27T15:21:16+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-11-27T15:23:00+00:00",
   "topic:Quantum transport in mesoscopic systems": "2026-11-23T16:15:52+00:00",
   "topic:Non-Hermitian physics & open quantum systems": "2026-11-25T15:54:38+00:00",
   "topic:Theory of quantum devices & qubits": "2026-11-26T15:32:05+00:00",
-  "topic:Theoretical & computational condensed matter (broad)": "2026-11-18T14:22:25+00:00",
+  "topic:Theoretical & computational condensed matter (broad)": "2026-11-29T14:26:51+00:00",
   "pi:Fabian Hassler": "2026-11-20T14:13:58+00:00",
   "pi:Felix von Oppen": "2026-11-21T13:36:52+00:00",
   "pi:Annica Black-Schaffer": "2026-11-21T13:37:46+00:00",
@@ -980,6 +990,25 @@
    "url": "https://royalsociety.org/grants/newton-international/",
    "sources": [
     "https://royalsociety.org/grants/newton-international/"
+   ]
+  },
+  "leverhulme-ecf": {
+   "checked": "2026-11-29T14:29:50+00:00",
+   "status": "upcoming",
+   "call_opens": "2027-01-01",
+   "deadline": "2027-02-18",
+   "dates_estimated": false,
+   "summary": "The 2027 round of the Leverhulme Early Career Fellowships is not open yet. Several UK universities say the Leverhulme online form opens on 1 January 2027 and closes at 4pm on 18 February 2027. Fellowships last 3 years, must start between 1 September 2027 and 1 May 2028, and outcomes come from mid-May 2027. Most hosts run internal selection rounds that close in autumn 2026, and many of these have already passed. I could not open the official Leverhulme page (it returned an error), so these dates come from the universities' own pages. The candidate appears NOT eligible as things stand: applicants without a UK degree must have held a UK academic post that started at least 4 months before the deadline. He has a Spanish PhD and no UK post. His thesis would also have to be submitted for examination by the deadline, and his expected PhD date is March 2027. He could only become eligible in a later round, for example if he takes up a UK postdoc first, as long as he has not had 3 or more years of postdoc posts by then.",
+   "eligibility": "Thesis submitted for examination no more than 4 years before the deadline (for 2027: on or after 18 Feb 2023 and by 18 Feb 2027; career breaks can extend this), and the doctorate must be held by the time the fellowship starts. You must hold a degree from a UK university. If you do not, you must hold a UK academic post that began at least 4 months before the deadline (for 2027 this means the post must have started by October 2026). Not eligible: anyone who has held a permanent full-time academic post, or postdoc posts adding up to 3 or more years. Applicants who have not moved institution since their undergraduate studies are normally expected to choose a new host. All subjects are eligible except clinical medicine.",
+   "duration": "3 years, full-time, not renewable (start between 1 Sep 2027 and 1 May 2028)",
+   "funding": "Leverhulme pays 100% of salary in Year 1, up to £56,000, and 50% in Years 2 and 3, up to £28,000 a year. The host institution must pay the other 50% in Years 2 and 3, plus any salary above £56,000, and this match cannot come from UKRI or other public funds. Research expenses are also available; the amount was not confirmed on the pages I could read.",
+   "url": "https://www.leverhulme.ac.uk/early-career-fellowships",
+   "sources": [
+    "https://www.leverhulme.ac.uk/early-career-fellowships",
+    "https://www.english.cam.ac.uk/leverhulme-early-career-fellowships-2027",
+    "https://www.lancaster.ac.uk/humanities-arts-and-social-sciences/research/leverhulme-trust-early-career-fellowships/",
+    "https://www.humanities.ox.ac.uk/node/111096",
+    "https://www.york.ac.uk/history/about/news/2026/leverhulme-trust-fellowship-competition-2027/"
    ]
   }
  },
@@ -2434,6 +2463,60 @@
     "backend": "claude-code"
    },
    "open_total": 33
+  },
+  {
+   "date": "2026-11-29T14:23:43+00:00",
+   "ai_enabled": true,
+   "raw_items": 216,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "topic:Theoretical & computational condensed matter (broad)",
+     "found": 3,
+     "notes": "I used the full budget of 5 searches and 4 fetches. Two items were checked and dropped. The Uppsala postdoc on unconventional superconductivity and quantum geometry (Black-Schaffer's Quantum Matter Theory group, ref. UFV-PA 2026/3056) closed on 2026-11-20. Black-Schaffer's group also has a 'Postdoc…"
+    },
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "I found no funded postdoc in Karsten Flensberg's group that is open as of 2026-11-29. The only lead worth acting on is an MSCA fellowship with him as host.\n\n**Pages checked**\n- **QDev openings page** (https://www.qdev.nbi.ku.dk/positions/): the only postdoc listed is an experimental quantum matter…"
+    },
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "I didn't find an open postdoc position in Martin Leijnse's group. The best route is a fellowship application with him as host.\n\n**Where I looked:**\n- **Lund jobs portal (lu.varbi.com), checked 2026-11-29:** the physics postdocs open now are in astrophysics, Gaia/galactic dynamics, nuclear medicine…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "leverhulme-ecf",
+     "status": "upcoming",
+     "deadline": "2027-02-18"
+    }
+   ],
+   "new_positions": 2,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 52,
+    "output_tokens": 13484,
+    "cache_read_tokens": 256818,
+    "cache_write_tokens": 52278,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.9391,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 34
   }
  ]
 }
