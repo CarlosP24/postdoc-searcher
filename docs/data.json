@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:29:50+00:00",
+ "generated_at": "2026-11-30T17:12:29+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -148,7 +148,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-20",
+   "last_seen": "2026-11-30",
    "notified_status": "open",
    "notified_on": "2026-11-07"
   },
@@ -373,6 +373,42 @@
    "notified_on": null
   },
   {
+   "id": "e0a77e0f66de",
+   "kind": "position",
+   "title": "Postdoc in computational physics – Division of Condensed Matter and Materials Theory",
+   "institution": "Chalmers University of Technology",
+   "country": "Sweden",
+   "location": "Gothenburg",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 42,
+   "relevance_reason": "It is computational condensed matter, but it centres on materials and electronic-structure work rather than mesoscopic superconductivity, and the deadline is tomorrow.",
+   "summary": "This is a two-year postdoc in Chalmers' Condensed Matter and Materials Theory division, with a possible one-year extension. The work focuses on atomistic materials simulation, electronic-structure calculations and machine-learning methods. The deadline is 30 November 2026 (tomorrow), so verify on the Chalmers job portal.",
+   "eligibility": "PhD in physics or related; experience in computational materials science or condensed matter physics",
+   "duration": "2 years (possible 1-year extension)",
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2026-11-30",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://phdfinder.com/2026/11/28/sweden-postdoc-position-in-computational-physics-at-chalmers/",
+   "sources": [
+    "Web search (topic: Theoretical & computational condensed matter (broad))"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "f58bfe51cf42",
    "kind": "position",
    "title": "Three Postdoc Positions",
@@ -405,6 +441,46 @@
    "fellowship_id": null,
    "first_seen": "2026-11-04",
    "last_seen": "2026-11-04",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "9344b2c2ff0e",
+   "kind": "position",
+   "title": "Postdoctoral position in theoretical physics at ENS (ANR GTB project)",
+   "institution": "École Normale Supérieure, Laboratoire de Physique (LPENS)",
+   "country": "France",
+   "location": "Paris",
+   "pi": null,
+   "matched_pis": [
+    "Pascal Simon"
+   ],
+   "pi_notes": {
+    "Pascal Simon": "same institution — ask whether you could join / collaborate"
+   },
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 40,
+   "relevance_reason": "The post is mainly QFT and bootstrap work; condensed matter theory is only one of the listed areas, so the fit is weak.",
+   "summary": "This is a three-year theory postdoc at LPENS, funded by the ANR Gauge Theory Bootstrap project. The listed areas include quantum field theory, condensed matter theory, mathematical and statistical physics, and high-energy physics. It starts in September 2027. Apply on AcademicJobsOnline with a cover letter, research statement, CV and two reference letters by 20 December 2026; interviews are in mid-January 2027.",
+   "eligibility": "PhD in theoretical physics or closely related field by start date",
+   "duration": "3 years",
+   "salary": "Internationally competitive salary plus travel fund",
+   "start_date": "2027-09",
+   "call_opens": null,
+   "deadline": "2026-12-20",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://academicjobsonline.org/ajo/jobs/33109",
+   "sources": [
+    "Web search (topic: Theoretical & computational condensed matter (broad))"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-11-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -472,42 +548,7 @@
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
-   "id": "fellowship-leverhulme-ecf",
-   "kind": "fellowship",
-   "title": "Leverhulme Early Career Fellowships",
-   "institution": "Leverhulme Trust",
-   "country": "United Kingdom",
-   "location": null,
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [],
-   "relevance": 30,
-   "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-   "summary": "The 2027 round of the Leverhulme Early Career Fellowships is not open yet. Several UK universities say the Leverhulme online form opens on 1 January 2027 and closes at 4pm on 18 February 2027. Fellowships last 3 years, must start between 1 September 2027 and 1 May 2028, and outcomes come from mid-May 2027. Most hosts run internal selection rounds that close in autumn 2026, and many of these have already passed. I could not open the official Leverhulme page (it returned an error), so these dates come from the universities' own pages. The candidate appears NOT eligible as things stand: applicants without a UK degree must have held a UK academic post that started at least 4 months before the deadline. He has a Spanish PhD and no UK post. His thesis would also have to be submitted for examination by the deadline, and his expected PhD date is March 2027. He could only become eligible in a later round, for example if he takes up a UK postdoc first, as long as he has not had 3 or more years of postdoc posts by then.",
-   "eligibility": "Thesis submitted for examination no more than 4 years before the deadline (for 2027: on or after 18 Feb 2023 and by 18 Feb 2027; career breaks can extend this), and the doctorate must be held by the time the fellowship starts. You must hold a degree from a UK university. If you do not, you must hold a UK academic post that began at least 4 months before the deadline (for 2027 this means the post must have started by October 2026). Not eligible: anyone who has held a permanent full-time academic post, or postdoc posts adding up to 3 or more years. Applicants who have not moved institution since their undergraduate studies are normally expected to choose a new host. All subjects are eligible except clinical medicine.",
-   "duration": "3 years, full-time, not renewable (start between 1 Sep 2027 and 1 May 2028)",
-   "salary": "Leverhulme pays 100% of salary in Year 1, up to £56,000, and 50% in Years 2 and 3, up to £28,000 a year. The host institution must pay the other 50% in Years 2 and 3, plus any salary above £56,000, and this match cannot come from UKRI or other public funds. Research expenses are also available; the amount was not confirmed on the pages I could read.",
-   "start_date": null,
-   "call_opens": "2027-01-01",
-   "deadline": "2027-02-18",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": "2026-11-29T14:29:50+00:00",
-   "status": "upcoming",
-   "url": "https://www.leverhulme.ac.uk/early-career-fellowships",
-   "sources": [
-    "fellowship catalog",
-    "web check"
-   ],
-   "fellowship_id": "leverhulme-ecf",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -527,16 +568,16 @@
    "topics": [],
    "relevance": 20,
    "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-   "summary": "The 2026 Ambizione call opened on 2026-08-03 and closed on 2026-11-03 at 17:00 CET. The SNSF says this was the last Ambizione deadline. There will be no 2027 call. A new postdoctoral scheme for R2-level researchers leading a project at a Swiss host will replace both Ambizione and Postdoc.Mobility from 2028. Its eligibility rules and first-call dates have not been published yet. Carlos would not have been eligible for the 2026 call in any case. He has no PhD yet (expected 2027-03) and lacks the 12 months of postdoctoral research it requires. He also has no Swiss link: he is not Swiss, holds no Swiss degree and has not done 12 months of research in Switzerland. The 2028 successor scheme is the one to watch, but if it keeps a similar Swiss-link rule he would probably first need a Swiss postdoc of at least 12 months, e.g. with Klinovaja in Basel or Neupert in Zurich.",
-   "eligibility": "2026 rules: a PhD is required, and the application must be submitted no later than 4 years after the PhD defence. Applicants also need at least 12 months of research after the doctorate, with no exceptions. A Swiss link is mandatory, meaning one of: Swiss nationality, a degree from a Swiss higher education institution (master's/PhD or equivalent), or at least 12 months of research at a Swiss institution between the doctorate and the deadline. Applicants cannot have another SNSF project under evaluation or running for the same period. Rules for the 2028 successor scheme are not yet published.",
-   "duration": "Up to 4 years; projects from the 2026 call start between 2027-09-01 and 2028-09-01",
-   "salary": "Covers the grantee's own salary plus project funds. A project-funds-only variant exists (Ambizione project grant). Part-time of at least 0.8 FTE is possible for family care duties.",
+   "summary": "The 2026 SNSF Ambizione call opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET. It was the last Ambizione call. The SNSF says a new postdoctoral scheme will replace both Ambizione and Postdoc.Mobility, launching in early 2028; the final Postdoc.Mobility call closes in August 2027. Details of the new scheme (eligibility, duration, funding) are due by the end of 2026. Its call dates have not been announced, so the 2028-01 opening is an estimate based only on \"early 2028\". Carlos was not eligible for the 2026 call because his PhD is expected in March 2027 and he has no Swiss link (no Swiss nationality or degree, and no 12 months at a Swiss institution). He cannot apply to Ambizione again. The successor scheme looks more open to him: it targets R2-level postdocs, has no time-since-PhD window, and requires employment at a Swiss host, e.g. with Klinovaja (Basel) or Neupert (Zurich). He should check the details expected at the end of 2026.",
+   "eligibility": "Rules for the 2026 (final) Ambizione call: a PhD defended no more than 4 years before the deadline, plus at least 12 months of postdoctoral research by the deadline, with no exceptions. Applicants also needed a Swiss link: Swiss nationality, a Swiss degree (master's or PhD), or at least 12 months of research at a Swiss institution after the PhD. The planned successor scheme from 2028 targets R2-level postdocs, has no time-based eligibility window, and requires employment at a Swiss host for the whole grant.",
+   "duration": "Up to 4 years (Ambizione)",
+   "salary": "The grant covers the grantee's own salary plus project funds. A separate project-only grant covers project funds without salary. Part-time work at a minimum of 0.8 FTE is allowed.",
    "start_date": null,
    "call_opens": "2026-09-01",
    "deadline": "2026-11-30",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-11-28T14:26:22+00:00",
+   "dates_checked": "2026-11-30T17:12:29+00:00",
    "status": "open",
    "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
    "sources": [
@@ -545,7 +586,7 @@
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -588,7 +629,7 @@
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -795,19 +836,19 @@
     "Theoretical & computational condensed matter (broad)",
     "Topological superconductivity & Majorana modes"
    ],
-   "relevance": 75,
-   "relevance_reason": "An open-all-year independent fellowship you could hold in a listed PI's group once your PhD is done, though a full proposal and the host's agreement are required.",
-   "summary": "An independent postdoctoral fellowship with a rolling application deadline, held at a German host institution, which here could be von Oppen's group. You apply directly to the Humboldt Foundation with a research proposal and the host's agreement. FU Berlin also runs a seed fund to help applicants prepare Humboldt Fellowship applications. Check the current monthly rate and conditions on the Humboldt Foundation website.",
+   "relevance": 76,
+   "relevance_reason": "This is a prestigious independent fellowship that can be held in a listed PI's group, and Carlos appears eligible as a Spaniard who has not worked in Germany. However, calls fill up quickly and he can only apply once his PhD is done (around March 2027).",
+   "summary": "This is an independent fellowship for an individual research project at a German host institution; the host here would be Piet Brouwer at FU Berlin. It pays EUR 3,000 per month for 6-24 months, and the time can be split into up to three stays. There are three calls a year. Each call closes once it reaches 800 applications, and the current one is already full. The next call opens on 15 March 2027, which is just after the candidate's expected PhD date.",
    "eligibility": "Open to researchers who are not German nationals and have completed a doctorate. Carlos could apply only after defending his PhD (expected March 2027). The host must confirm support.",
    "duration": "6-24 months",
-   "salary": null,
+   "salary": "EUR 3,000/month plus additional benefits",
    "start_date": null,
-   "call_opens": null,
+   "call_opens": "2027-03-15",
    "deadline": null,
    "rolling": true,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "rolling",
+   "status": "upcoming",
    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
    "sources": [
     "Web search (pi: Felix von Oppen)",
@@ -815,7 +856,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-21",
+   "last_seen": "2026-11-30",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -887,7 +928,7 @@
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -964,7 +1005,7 @@
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1029,7 +1070,7 @@
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1094,7 +1135,7 @@
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1159,7 +1200,7 @@
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1349,7 +1390,7 @@
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1584,7 +1625,42 @@
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "fellowship-leverhulme-ecf",
+   "kind": "fellowship",
+   "title": "Leverhulme Early Career Fellowships",
+   "institution": "Leverhulme Trust",
+   "country": "United Kingdom",
+   "location": null,
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [],
+   "relevance": 30,
+   "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
+   "summary": "The 2027 round of the Leverhulme Early Career Fellowships is not open yet. Several UK universities say the Leverhulme online form opens on 1 January 2027 and closes at 4pm on 18 February 2027. Fellowships last 3 years, must start between 1 September 2027 and 1 May 2028, and outcomes come from mid-May 2027. Most hosts run internal selection rounds that close in autumn 2026, and many of these have already passed. I could not open the official Leverhulme page (it returned an error), so these dates come from the universities' own pages. The candidate appears NOT eligible as things stand: applicants without a UK degree must have held a UK academic post that started at least 4 months before the deadline. He has a Spanish PhD and no UK post. His thesis would also have to be submitted for examination by the deadline, and his expected PhD date is March 2027. He could only become eligible in a later round, for example if he takes up a UK postdoc first, as long as he has not had 3 or more years of postdoc posts by then.",
+   "eligibility": "Thesis submitted for examination no more than 4 years before the deadline (for 2027: on or after 18 Feb 2023 and by 18 Feb 2027; career breaks can extend this), and the doctorate must be held by the time the fellowship starts. You must hold a degree from a UK university. If you do not, you must hold a UK academic post that began at least 4 months before the deadline (for 2027 this means the post must have started by October 2026). Not eligible: anyone who has held a permanent full-time academic post, or postdoc posts adding up to 3 or more years. Applicants who have not moved institution since their undergraduate studies are normally expected to choose a new host. All subjects are eligible except clinical medicine.",
+   "duration": "3 years, full-time, not renewable (start between 1 Sep 2027 and 1 May 2028)",
+   "salary": "Leverhulme pays 100% of salary in Year 1, up to £56,000, and 50% in Years 2 and 3, up to £28,000 a year. The host institution must pay the other 50% in Years 2 and 3, plus any salary above £56,000, and this match cannot come from UKRI or other public funds. Research expenses are also available; the amount was not confirmed on the pages I could read.",
+   "start_date": null,
+   "call_opens": "2027-01-01",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": "2026-11-29T14:29:50+00:00",
+   "status": "upcoming",
+   "url": "https://www.leverhulme.ac.uk/early-career-fellowships",
+   "sources": [
+    "fellowship catalog",
+    "web check"
+   ],
+   "fellowship_id": "leverhulme-ecf",
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -1618,7 +1694,7 @@
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -1653,7 +1729,7 @@
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -1688,7 +1764,7 @@
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -1722,7 +1798,7 @@
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -1759,7 +1835,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -1796,7 +1872,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -2139,7 +2215,7 @@
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -2173,7 +2249,7 @@
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   },
@@ -2409,78 +2485,36 @@
    "notified_on": null
   },
   {
-   "id": "e0a77e0f66de",
+   "id": "a62b525976a5",
    "kind": "position",
-   "title": "Postdoc in computational physics – Division of Condensed Matter and Materials Theory",
-   "institution": "Chalmers University of Technology",
-   "country": "Sweden",
-   "location": "Gothenburg",
+   "title": "Postdoctoral Research Associate in Mathematical Physics (Senior Research Associate)",
+   "institution": "Lancaster University",
+   "country": "United Kingdom",
+   "location": "Bailrigg, Lancaster",
    "pi": null,
    "matched_pis": [],
    "pi_notes": {},
-   "topics": [
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 42,
-   "relevance_reason": "It is computational condensed matter, but it centres on materials and electronic-structure work rather than mesoscopic superconductivity, and the deadline is tomorrow.",
-   "summary": "This is a two-year postdoc in Chalmers' Condensed Matter and Materials Theory division, with a possible one-year extension. The work focuses on atomistic materials simulation, electronic-structure calculations and machine-learning methods. The deadline is 30 November 2026 (tomorrow), so verify on the Chalmers job portal.",
-   "eligibility": "PhD in physics or related; experience in computational materials science or condensed matter physics",
-   "duration": "2 years (possible 1-year extension)",
-   "salary": null,
+   "topics": [],
+   "relevance": 45,
+   "relevance_reason": "This is a postdoc in the UK, but the ad says only 'mathematical physics', so the research topic is unclear and the fit is weak but possible.",
+   "summary": "Postdoctoral Research Associate (Senior Research Associate grade) in Mathematical Physics at Lancaster University. Full-time, fixed-term post paying £40,704–£46,970. The listing does not give the research project, PI or requirements, so check the full ad on jobs.ac.uk before applying.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "£40,704 to £46,970\n                                    (Full time, indefinite with end date)",
    "start_date": null,
    "call_opens": null,
-   "deadline": "2026-11-30",
+   "deadline": "2026-12-15",
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
    "status": "open",
-   "url": "https://phdfinder.com/2026/11/28/sweden-postdoc-position-in-computational-physics-at-chalmers/",
+   "url": "https://www.jobs.ac.uk/job/DTT998/postdoctoral-research-associate-in-mathematical-physics-senior-research-associate",
    "sources": [
-    "Web search (topic: Theoretical & computational condensed matter (broad))"
+    "jobs.ac.uk"
    ],
    "fellowship_id": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
-   "id": "9344b2c2ff0e",
-   "kind": "position",
-   "title": "Postdoctoral position in theoretical physics at ENS (ANR GTB project)",
-   "institution": "École Normale Supérieure, Laboratoire de Physique (LPENS)",
-   "country": "France",
-   "location": "Paris",
-   "pi": null,
-   "matched_pis": [
-    "Pascal Simon"
-   ],
-   "pi_notes": {
-    "Pascal Simon": "same institution — ask whether you could join / collaborate"
-   },
-   "topics": [
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 40,
-   "relevance_reason": "The post is mainly QFT and bootstrap work; condensed matter theory is only one of the listed areas, so the fit is weak.",
-   "summary": "This is a three-year theory postdoc at LPENS, funded by the ANR Gauge Theory Bootstrap project. The listed areas include quantum field theory, condensed matter theory, mathematical and statistical physics, and high-energy physics. It starts in September 2027. Apply on AcademicJobsOnline with a cover letter, research statement, CV and two reference letters by 20 December 2026; interviews are in mid-January 2027.",
-   "eligibility": "PhD in theoretical physics or closely related field by start date",
-   "duration": "3 years",
-   "salary": "Internationally competitive salary plus travel fund",
-   "start_date": "2027-09",
-   "call_opens": null,
-   "deadline": "2026-12-20",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "open",
-   "url": "https://academicjobsonline.org/ajo/jobs/33109",
-   "sources": [
-    "Web search (topic: Theoretical & computational condensed matter (broad))"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "notified_status": null,
    "notified_on": null
   }
@@ -2500,7 +2534,7 @@
    "country": "Germany",
    "website": "https://www.quantuminfo.physik.rwth-aachen.de/",
    "priority": "normal",
-   "last_searched": "2026-11-20T14:13:58+00:00"
+   "last_searched": "2026-11-30T17:11:52+00:00"
   },
   {
    "name": "Piet Brouwer",
@@ -2508,7 +2542,7 @@
    "country": "Germany",
    "website": "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/",
    "priority": "high",
-   "last_searched": "2026-11-27T15:19:51+00:00"
+   "last_searched": "2026-11-30T17:10:50+00:00"
   },
   {
    "name": "Felix von Oppen",
@@ -2610,7 +2644,7 @@
   },
   {
    "name": "Quantum transport in mesoscopic systems",
-   "last_searched": "2026-11-23T16:15:52+00:00"
+   "last_searched": "2026-11-30T17:10:09+00:00"
   },
   {
    "name": "Non-Hermitian physics & open quantum systems",
@@ -4126,6 +4160,60 @@
     "web_searches": 16,
     "web_fetches": 0,
     "cost_usd": 0.9391,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 34
+  },
+  {
+   "date": "2026-11-30T17:07:23+00:00",
+   "ai_enabled": true,
+   "raw_items": 250,
+   "candidates": 2,
+   "triaged": 2,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "topic:Quantum transport in mesoscopic systems",
+     "found": 0,
+     "notes": "I found no new theory postdoc or fellowship in mesoscopic quantum transport with a future deadline, beyond the three you already know about. I used all 5 searches and all 4 page fetches.\n\nLeads I checked and rejected:\n- **UAM/IFIMAC Madrid, theory of electron transport in superconducting devices (L…"
+    },
+    {
+     "task": "pi:Piet Brouwer",
+     "found": 1,
+     "notes": "I found no open postdoc position in Piet Brouwer's group (AG Brouwer, FU Berlin) as of 2026-11-30. The last postdoc ad (Brouwer-Postdoc-2026: 3 years, E13 TV-L, condensed matter theory / spintronics / topological states) closed on 2026-01-26. The TRR 227 praedoc post from January 2026 has also clos…"
+    },
+    {
+     "task": "pi:Fabian Hassler",
+     "found": 1,
+     "notes": "I couldn't find any advertised postdoc position in Fabian Hassler's group right now. I checked both institute job pages. On quantuminfo.physik.rwth-aachen.de, the jobs page says \"Currently there are no job openings\"; its older listings are for the Beckers spin-shuttling, Müller QEC and Jülich PGI-2…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "snsf-ambizione",
+     "status": "closed",
+     "deadline": null
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 46,
+    "output_tokens": 9975,
+    "cache_read_tokens": 188680,
+    "cache_write_tokens": 47838,
+    "web_searches": 13,
+    "web_fetches": 0,
+    "cost_usd": 0.7889,
     "refusals": 0,
     "backend": "claude-code"
    },

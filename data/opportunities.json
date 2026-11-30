@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -144,7 +144,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-07",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-11-30",
   "notified_status": "open",
   "notified_on": "2026-11-07"
  },
@@ -329,6 +329,40 @@
   "fellowship_id": null,
   "first_seen": "2026-11-06",
   "last_seen": "2026-11-06",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "a62b525976a5",
+  "kind": "position",
+  "title": "Postdoctoral Research Associate in Mathematical Physics (Senior Research Associate)",
+  "institution": "Lancaster University",
+  "country": "United Kingdom",
+  "location": "Bailrigg, Lancaster",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [],
+  "relevance": 45,
+  "relevance_reason": "This is a postdoc in the UK, but the ad says only 'mathematical physics', so the research topic is unclear and the fit is weak but possible.",
+  "summary": "Postdoctoral Research Associate (Senior Research Associate grade) in Mathematical Physics at Lancaster University. Full-time, fixed-term post paying £40,704–£46,970. The listing does not give the research project, PI or requirements, so check the full ad on jobs.ac.uk before applying.",
+  "eligibility": null,
+  "duration": null,
+  "salary": "£40,704 to £46,970\n                                    (Full time, indefinite with end date)",
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2026-12-15",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "open",
+  "url": "https://www.jobs.ac.uk/job/DTT998/postdoctoral-research-associate-in-mathematical-physics-senior-research-associate",
+  "sources": [
+   "jobs.ac.uk"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -544,7 +578,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -564,16 +598,16 @@
   "topics": [],
   "relevance": 20,
   "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-  "summary": "The 2026 Ambizione call opened on 2026-08-03 and closed on 2026-11-03 at 17:00 CET. The SNSF says this was the last Ambizione deadline. There will be no 2027 call. A new postdoctoral scheme for R2-level researchers leading a project at a Swiss host will replace both Ambizione and Postdoc.Mobility from 2028. Its eligibility rules and first-call dates have not been published yet. Carlos would not have been eligible for the 2026 call in any case. He has no PhD yet (expected 2027-03) and lacks the 12 months of postdoctoral research it requires. He also has no Swiss link: he is not Swiss, holds no Swiss degree and has not done 12 months of research in Switzerland. The 2028 successor scheme is the one to watch, but if it keeps a similar Swiss-link rule he would probably first need a Swiss postdoc of at least 12 months, e.g. with Klinovaja in Basel or Neupert in Zurich.",
-  "eligibility": "2026 rules: a PhD is required, and the application must be submitted no later than 4 years after the PhD defence. Applicants also need at least 12 months of research after the doctorate, with no exceptions. A Swiss link is mandatory, meaning one of: Swiss nationality, a degree from a Swiss higher education institution (master's/PhD or equivalent), or at least 12 months of research at a Swiss institution between the doctorate and the deadline. Applicants cannot have another SNSF project under evaluation or running for the same period. Rules for the 2028 successor scheme are not yet published.",
-  "duration": "Up to 4 years; projects from the 2026 call start between 2027-09-01 and 2028-09-01",
-  "salary": "Covers the grantee's own salary plus project funds. A project-funds-only variant exists (Ambizione project grant). Part-time of at least 0.8 FTE is possible for family care duties.",
+  "summary": "The 2026 SNSF Ambizione call opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET. It was the last Ambizione call. The SNSF says a new postdoctoral scheme will replace both Ambizione and Postdoc.Mobility, launching in early 2028; the final Postdoc.Mobility call closes in August 2027. Details of the new scheme (eligibility, duration, funding) are due by the end of 2026. Its call dates have not been announced, so the 2028-01 opening is an estimate based only on \"early 2028\". Carlos was not eligible for the 2026 call because his PhD is expected in March 2027 and he has no Swiss link (no Swiss nationality or degree, and no 12 months at a Swiss institution). He cannot apply to Ambizione again. The successor scheme looks more open to him: it targets R2-level postdocs, has no time-since-PhD window, and requires employment at a Swiss host, e.g. with Klinovaja (Basel) or Neupert (Zurich). He should check the details expected at the end of 2026.",
+  "eligibility": "Rules for the 2026 (final) Ambizione call: a PhD defended no more than 4 years before the deadline, plus at least 12 months of postdoctoral research by the deadline, with no exceptions. Applicants also needed a Swiss link: Swiss nationality, a Swiss degree (master's or PhD), or at least 12 months of research at a Swiss institution after the PhD. The planned successor scheme from 2028 targets R2-level postdocs, has no time-based eligibility window, and requires employment at a Swiss host for the whole grant.",
+  "duration": "Up to 4 years (Ambizione)",
+  "salary": "The grant covers the grantee's own salary plus project funds. A separate project-only grant covers project funds without salary. Part-time work at a minimum of 0.8 FTE is allowed.",
   "start_date": null,
   "call_opens": "2026-09-01",
   "deadline": "2026-11-30",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-11-28T14:26:22+00:00",
+  "dates_checked": "2026-11-30T17:12:29+00:00",
   "status": "open",
   "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
   "sources": [
@@ -582,7 +616,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -625,7 +659,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -811,52 +845,6 @@
   "notified_on": "2026-11-10"
  },
  {
-  "id": "b1b05942b464",
-  "kind": "fellowship",
-  "title": "Humboldt Research Fellowship for Postdocs, hosted by AG Brouwer, FU Berlin",
-  "institution": "Alexander von Humboldt Foundation / Freie Universität Berlin",
-  "country": "Germany",
-  "location": "Berlin",
-  "pi": "Piet Brouwer",
-  "matched_pis": [
-   "Felix von Oppen",
-   "Piet Brouwer"
-  ],
-  "pi_notes": {
-   "Piet Brouwer": "★ PI of this offer",
-   "Felix von Oppen": "★ PI of this offer"
-  },
-  "topics": [
-   "Hybrid semiconductor–superconductor nanostructures",
-   "Quantum transport in mesoscopic systems",
-   "Theoretical & computational condensed matter (broad)",
-   "Topological superconductivity & Majorana modes"
-  ],
-  "relevance": 75,
-  "relevance_reason": "An open-all-year independent fellowship you could hold in a listed PI's group once your PhD is done, though a full proposal and the host's agreement are required.",
-  "summary": "An independent postdoctoral fellowship with a rolling application deadline, held at a German host institution, which here could be von Oppen's group. You apply directly to the Humboldt Foundation with a research proposal and the host's agreement. FU Berlin also runs a seed fund to help applicants prepare Humboldt Fellowship applications. Check the current monthly rate and conditions on the Humboldt Foundation website.",
-  "eligibility": "Open to researchers who are not German nationals and have completed a doctorate. Carlos could apply only after defending his PhD (expected March 2027). The host must confirm support.",
-  "duration": "6-24 months",
-  "salary": null,
-  "start_date": null,
-  "call_opens": null,
-  "deadline": null,
-  "rolling": true,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "rolling",
-  "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
-  "sources": [
-   "Web search (pi: Felix von Oppen)",
-   "Web search (pi: Piet Brouwer)"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-11-21",
-  "notified_status": "rolling",
-  "notified_on": "2026-11-05"
- },
- {
   "id": "7945036e8191",
   "kind": "position",
   "title": "Postdoc on the theory of Si and Ge spin qubits",
@@ -924,7 +912,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -1001,7 +989,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -1066,7 +1054,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1131,7 +1119,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1196,7 +1184,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1386,7 +1374,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1551,6 +1539,52 @@
   "notified_on": "2026-11-08"
  },
  {
+  "id": "b1b05942b464",
+  "kind": "fellowship",
+  "title": "Humboldt Research Fellowship for Postdocs, hosted by AG Brouwer, FU Berlin",
+  "institution": "Alexander von Humboldt Foundation / Freie Universität Berlin",
+  "country": "Germany",
+  "location": "Berlin",
+  "pi": "Piet Brouwer",
+  "matched_pis": [
+   "Felix von Oppen",
+   "Piet Brouwer"
+  ],
+  "pi_notes": {
+   "Piet Brouwer": "★ PI of this offer",
+   "Felix von Oppen": "★ PI of this offer"
+  },
+  "topics": [
+   "Hybrid semiconductor–superconductor nanostructures",
+   "Quantum transport in mesoscopic systems",
+   "Theoretical & computational condensed matter (broad)",
+   "Topological superconductivity & Majorana modes"
+  ],
+  "relevance": 76,
+  "relevance_reason": "This is a prestigious independent fellowship that can be held in a listed PI's group, and Carlos appears eligible as a Spaniard who has not worked in Germany. However, calls fill up quickly and he can only apply once his PhD is done (around March 2027).",
+  "summary": "This is an independent fellowship for an individual research project at a German host institution; the host here would be Piet Brouwer at FU Berlin. It pays EUR 3,000 per month for 6-24 months, and the time can be split into up to three stays. There are three calls a year. Each call closes once it reaches 800 applications, and the current one is already full. The next call opens on 15 March 2027, which is just after the candidate's expected PhD date.",
+  "eligibility": "Open to researchers who are not German nationals and have completed a doctorate. Carlos could apply only after defending his PhD (expected March 2027). The host must confirm support.",
+  "duration": "6-24 months",
+  "salary": "EUR 3,000/month plus additional benefits",
+  "start_date": null,
+  "call_opens": "2027-03-15",
+  "deadline": null,
+  "rolling": true,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "upcoming",
+  "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+  "sources": [
+   "Web search (pi: Felix von Oppen)",
+   "Web search (pi: Piet Brouwer)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-11-30",
+  "notified_status": "rolling",
+  "notified_on": "2026-11-05"
+ },
+ {
   "id": "4ca39c3d0fae",
   "kind": "fellowship",
   "title": "UZH Postdoc Grant 2027 call (University of Zurich internal postdoc funding, can be hosted in the Neupert group)",
@@ -1621,7 +1655,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -1656,7 +1690,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -1690,7 +1724,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -1725,7 +1759,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -1760,7 +1794,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -1794,7 +1828,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -1831,7 +1865,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -1868,7 +1902,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -2211,7 +2245,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
@@ -2245,7 +2279,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
