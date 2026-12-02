@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -259,38 +259,43 @@
   "notified_on": null
  },
  {
-  "id": "86b93709e0b1",
-  "kind": "position",
-  "title": "Postdoctoral Researcher (UCD Post-doctoral Research Fellow Level 1/2) – correlated quantum many-body systems",
-  "institution": "University College Dublin, School of Physics",
-  "country": "Ireland",
-  "location": "Dublin, Ireland",
-  "pi": "Ciarán Hickey",
-  "matched_pis": [],
-  "pi_notes": {},
+  "id": "4ca39c3d0fae",
+  "kind": "fellowship",
+  "title": "UZH Postdoc Grant 2027 call (University of Zurich internal postdoc funding, can be hosted in the Neupert group)",
+  "institution": "University of Zurich (Research & Grants Office), host: Department of Physics, Neupert group",
+  "country": "Switzerland",
+  "location": "Zurich",
+  "pi": "Titus Neupert",
+  "matched_pis": [
+   "Titus Neupert"
+  ],
+  "pi_notes": {
+   "Titus Neupert": "★ PI of this offer"
+  },
   "topics": [
-   "Theoretical & computational condensed matter (broad)"
+   "Theoretical & computational condensed matter (broad)",
+   "Topological superconductivity & Majorana modes"
   ],
   "relevance": 50,
-  "relevance_reason": "This is a solid many-body condensed-matter theory postdoc, but it is about quantum magnetism, not hybrid superconducting devices, so it only fits your broad interests. Also, a start 'as soon as possible' may clash with your March 2027 PhD date.",
-  "summary": "Theory postdoc funded by the Research Ireland grant 'Non-Linear Dynamics of Quantum Magnets'. The work covers topology, entanglement and dynamics in correlated quantum many-body systems: frustrated magnetism, quantum spin liquids, non-linear response and correlated multi-orbital systems. The post starts as soon as possible and runs until June 2029, paying €47–51k a year. Apply through the UCD portal, not AJO, with a cover letter, CV, a one-page research statement and the names of two referees.",
-  "eligibility": "PhD in physics. PD1 level is for early-career researchers; applicants whose total postdoc experience would exceed 4 years should apply at PD2 level.",
-  "duration": "Fixed-term until 2029-06-30",
-  "salary": "€47,273–€51,176 per year",
-  "start_date": "As soon as possible",
-  "call_opens": null,
-  "deadline": "2026-11-30",
+  "relevance_reason": "Neupert's group could host this, and his topological and superconductivity theory overlaps with the candidate's work, but the grant is short and internal, and his PhD (expected March 2027) may not be finished by the 1 February 2027 deadline, which could rule him out.",
+  "summary": "UZH's own grant for early-career postdocs. It mainly pays salary so the holder has protected time for their own research project at UZH. The 2027 call opens on 2026-12-01 and closes on 2027-02-01. In 2026, Faculty of Science grants lasted 12 months and funding could start between September of the call year and September of the following year. You apply with a host, which here would be Titus Neupert, and questions go to support@research.uzh.ch.",
+  "eligibility": "Early-career postdoctoral researchers proposing a project at UZH. The rules for the 2027 call are being revised and were due out in late November 2026, so the PhD-completion requirement and the rules for external applicants are not yet confirmed.",
+  "duration": null,
+  "salary": null,
+  "start_date": null,
+  "call_opens": "2026-12-01",
+  "deadline": "2027-02-01",
   "rolling": false,
   "dates_estimated": false,
   "dates_checked": null,
   "status": "open",
-  "url": "https://academicjobsonline.org/ajo/jobs/31689",
+  "url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
   "sources": [
-   "Web search (topic: Theoretical & computational condensed matter (broad))"
+   "Web search (pi: Titus Neupert)"
   ],
   "fellowship_id": null,
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18",
+  "first_seen": "2026-11-22",
+  "last_seen": "2026-11-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -363,114 +368,6 @@
   "fellowship_id": null,
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30",
-  "notified_status": null,
-  "notified_on": null
- },
- {
-  "id": "bd42d5879f34",
-  "kind": "position",
-  "title": "Quantum Researcher (PostDoc) for Superconducting Quantum Computers (m/f/d) (100% full-time position)",
-  "institution": "Research Institute",
-  "country": "Germany",
-  "location": "Garching bei München, Bayern (DE)",
-  "pi": null,
-  "matched_pis": [],
-  "pi_notes": {},
-  "topics": [
-   "Theory of quantum devices & qubits"
-  ],
-  "relevance": 42,
-  "relevance_reason": "Superconducting quantum processor postdoc in Germany overlaps your qubit/device interests, but appears largely experimental (building processors) rather than theory.",
-  "summary": "TV-L E13/E14:\nResearch Institute:\nPD positions at WMI Garching: build next-gen superconducting quantum processors – fluxonium, qLDPC codes, long-range couplers. Apply by 1 Dec 2026.\nGarching bei München, Bayern (DE)",
-  "eligibility": null,
-  "duration": null,
-  "salary": "TV-L E13/E14",
-  "start_date": null,
-  "call_opens": null,
-  "deadline": "2026-12-01",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "open",
-  "url": "https://www.nature.com/naturecareers/job/12866760/quantum-researcher-postdoc-for-superconducting-quantum-computers-m-f-d-100-percent-full-time-position-/?TrackID=12&utm_source=rss&utm_medium=feed&utm_campaign=general",
-  "sources": [
-   "Nature Careers"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-13",
-  "last_seen": "2026-11-14",
-  "notified_status": null,
-  "notified_on": null
- },
- {
-  "id": "e0a77e0f66de",
-  "kind": "position",
-  "title": "Postdoc in computational physics – Division of Condensed Matter and Materials Theory",
-  "institution": "Chalmers University of Technology",
-  "country": "Sweden",
-  "location": "Gothenburg",
-  "pi": null,
-  "matched_pis": [],
-  "pi_notes": {},
-  "topics": [
-   "Theoretical & computational condensed matter (broad)"
-  ],
-  "relevance": 42,
-  "relevance_reason": "It is computational condensed matter, but it centres on materials and electronic-structure work rather than mesoscopic superconductivity, and the deadline is tomorrow.",
-  "summary": "This is a two-year postdoc in Chalmers' Condensed Matter and Materials Theory division, with a possible one-year extension. The work focuses on atomistic materials simulation, electronic-structure calculations and machine-learning methods. The deadline is 30 November 2026 (tomorrow), so verify on the Chalmers job portal.",
-  "eligibility": "PhD in physics or related; experience in computational materials science or condensed matter physics",
-  "duration": "2 years (possible 1-year extension)",
-  "salary": null,
-  "start_date": null,
-  "call_opens": null,
-  "deadline": "2026-11-30",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "open",
-  "url": "https://phdfinder.com/2026/11/28/sweden-postdoc-position-in-computational-physics-at-chalmers/",
-  "sources": [
-   "Web search (topic: Theoretical & computational condensed matter (broad))"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-29",
-  "last_seen": "2026-11-29",
-  "notified_status": null,
-  "notified_on": null
- },
- {
-  "id": "f58bfe51cf42",
-  "kind": "position",
-  "title": "Three Postdoc Positions",
-  "institution": "U. Oxford (main)",
-  "country": "United Kingdom",
-  "location": "Europe",
-  "pi": "Mezei, Schafer-Nameki, Sparks",
-  "matched_pis": [],
-  "pi_notes": {},
-  "topics": [
-   "Theoretical & computational condensed matter (broad)"
-  ],
-  "relevance": 42,
-  "relevance_reason": "These posts focus on many-body quantum chaos and generalized symmetries, which is mathematical physics. That is only a weak link to mesoscopic superconductivity.",
-  "summary": "https://www.maths.ox.ac.uk/node/86241\nClosing date: Mon, 30 Nov 2026 - 12:00 UK\nWe are currently inviting applications for three Postdoctoral Research Associates to work with Professors Mezei, Schafer-Nameki, and Sparks at the Mathematical Institute, University of Oxford. These are three-year, fixed-term positions, funded by three different research grants from the ERC, UKRI, and STFC. The successful candidate will be expected to be in post by 1 October 2027.\nThe successful candidates will be p…",
-  "eligibility": null,
-  "duration": null,
-  "salary": null,
-  "start_date": null,
-  "call_opens": null,
-  "deadline": "2026-11-30",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "open",
-  "url": "https://www.maths.ox.ac.uk/node/86241",
-  "sources": [
-   "INSPIRE jobs"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-04",
-  "last_seen": "2026-11-04",
   "notified_status": null,
   "notified_on": null
  },
@@ -578,45 +475,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
-  "notified_status": null,
-  "notified_on": null
- },
- {
-  "id": "fellowship-snsf-ambizione",
-  "kind": "fellowship",
-  "title": "SNSF Ambizione",
-  "institution": "Swiss National Science Foundation",
-  "country": "Switzerland",
-  "location": null,
-  "pi": null,
-  "matched_pis": [],
-  "pi_notes": {
-   "Titus Neupert": "✗ needs ≥ 1 years since PhD (eligible from ~2028)",
-   "Jelena Klinovaja": "✗ needs ≥ 1 years since PhD (eligible from ~2028)"
-  },
-  "topics": [],
-  "relevance": 20,
-  "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-  "summary": "The 2026 SNSF Ambizione call opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET. It was the last Ambizione call. The SNSF says a new postdoctoral scheme will replace both Ambizione and Postdoc.Mobility, launching in early 2028; the final Postdoc.Mobility call closes in August 2027. Details of the new scheme (eligibility, duration, funding) are due by the end of 2026. Its call dates have not been announced, so the 2028-01 opening is an estimate based only on \"early 2028\". Carlos was not eligible for the 2026 call because his PhD is expected in March 2027 and he has no Swiss link (no Swiss nationality or degree, and no 12 months at a Swiss institution). He cannot apply to Ambizione again. The successor scheme looks more open to him: it targets R2-level postdocs, has no time-since-PhD window, and requires employment at a Swiss host, e.g. with Klinovaja (Basel) or Neupert (Zurich). He should check the details expected at the end of 2026.",
-  "eligibility": "Rules for the 2026 (final) Ambizione call: a PhD defended no more than 4 years before the deadline, plus at least 12 months of postdoctoral research by the deadline, with no exceptions. Applicants also needed a Swiss link: Swiss nationality, a Swiss degree (master's or PhD), or at least 12 months of research at a Swiss institution after the PhD. The planned successor scheme from 2028 targets R2-level postdocs, has no time-based eligibility window, and requires employment at a Swiss host for the whole grant.",
-  "duration": "Up to 4 years (Ambizione)",
-  "salary": "The grant covers the grantee's own salary plus project funds. A separate project-only grant covers project funds without salary. Part-time work at a minimum of 0.8 FTE is allowed.",
-  "start_date": null,
-  "call_opens": "2026-09-01",
-  "deadline": "2026-11-30",
-  "rolling": false,
-  "dates_estimated": true,
-  "dates_checked": "2026-11-30T17:12:29+00:00",
-  "status": "open",
-  "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
-  "sources": [
-   "fellowship catalog",
-   "web check"
-  ],
-  "fellowship_id": "snsf-ambizione",
-  "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -659,53 +518,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
-  "notified_status": "rolling",
-  "notified_on": "2026-11-05"
- },
- {
-  "id": "cf43c6fd9d2f",
-  "kind": "position",
-  "title": "Postdoctoral position in Condensed Matter Theory (Condensed Matter Theory and Quantum Computing Group)",
-  "institution": "University of Basel, Department of Physics",
-  "country": "Switzerland",
-  "location": "Basel",
-  "pi": "Jelena Klinovaja; Daniel Loss",
-  "matched_pis": [
-   "Jelena Klinovaja"
-  ],
-  "pi_notes": {
-   "Jelena Klinovaja": "★ PI of this offer"
-  },
-  "topics": [
-   "Hybrid semiconductor–superconductor nanostructures",
-   "Quantum transport in mesoscopic systems",
-   "Theoretical & computational condensed matter (broad)",
-   "Theory of quantum devices & qubits",
-   "Topological superconductivity & Majorana modes"
-  ],
-  "relevance": 93,
-  "relevance_reason": "This is an open post in your listed PI's group, which works on your core topics (Majoranas, topological superconductivity, hybrid nanowires), and your PhD date (2027-03) falls within the 'expected within a year' rule.",
-  "summary": "This is a postdoc in the theory group led by Jelena Klinovaja and Daniel Loss. The posting covers topological condensed matter, spin qubits and quantum computing. It was updated on 2026-10-06, has a 2026-12-01 deadline, and says applications are considered until the positions are filled. Apply via AcademicJobsOnline with a CV, research statement, publication list, academic records, two reference letters and an optional cover letter. The posting gives no salary, duration or start date.",
-  "eligibility": "PhD in hand, or expected within one year (the candidate's March 2027 PhD date qualifies).",
-  "duration": null,
-  "salary": null,
-  "start_date": null,
-  "call_opens": null,
-  "deadline": "2026-12-01",
-  "rolling": true,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "rolling",
-  "url": "https://academicjobsonline.org/ajo/jobs/21540",
-  "sources": [
-   "Web search (pi: Jelena Klinovaja)",
-   "Web search (topic: Quantum transport in mesoscopic systems)",
-   "Web search (topic: Topological superconductivity & Majorana modes)"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-11-10",
+  "last_seen": "2026-12-02",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -750,52 +563,6 @@
   "fellowship_id": null,
   "first_seen": "2026-11-10",
   "last_seen": "2026-11-10",
-  "notified_status": "rolling",
-  "notified_on": "2026-11-10"
- },
- {
-  "id": "84077a795644",
-  "kind": "fellowship",
-  "title": "NCCR SPIN Postdoctoral Fellowship",
-  "institution": "University of Basel, NCCR SPIN, Department of Physics",
-  "country": "Switzerland",
-  "location": "Basel",
-  "pi": "Jelena Klinovaja",
-  "matched_pis": [
-   "Jelena Klinovaja"
-  ],
-  "pi_notes": {
-   "Jelena Klinovaja": "★ PI of this offer"
-  },
-  "topics": [
-   "Theoretical & computational condensed matter (broad)",
-   "Theory of quantum devices & qubits",
-   "Topological superconductivity & Majorana modes"
-  ],
-  "relevance": 85,
-  "relevance_reason": "This is a prestigious independent fellowship led by your listed PI's centre, with topological systems in scope, though the centre prefers spin-qubit projects and the dates in the posting contradict each other.",
-  "summary": "A 3-year independent theory fellowship at the University of Basel within NCCR SPIN. The fellow sets their own research direction together with NCCR groups. Areas include quantum computing and simulation (spin qubits preferred, other qubit platforms welcome), topological systems, complex quantum systems and quantum materials. Apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to 2 pages, a publication list and 2 reference letters. The listed deadline is 2026-12-01, and positions stay open until filled. The page also contains outdated start and deadline dates, so confirm the current timeline with the NCCR.",
-  "eligibility": "Recent PhD in theoretical physics or a related area. Selection is based on early-career excellence and on the quality of a proposed project in NCCR SPIN target areas (spin qubits preferred; complex quantum systems, topological systems and quantum materials also count).",
-  "duration": "3 years",
-  "salary": null,
-  "start_date": null,
-  "call_opens": "2026-01-15",
-  "deadline": "2026-12-01",
-  "rolling": true,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "rolling",
-  "url": "https://academicjobsonline.org/ajo/jobs/27103",
-  "sources": [
-   "Web search (pi: Jelena Klinovaja)",
-   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-   "Web search (topic: Non-Hermitian physics & open quantum systems)",
-   "Web search (topic: Theory of quantum devices & qubits)",
-   "Web search (topic: Topological superconductivity & Majorana modes)"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-10",
-  "last_seen": "2026-11-27",
   "notified_status": "rolling",
   "notified_on": "2026-11-10"
  },
@@ -912,7 +679,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -989,7 +756,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -1054,7 +821,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1101,16 +868,16 @@
   "topics": [],
   "relevance": 95,
   "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-  "summary": "The 2026 call (HORIZON-MSCA-2026-PF-01) is closed. It opened on 9 April 2026, closed on 9 September 2026, and results are due around 9 February 2027. The next call, HORIZON-MSCA-2027-PF-01, opens on 7 April 2027 and closes on 8 September 2027. These dates come from the MSCA Work Programme 2026–2027 as listed by national contact points (the French Horizon Europe site and the Western Balkans info hub); the Funding & Tenders Portal itself was not checked. European Fellowships last 1–2 years and pay monthly allowances (living allowance country-corrected) plus research, training, management and indirect costs to the host. The host PI supervises and writes the proposal with the fellow. The candidate appears eligible for the 2027 call: his PhD is expected in March 2027, before the deadline (a defended thesis is enough even if the degree is not yet formally awarded), and he has no post-PhD experience to count against the 8-year limit. Because he has always lived in Spain, he cannot be hosted in Spain, but any other EU or associated country (e.g. Denmark, Germany, the Netherlands, Switzerland or the UK) is fine. That assumes his 2025 Copenhagen visit plus any other time in the host country adds up to no more than 12 months in the 36 months before the deadline.",
-  "eligibility": "You must hold a PhD by the call deadline; having defended the thesis without the degree being formally awarded yet also counts. You can have at most 8 years of research experience counted from the PhD award date; time outside research, career breaks, and research done in third countries by EU nationals or long-term residents returning to Europe are excluded. Mobility rule: you must not have lived or worked in the host (beneficiary) country for more than 12 months in the 36 months before the deadline. Any nationality can apply. From 2026, proposals that scored below 80% the year before face resubmission restrictions.",
-  "duration": "European Fellowships last 12–24 months in an EU Member State or Horizon Europe Associated Country. An optional non-academic placement of up to 6 months can be added at the end, and short secondments are possible.",
-  "salary": "Living allowance EUR 6,350/month, multiplied by a country correction coefficient. Mobility allowance EUR 710/month. Family allowance EUR 660/month where applicable. Long-term leave and special-needs allowances where applicable. The host also receives research, training and networking costs plus management and indirect costs. These amounts come from the 2026 call presentation; check them against the 2027 call documents.",
+  "summary": "The 2026 call (HORIZON-MSCA-2026-PF-01) is closed. It opened on 9 April 2026 and closed on 9 September 2026, and results are due around 9 February 2027. The next call, HORIZON-MSCA-2027-PF-01, has planned dates in the 2026-27 work programme: it opens on 7 April 2027 and closes on 8 September 2027. The call budget is about €330M. These dates are marked as indicative until the call is published on the Funding & Tenders Portal. The European fellowship lasts 1–2 years at a host in an EU Member State or a Horizon Europe Associated Country. It can include an optional placement of up to 6 months in a non-academic organisation. The host supervisor (PI) and the candidate write the proposal together, and the host signs the grant and employs the fellow. Carlos appears eligible for the 2027 call. His PhD is expected in March 2027, which is before the September 2027 deadline, and a defended thesis counts even before the degree is formally awarded. He would have far fewer than 8 years of experience after the PhD. Because he has lived in Spain the whole time, he cannot use a Spanish host under the mobility rule. Hosts in Denmark (e.g. Flensberg or Burrello at NBI), Germany, the Netherlands, Sweden, Switzerland (Associated Country status should be checked in the 2027 call) or the UK would satisfy it, as long as his time spent in that country stays at or under 12 months in the 36 months before the deadline. His 2025 research visit to Copenhagen counts toward that limit, so if it lasted long, he should check it before choosing a Danish host.",
+  "eligibility": "Any nationality. You must hold a PhD by the call deadline; a successfully defended thesis counts even if the degree is not yet formally awarded. You may have at most 8 years of full-time research experience after the PhD. Career breaks, time outside research and some research time in third countries (for returning EU nationals) do not count. Mobility rule: in the 36 months before the deadline you must not have lived or worked for more than 12 months in the country of the host organisation. From 2026, applicants who scored below 80% the previous year face resubmission restrictions.",
+  "duration": "12–24 months (European Fellowships). An optional non-academic placement of up to 6 months can be added at the end.",
+  "salary": "Unit costs are paid to the host: a living allowance (country-corrected), a mobility allowance, and family, long-term leave and special-needs allowances where applicable. Research, training and networking costs and management/indirect costs are also covered. No co-funding is required from the host. Exact monthly amounts are in the MSCA work programme and guide for applicants; I did not find or check them in this search.",
   "start_date": null,
   "call_opens": "2027-04-07",
   "deadline": "2027-09-08",
   "rolling": false,
   "dates_estimated": false,
-  "dates_checked": "2026-11-18T14:23:31+00:00",
+  "dates_checked": "2026-12-02T00:05:27+00:00",
   "status": "upcoming",
   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
   "sources": [
@@ -1119,7 +886,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1184,7 +951,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1246,6 +1013,7 @@
    "Felix von Oppen",
    "Karsten Flensberg",
    "Martin Leijnse",
+   "Michael Wimmer",
    "Piet Brouwer"
   ],
   "pi_notes": {
@@ -1253,7 +1021,8 @@
    "Piet Brouwer": "★ PI of this offer",
    "Martin Leijnse": "★ PI of this offer",
    "Bernard van Heck": "★ PI of this offer",
-   "Felix von Oppen": "★ PI of this offer"
+   "Felix von Oppen": "★ PI of this offer",
+   "Michael Wimmer": "★ PI of this offer"
   },
   "topics": [
    "Hybrid semiconductor–superconductor nanostructures",
@@ -1282,12 +1051,13 @@
    "Web search (pi: Felix von Oppen)",
    "Web search (pi: Karsten Flensberg)",
    "Web search (pi: Martin Leijnse)",
+   "Web search (pi: Michael Wimmer)",
    "Web search (pi: Piet Brouwer)",
    "Web search (topic: Topological superconductivity & Majorana modes)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-02",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1374,7 +1144,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1534,7 +1304,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-08",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-02",
   "notified_status": "upcoming",
   "notified_on": "2026-11-08"
  },
@@ -1585,47 +1355,6 @@
   "notified_on": "2026-11-05"
  },
  {
-  "id": "4ca39c3d0fae",
-  "kind": "fellowship",
-  "title": "UZH Postdoc Grant 2027 call (University of Zurich internal postdoc funding, can be hosted in the Neupert group)",
-  "institution": "University of Zurich (Research & Grants Office), host: Department of Physics, Neupert group",
-  "country": "Switzerland",
-  "location": "Zurich",
-  "pi": "Titus Neupert",
-  "matched_pis": [
-   "Titus Neupert"
-  ],
-  "pi_notes": {
-   "Titus Neupert": "★ PI of this offer"
-  },
-  "topics": [
-   "Theoretical & computational condensed matter (broad)",
-   "Topological superconductivity & Majorana modes"
-  ],
-  "relevance": 50,
-  "relevance_reason": "Neupert's group could host this, and his topological and superconductivity theory overlaps with the candidate's work, but the grant is short and internal, and his PhD (expected March 2027) may not be finished by the 1 February 2027 deadline, which could rule him out.",
-  "summary": "UZH's own grant for early-career postdocs. It mainly pays salary so the holder has protected time for their own research project at UZH. The 2027 call opens on 2026-12-01 and closes on 2027-02-01. In 2026, Faculty of Science grants lasted 12 months and funding could start between September of the call year and September of the following year. You apply with a host, which here would be Titus Neupert, and questions go to support@research.uzh.ch.",
-  "eligibility": "Early-career postdoctoral researchers proposing a project at UZH. The rules for the 2027 call are being revised and were due out in late November 2026, so the PhD-completion requirement and the rules for external applicants are not yet confirmed.",
-  "duration": null,
-  "salary": null,
-  "start_date": null,
-  "call_opens": "2026-12-01",
-  "deadline": "2027-02-01",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "upcoming",
-  "url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
-  "sources": [
-   "Web search (pi: Titus Neupert)"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-22",
-  "last_seen": "2026-11-22",
-  "notified_status": null,
-  "notified_on": null
- },
- {
   "id": "fellowship-banting",
   "kind": "fellowship",
   "title": "Banting Postdoctoral Fellowships",
@@ -1655,7 +1384,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -1690,7 +1419,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -1724,7 +1453,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -1759,7 +1488,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -1794,7 +1523,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -1828,7 +1557,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -1865,7 +1594,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -1902,7 +1631,45 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "fellowship-snsf-ambizione",
+  "kind": "fellowship",
+  "title": "SNSF Ambizione",
+  "institution": "Swiss National Science Foundation",
+  "country": "Switzerland",
+  "location": null,
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {
+   "Titus Neupert": "✗ needs ≥ 1 years since PhD (eligible from ~2028)",
+   "Jelena Klinovaja": "✗ needs ≥ 1 years since PhD (eligible from ~2028)"
+  },
+  "topics": [],
+  "relevance": 20,
+  "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
+  "summary": "The 2026 SNSF Ambizione call opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET. It was the last Ambizione call. The SNSF says a new postdoctoral scheme will replace both Ambizione and Postdoc.Mobility, launching in early 2028; the final Postdoc.Mobility call closes in August 2027. Details of the new scheme (eligibility, duration, funding) are due by the end of 2026. Its call dates have not been announced, so the 2028-01 opening is an estimate based only on \"early 2028\". Carlos was not eligible for the 2026 call because his PhD is expected in March 2027 and he has no Swiss link (no Swiss nationality or degree, and no 12 months at a Swiss institution). He cannot apply to Ambizione again. The successor scheme looks more open to him: it targets R2-level postdocs, has no time-since-PhD window, and requires employment at a Swiss host, e.g. with Klinovaja (Basel) or Neupert (Zurich). He should check the details expected at the end of 2026.",
+  "eligibility": "Rules for the 2026 (final) Ambizione call: a PhD defended no more than 4 years before the deadline, plus at least 12 months of postdoctoral research by the deadline, with no exceptions. Applicants also needed a Swiss link: Swiss nationality, a Swiss degree (master's or PhD), or at least 12 months of research at a Swiss institution after the PhD. The planned successor scheme from 2028 targets R2-level postdocs, has no time-based eligibility window, and requires employment at a Swiss host for the whole grant.",
+  "duration": "Up to 4 years (Ambizione)",
+  "salary": "The grant covers the grantee's own salary plus project funds. A separate project-only grant covers project funds without salary. Part-time work at a minimum of 0.8 FTE is allowed.",
+  "start_date": null,
+  "call_opens": "2027-09-01",
+  "deadline": "2027-11-30",
+  "rolling": false,
+  "dates_estimated": true,
+  "dates_checked": "2026-11-30T17:12:29+00:00",
+  "status": "upcoming",
+  "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
+  "sources": [
+   "fellowship catalog",
+   "web check"
+  ],
+  "fellowship_id": "snsf-ambizione",
+  "first_seen": "2026-11-04",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -2245,7 +2012,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
  },
@@ -2279,9 +2046,55 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "notified_status": null,
   "notified_on": null
+ },
+ {
+  "id": "cf43c6fd9d2f",
+  "kind": "position",
+  "title": "Postdoctoral position in Condensed Matter Theory (Condensed Matter Theory and Quantum Computing Group)",
+  "institution": "University of Basel, Department of Physics",
+  "country": "Switzerland",
+  "location": "Basel",
+  "pi": "Jelena Klinovaja; Daniel Loss",
+  "matched_pis": [
+   "Jelena Klinovaja"
+  ],
+  "pi_notes": {
+   "Jelena Klinovaja": "★ PI of this offer"
+  },
+  "topics": [
+   "Hybrid semiconductor–superconductor nanostructures",
+   "Quantum transport in mesoscopic systems",
+   "Theoretical & computational condensed matter (broad)",
+   "Theory of quantum devices & qubits",
+   "Topological superconductivity & Majorana modes"
+  ],
+  "relevance": 93,
+  "relevance_reason": "This is an open post in your listed PI's group, which works on your core topics (Majoranas, topological superconductivity, hybrid nanowires), and your PhD date (2027-03) falls within the 'expected within a year' rule.",
+  "summary": "This is a postdoc in the theory group led by Jelena Klinovaja and Daniel Loss. The posting covers topological condensed matter, spin qubits and quantum computing. It was updated on 2026-10-06, has a 2026-12-01 deadline, and says applications are considered until the positions are filled. Apply via AcademicJobsOnline with a CV, research statement, publication list, academic records, two reference letters and an optional cover letter. The posting gives no salary, duration or start date.",
+  "eligibility": "PhD in hand, or expected within one year (the candidate's March 2027 PhD date qualifies).",
+  "duration": null,
+  "salary": null,
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2026-12-01",
+  "rolling": true,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://academicjobsonline.org/ajo/jobs/21540",
+  "sources": [
+   "Web search (pi: Jelena Klinovaja)",
+   "Web search (topic: Quantum transport in mesoscopic systems)",
+   "Web search (topic: Topological superconductivity & Majorana modes)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-11-10",
+  "notified_status": "rolling",
+  "notified_on": "2026-11-05"
  },
  {
   "id": "95907d1c1d0d",
@@ -2325,6 +2138,52 @@
   "last_seen": "2026-11-14",
   "notified_status": "open",
   "notified_on": "2026-11-07"
+ },
+ {
+  "id": "84077a795644",
+  "kind": "fellowship",
+  "title": "NCCR SPIN Postdoctoral Fellowship",
+  "institution": "University of Basel, NCCR SPIN, Department of Physics",
+  "country": "Switzerland",
+  "location": "Basel",
+  "pi": "Jelena Klinovaja",
+  "matched_pis": [
+   "Jelena Klinovaja"
+  ],
+  "pi_notes": {
+   "Jelena Klinovaja": "★ PI of this offer"
+  },
+  "topics": [
+   "Theoretical & computational condensed matter (broad)",
+   "Theory of quantum devices & qubits",
+   "Topological superconductivity & Majorana modes"
+  ],
+  "relevance": 85,
+  "relevance_reason": "This is a prestigious independent fellowship led by your listed PI's centre, with topological systems in scope, though the centre prefers spin-qubit projects and the dates in the posting contradict each other.",
+  "summary": "A 3-year independent theory fellowship at the University of Basel within NCCR SPIN. The fellow sets their own research direction together with NCCR groups. Areas include quantum computing and simulation (spin qubits preferred, other qubit platforms welcome), topological systems, complex quantum systems and quantum materials. Apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to 2 pages, a publication list and 2 reference letters. The listed deadline is 2026-12-01, and positions stay open until filled. The page also contains outdated start and deadline dates, so confirm the current timeline with the NCCR.",
+  "eligibility": "Recent PhD in theoretical physics or a related area. Selection is based on early-career excellence and on the quality of a proposed project in NCCR SPIN target areas (spin qubits preferred; complex quantum systems, topological systems and quantum materials also count).",
+  "duration": "3 years",
+  "salary": null,
+  "start_date": null,
+  "call_opens": "2026-01-15",
+  "deadline": "2026-12-01",
+  "rolling": true,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://academicjobsonline.org/ajo/jobs/27103",
+  "sources": [
+   "Web search (pi: Jelena Klinovaja)",
+   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
+   "Web search (topic: Non-Hermitian physics & open quantum systems)",
+   "Web search (topic: Theory of quantum devices & qubits)",
+   "Web search (topic: Topological superconductivity & Majorana modes)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-11-27",
+  "notified_status": "rolling",
+  "notified_on": "2026-11-10"
  },
  {
   "id": "53db7a097f28",
@@ -2402,6 +2261,42 @@
   "fellowship_id": null,
   "first_seen": "2026-11-06",
   "last_seen": "2026-11-29",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "86b93709e0b1",
+  "kind": "position",
+  "title": "Postdoctoral Researcher (UCD Post-doctoral Research Fellow Level 1/2) – correlated quantum many-body systems",
+  "institution": "University College Dublin, School of Physics",
+  "country": "Ireland",
+  "location": "Dublin, Ireland",
+  "pi": "Ciarán Hickey",
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theoretical & computational condensed matter (broad)"
+  ],
+  "relevance": 50,
+  "relevance_reason": "This is a solid many-body condensed-matter theory postdoc, but it is about quantum magnetism, not hybrid superconducting devices, so it only fits your broad interests. Also, a start 'as soon as possible' may clash with your March 2027 PhD date.",
+  "summary": "Theory postdoc funded by the Research Ireland grant 'Non-Linear Dynamics of Quantum Magnets'. The work covers topology, entanglement and dynamics in correlated quantum many-body systems: frustrated magnetism, quantum spin liquids, non-linear response and correlated multi-orbital systems. The post starts as soon as possible and runs until June 2029, paying €47–51k a year. Apply through the UCD portal, not AJO, with a cover letter, CV, a one-page research statement and the names of two referees.",
+  "eligibility": "PhD in physics. PD1 level is for early-career researchers; applicants whose total postdoc experience would exceed 4 years should apply at PD2 level.",
+  "duration": "Fixed-term until 2029-06-30",
+  "salary": "€47,273–€51,176 per year",
+  "start_date": "As soon as possible",
+  "call_opens": null,
+  "deadline": "2026-11-30",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://academicjobsonline.org/ajo/jobs/31689",
+  "sources": [
+   "Web search (topic: Theoretical & computational condensed matter (broad))"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-18",
+  "last_seen": "2026-11-18",
   "notified_status": null,
   "notified_on": null
  },
@@ -2507,6 +2402,114 @@
   "url": "https://www.jobs.ac.uk/job/DTJ358/postdoctoral-research-associate",
   "sources": [
    "jobs.ac.uk"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-04",
+  "last_seen": "2026-11-04",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "bd42d5879f34",
+  "kind": "position",
+  "title": "Quantum Researcher (PostDoc) for Superconducting Quantum Computers (m/f/d) (100% full-time position)",
+  "institution": "Research Institute",
+  "country": "Germany",
+  "location": "Garching bei München, Bayern (DE)",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theory of quantum devices & qubits"
+  ],
+  "relevance": 42,
+  "relevance_reason": "Superconducting quantum processor postdoc in Germany overlaps your qubit/device interests, but appears largely experimental (building processors) rather than theory.",
+  "summary": "TV-L E13/E14:\nResearch Institute:\nPD positions at WMI Garching: build next-gen superconducting quantum processors – fluxonium, qLDPC codes, long-range couplers. Apply by 1 Dec 2026.\nGarching bei München, Bayern (DE)",
+  "eligibility": null,
+  "duration": null,
+  "salary": "TV-L E13/E14",
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2026-12-01",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://www.nature.com/naturecareers/job/12866760/quantum-researcher-postdoc-for-superconducting-quantum-computers-m-f-d-100-percent-full-time-position-/?TrackID=12&utm_source=rss&utm_medium=feed&utm_campaign=general",
+  "sources": [
+   "Nature Careers"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-11-14",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "e0a77e0f66de",
+  "kind": "position",
+  "title": "Postdoc in computational physics – Division of Condensed Matter and Materials Theory",
+  "institution": "Chalmers University of Technology",
+  "country": "Sweden",
+  "location": "Gothenburg",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theoretical & computational condensed matter (broad)"
+  ],
+  "relevance": 42,
+  "relevance_reason": "It is computational condensed matter, but it centres on materials and electronic-structure work rather than mesoscopic superconductivity, and the deadline is tomorrow.",
+  "summary": "This is a two-year postdoc in Chalmers' Condensed Matter and Materials Theory division, with a possible one-year extension. The work focuses on atomistic materials simulation, electronic-structure calculations and machine-learning methods. The deadline is 30 November 2026 (tomorrow), so verify on the Chalmers job portal.",
+  "eligibility": "PhD in physics or related; experience in computational materials science or condensed matter physics",
+  "duration": "2 years (possible 1-year extension)",
+  "salary": null,
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2026-11-30",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://phdfinder.com/2026/11/28/sweden-postdoc-position-in-computational-physics-at-chalmers/",
+  "sources": [
+   "Web search (topic: Theoretical & computational condensed matter (broad))"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "f58bfe51cf42",
+  "kind": "position",
+  "title": "Three Postdoc Positions",
+  "institution": "U. Oxford (main)",
+  "country": "United Kingdom",
+  "location": "Europe",
+  "pi": "Mezei, Schafer-Nameki, Sparks",
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theoretical & computational condensed matter (broad)"
+  ],
+  "relevance": 42,
+  "relevance_reason": "These posts focus on many-body quantum chaos and generalized symmetries, which is mathematical physics. That is only a weak link to mesoscopic superconductivity.",
+  "summary": "https://www.maths.ox.ac.uk/node/86241\nClosing date: Mon, 30 Nov 2026 - 12:00 UK\nWe are currently inviting applications for three Postdoctoral Research Associates to work with Professors Mezei, Schafer-Nameki, and Sparks at the Mathematical Institute, University of Oxford. These are three-year, fixed-term positions, funded by three different research grants from the ERC, UKRI, and STFC. The successful candidate will be expected to be in post by 1 October 2027.\nThe successful candidates will be p…",
+  "eligibility": null,
+  "duration": null,
+  "salary": null,
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2026-11-30",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://www.maths.ox.ac.uk/node/86241",
+  "sources": [
+   "INSPIRE jobs"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",

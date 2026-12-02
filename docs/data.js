@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-11-30T17:12:29+00:00",
+ "generated_at": "2026-12-02T00:05:27+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -287,7 +287,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "open",
+   "status": "closed",
    "url": "https://academicjobsonline.org/ajo/jobs/31689",
    "sources": [
     "Web search (topic: Theoretical & computational condensed matter (broad))"
@@ -337,6 +337,40 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
+   "id": "a62b525976a5",
+   "kind": "position",
+   "title": "Postdoctoral Research Associate in Mathematical Physics (Senior Research Associate)",
+   "institution": "Lancaster University",
+   "country": "United Kingdom",
+   "location": "Bailrigg, Lancaster",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [],
+   "relevance": 45,
+   "relevance_reason": "This is a postdoc in the UK, but the ad says only 'mathematical physics', so the research topic is unclear and the fit is weak but possible.",
+   "summary": "Postdoctoral Research Associate (Senior Research Associate grade) in Mathematical Physics at Lancaster University. Full-time, fixed-term post paying £40,704–£46,970. The listing does not give the research project, PI or requirements, so check the full ad on jobs.ac.uk before applying.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "£40,704 to £46,970\n                                    (Full time, indefinite with end date)",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2026-12-15",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://www.jobs.ac.uk/job/DTT998/postdoctoral-research-associate-in-mathematical-physics-senior-research-associate",
+   "sources": [
+    "jobs.ac.uk"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "bd42d5879f34",
    "kind": "position",
    "title": "Quantum Researcher (PostDoc) for Superconducting Quantum Computers (m/f/d) (100% full-time position)",
@@ -361,7 +395,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "open",
+   "status": "closed",
    "url": "https://www.nature.com/naturecareers/job/12866760/quantum-researcher-postdoc-for-superconducting-quantum-computers-m-f-d-100-percent-full-time-position-/?TrackID=12&utm_source=rss&utm_medium=feed&utm_campaign=general",
    "sources": [
     "Nature Careers"
@@ -397,7 +431,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "open",
+   "status": "closed",
    "url": "https://phdfinder.com/2026/11/28/sweden-postdoc-position-in-computational-physics-at-chalmers/",
    "sources": [
     "Web search (topic: Theoretical & computational condensed matter (broad))"
@@ -433,7 +467,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "open",
+   "status": "closed",
    "url": "https://www.maths.ox.ac.uk/node/86241",
    "sources": [
     "INSPIRE jobs"
@@ -548,7 +582,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -573,12 +607,12 @@ window.POSTDOC_DATA = {
    "duration": "Up to 4 years (Ambizione)",
    "salary": "The grant covers the grantee's own salary plus project funds. A separate project-only grant covers project funds without salary. Part-time work at a minimum of 0.8 FTE is allowed.",
    "start_date": null,
-   "call_opens": "2026-09-01",
-   "deadline": "2026-11-30",
+   "call_opens": "2027-09-01",
+   "deadline": "2027-11-30",
    "rolling": false,
    "dates_estimated": true,
    "dates_checked": "2026-11-30T17:12:29+00:00",
-   "status": "open",
+   "status": "upcoming",
    "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
    "sources": [
     "fellowship catalog",
@@ -586,7 +620,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -629,7 +663,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -666,7 +700,7 @@ window.POSTDOC_DATA = {
    "rolling": true,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "rolling",
+   "status": "closed",
    "url": "https://academicjobsonline.org/ajo/jobs/21540",
    "sources": [
     "Web search (pi: Jelena Klinovaja)",
@@ -754,7 +788,7 @@ window.POSTDOC_DATA = {
    "rolling": true,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "rolling",
+   "status": "closed",
    "url": "https://academicjobsonline.org/ajo/jobs/27103",
    "sources": [
     "Web search (pi: Jelena Klinovaja)",
@@ -813,52 +847,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-27",
    "notified_status": "rolling",
    "notified_on": "2026-11-10"
-  },
-  {
-   "id": "b1b05942b464",
-   "kind": "fellowship",
-   "title": "Humboldt Research Fellowship for Postdocs, hosted by AG Brouwer, FU Berlin",
-   "institution": "Alexander von Humboldt Foundation / Freie Universität Berlin",
-   "country": "Germany",
-   "location": "Berlin",
-   "pi": "Piet Brouwer",
-   "matched_pis": [
-    "Felix von Oppen",
-    "Piet Brouwer"
-   ],
-   "pi_notes": {
-    "Piet Brouwer": "★ PI of this offer",
-    "Felix von Oppen": "★ PI of this offer"
-   },
-   "topics": [
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Quantum transport in mesoscopic systems",
-    "Theoretical & computational condensed matter (broad)",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 76,
-   "relevance_reason": "This is a prestigious independent fellowship that can be held in a listed PI's group, and Carlos appears eligible as a Spaniard who has not worked in Germany. However, calls fill up quickly and he can only apply once his PhD is done (around March 2027).",
-   "summary": "This is an independent fellowship for an individual research project at a German host institution; the host here would be Piet Brouwer at FU Berlin. It pays EUR 3,000 per month for 6-24 months, and the time can be split into up to three stays. There are three calls a year. Each call closes once it reaches 800 applications, and the current one is already full. The next call opens on 15 March 2027, which is just after the candidate's expected PhD date.",
-   "eligibility": "Open to researchers who are not German nationals and have completed a doctorate. Carlos could apply only after defending his PhD (expected March 2027). The host must confirm support.",
-   "duration": "6-24 months",
-   "salary": "EUR 3,000/month plus additional benefits",
-   "start_date": null,
-   "call_opens": "2027-03-15",
-   "deadline": null,
-   "rolling": true,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "upcoming",
-   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
-   "sources": [
-    "Web search (pi: Felix von Oppen)",
-    "Web search (pi: Piet Brouwer)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-05",
-   "last_seen": "2026-11-30",
-   "notified_status": "rolling",
-   "notified_on": "2026-11-05"
   },
   {
    "id": "7945036e8191",
@@ -928,7 +916,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1005,7 +993,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1070,7 +1058,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1117,16 +1105,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-   "summary": "The 2026 call (HORIZON-MSCA-2026-PF-01) is closed. It opened on 9 April 2026, closed on 9 September 2026, and results are due around 9 February 2027. The next call, HORIZON-MSCA-2027-PF-01, opens on 7 April 2027 and closes on 8 September 2027. These dates come from the MSCA Work Programme 2026–2027 as listed by national contact points (the French Horizon Europe site and the Western Balkans info hub); the Funding & Tenders Portal itself was not checked. European Fellowships last 1–2 years and pay monthly allowances (living allowance country-corrected) plus research, training, management and indirect costs to the host. The host PI supervises and writes the proposal with the fellow. The candidate appears eligible for the 2027 call: his PhD is expected in March 2027, before the deadline (a defended thesis is enough even if the degree is not yet formally awarded), and he has no post-PhD experience to count against the 8-year limit. Because he has always lived in Spain, he cannot be hosted in Spain, but any other EU or associated country (e.g. Denmark, Germany, the Netherlands, Switzerland or the UK) is fine. That assumes his 2025 Copenhagen visit plus any other time in the host country adds up to no more than 12 months in the 36 months before the deadline.",
-   "eligibility": "You must hold a PhD by the call deadline; having defended the thesis without the degree being formally awarded yet also counts. You can have at most 8 years of research experience counted from the PhD award date; time outside research, career breaks, and research done in third countries by EU nationals or long-term residents returning to Europe are excluded. Mobility rule: you must not have lived or worked in the host (beneficiary) country for more than 12 months in the 36 months before the deadline. Any nationality can apply. From 2026, proposals that scored below 80% the year before face resubmission restrictions.",
-   "duration": "European Fellowships last 12–24 months in an EU Member State or Horizon Europe Associated Country. An optional non-academic placement of up to 6 months can be added at the end, and short secondments are possible.",
-   "salary": "Living allowance EUR 6,350/month, multiplied by a country correction coefficient. Mobility allowance EUR 710/month. Family allowance EUR 660/month where applicable. Long-term leave and special-needs allowances where applicable. The host also receives research, training and networking costs plus management and indirect costs. These amounts come from the 2026 call presentation; check them against the 2027 call documents.",
+   "summary": "The 2026 call (HORIZON-MSCA-2026-PF-01) is closed. It opened on 9 April 2026 and closed on 9 September 2026, and results are due around 9 February 2027. The next call, HORIZON-MSCA-2027-PF-01, has planned dates in the 2026-27 work programme: it opens on 7 April 2027 and closes on 8 September 2027. The call budget is about €330M. These dates are marked as indicative until the call is published on the Funding & Tenders Portal. The European fellowship lasts 1–2 years at a host in an EU Member State or a Horizon Europe Associated Country. It can include an optional placement of up to 6 months in a non-academic organisation. The host supervisor (PI) and the candidate write the proposal together, and the host signs the grant and employs the fellow. Carlos appears eligible for the 2027 call. His PhD is expected in March 2027, which is before the September 2027 deadline, and a defended thesis counts even before the degree is formally awarded. He would have far fewer than 8 years of experience after the PhD. Because he has lived in Spain the whole time, he cannot use a Spanish host under the mobility rule. Hosts in Denmark (e.g. Flensberg or Burrello at NBI), Germany, the Netherlands, Sweden, Switzerland (Associated Country status should be checked in the 2027 call) or the UK would satisfy it, as long as his time spent in that country stays at or under 12 months in the 36 months before the deadline. His 2025 research visit to Copenhagen counts toward that limit, so if it lasted long, he should check it before choosing a Danish host.",
+   "eligibility": "Any nationality. You must hold a PhD by the call deadline; a successfully defended thesis counts even if the degree is not yet formally awarded. You may have at most 8 years of full-time research experience after the PhD. Career breaks, time outside research and some research time in third countries (for returning EU nationals) do not count. Mobility rule: in the 36 months before the deadline you must not have lived or worked for more than 12 months in the country of the host organisation. From 2026, applicants who scored below 80% the previous year face resubmission restrictions.",
+   "duration": "12–24 months (European Fellowships). An optional non-academic placement of up to 6 months can be added at the end.",
+   "salary": "Unit costs are paid to the host: a living allowance (country-corrected), a mobility allowance, and family, long-term leave and special-needs allowances where applicable. Research, training and networking costs and management/indirect costs are also covered. No co-funding is required from the host. Exact monthly amounts are in the MSCA work programme and guide for applicants; I did not find or check them in this search.",
    "start_date": null,
    "call_opens": "2027-04-07",
    "deadline": "2027-09-08",
    "rolling": false,
    "dates_estimated": false,
-   "dates_checked": "2026-11-18T14:23:31+00:00",
+   "dates_checked": "2026-12-02T00:05:27+00:00",
    "status": "upcoming",
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
    "sources": [
@@ -1135,7 +1123,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1200,7 +1188,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1262,6 +1250,7 @@ window.POSTDOC_DATA = {
     "Felix von Oppen",
     "Karsten Flensberg",
     "Martin Leijnse",
+    "Michael Wimmer",
     "Piet Brouwer"
    ],
    "pi_notes": {
@@ -1269,7 +1258,8 @@ window.POSTDOC_DATA = {
     "Piet Brouwer": "★ PI of this offer",
     "Martin Leijnse": "★ PI of this offer",
     "Bernard van Heck": "★ PI of this offer",
-    "Felix von Oppen": "★ PI of this offer"
+    "Felix von Oppen": "★ PI of this offer",
+    "Michael Wimmer": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1298,12 +1288,13 @@ window.POSTDOC_DATA = {
     "Web search (pi: Felix von Oppen)",
     "Web search (pi: Karsten Flensberg)",
     "Web search (pi: Martin Leijnse)",
+    "Web search (pi: Michael Wimmer)",
     "Web search (pi: Piet Brouwer)",
     "Web search (topic: Topological superconductivity & Majorana modes)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1390,7 +1381,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1550,9 +1541,55 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-02",
    "notified_status": "upcoming",
    "notified_on": "2026-11-08"
+  },
+  {
+   "id": "b1b05942b464",
+   "kind": "fellowship",
+   "title": "Humboldt Research Fellowship for Postdocs, hosted by AG Brouwer, FU Berlin",
+   "institution": "Alexander von Humboldt Foundation / Freie Universität Berlin",
+   "country": "Germany",
+   "location": "Berlin",
+   "pi": "Piet Brouwer",
+   "matched_pis": [
+    "Felix von Oppen",
+    "Piet Brouwer"
+   ],
+   "pi_notes": {
+    "Piet Brouwer": "★ PI of this offer",
+    "Felix von Oppen": "★ PI of this offer"
+   },
+   "topics": [
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Quantum transport in mesoscopic systems",
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 76,
+   "relevance_reason": "This is a prestigious independent fellowship that can be held in a listed PI's group, and Carlos appears eligible as a Spaniard who has not worked in Germany. However, calls fill up quickly and he can only apply once his PhD is done (around March 2027).",
+   "summary": "This is an independent fellowship for an individual research project at a German host institution; the host here would be Piet Brouwer at FU Berlin. It pays EUR 3,000 per month for 6-24 months, and the time can be split into up to three stays. There are three calls a year. Each call closes once it reaches 800 applications, and the current one is already full. The next call opens on 15 March 2027, which is just after the candidate's expected PhD date.",
+   "eligibility": "Open to researchers who are not German nationals and have completed a doctorate. Carlos could apply only after defending his PhD (expected March 2027). The host must confirm support.",
+   "duration": "6-24 months",
+   "salary": "EUR 3,000/month plus additional benefits",
+   "start_date": null,
+   "call_opens": "2027-03-15",
+   "deadline": null,
+   "rolling": true,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "upcoming",
+   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+   "sources": [
+    "Web search (pi: Felix von Oppen)",
+    "Web search (pi: Piet Brouwer)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-05",
+   "last_seen": "2026-11-30",
+   "notified_status": "rolling",
+   "notified_on": "2026-11-05"
   },
   {
    "id": "4ca39c3d0fae",
@@ -1584,7 +1621,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "upcoming",
+   "status": "open",
    "url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
    "sources": [
     "Web search (pi: Titus Neupert)"
@@ -1625,7 +1662,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1660,7 +1697,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1694,7 +1731,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1729,7 +1766,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1764,7 +1801,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1798,7 +1835,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1835,7 +1872,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1872,7 +1909,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -2215,7 +2252,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -2249,7 +2286,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -2483,40 +2520,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
-  },
-  {
-   "id": "a62b525976a5",
-   "kind": "position",
-   "title": "Postdoctoral Research Associate in Mathematical Physics (Senior Research Associate)",
-   "institution": "Lancaster University",
-   "country": "United Kingdom",
-   "location": "Bailrigg, Lancaster",
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [],
-   "relevance": 45,
-   "relevance_reason": "This is a postdoc in the UK, but the ad says only 'mathematical physics', so the research topic is unclear and the fit is weak but possible.",
-   "summary": "Postdoctoral Research Associate (Senior Research Associate grade) in Mathematical Physics at Lancaster University. Full-time, fixed-term post paying £40,704–£46,970. The listing does not give the research project, PI or requirements, so check the full ad on jobs.ac.uk before applying.",
-   "eligibility": null,
-   "duration": null,
-   "salary": "£40,704 to £46,970\n                                    (Full time, indefinite with end date)",
-   "start_date": null,
-   "call_opens": null,
-   "deadline": "2026-12-15",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "open",
-   "url": "https://www.jobs.ac.uk/job/DTT998/postdoctoral-research-associate-in-mathematical-physics-senior-research-associate",
-   "sources": [
-    "jobs.ac.uk"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "notified_status": null,
-   "notified_on": null
   }
  ],
  "pis": [
@@ -2558,7 +2561,7 @@ window.POSTDOC_DATA = {
    "country": "Italy",
    "website": "https://www.roma1.infn.it/~vanheckb/",
    "priority": "high",
-   "last_searched": "2026-11-28T14:24:02+00:00"
+   "last_searched": "2026-12-02T00:02:56+00:00"
   },
   {
    "name": "Michael Wimmer",
@@ -2566,7 +2569,7 @@ window.POSTDOC_DATA = {
    "country": "Netherlands",
    "website": "https://www.tudelft.nl/staff/m.t.wimmer",
    "priority": "high",
-   "last_searched": "2026-11-28T14:24:53+00:00"
+   "last_searched": "2026-12-02T00:03:45+00:00"
   },
   {
    "name": "Anton Akhmerov",
@@ -2574,7 +2577,7 @@ window.POSTDOC_DATA = {
    "country": "Netherlands",
    "website": "https://quantumtinkerer.tudelft.nl/",
    "priority": "high",
-   "last_searched": "2026-11-28T14:25:35+00:00"
+   "last_searched": "2026-12-02T00:04:36+00:00"
   },
   {
    "name": "Annica Black-Schaffer",
@@ -4218,6 +4221,60 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 34
+  },
+  {
+   "date": "2026-12-02T00:00:04+00:00",
+   "ai_enabled": true,
+   "raw_items": 219,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "No open postdoc position was found in Bernard van Heck's group. His group website (roma1.infn.it/~vanheckb) could not be fetched because of a security certificate error, so I could not see whether it lists jobs. Searches of the web, Sapienza's transparency/calls pages, AcademicJobsOnline and EURAXE…"
+    },
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 1,
+     "notes": "No postdoc vacancy in Michael Wimmer's group is open on QuTech's job list (https://qutech.nl/careers/job-opportunities/) right now, checked 2026-12-02. That page lists only one postdoc: the Feld group's opening in quantum error correction and compilation, which closed on 2026-11-30 and is off-topic…"
+    },
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 0,
+     "notes": "Checked on 2026-12-02. (1) The group's 'Work with us' page (quantumtinkerer.tudelft.nl/join/) says: \"We do not have open positions at the moment.\" It invites researchers who bring their own fellowship to email Anton Akhmerov or Michael Wimmer with a CV and a short summary of their research interest…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "msca-pf-ef",
+     "status": "upcoming",
+     "deadline": "2027-09-08"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 52,
+    "output_tokens": 10602,
+    "cache_read_tokens": 206564,
+    "cache_write_tokens": 49947,
+    "web_searches": 14,
+    "web_fetches": 0,
+    "cost_usd": 0.8358,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 28
   }
  ]
 };
