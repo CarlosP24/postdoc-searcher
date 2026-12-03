@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -475,7 +475,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -518,7 +518,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -679,7 +679,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -738,16 +738,16 @@
   "topics": [],
   "relevance": 95,
   "relevance_reason": "Could be hosted by Fabian Hassler, Piet Brouwer, Felix von Oppen from your PI list.",
-  "summary": "The current Humboldt Research Fellowship call has reached its cap of 800 applications, so no new applications can be started. The next call opens on 15 March 2027. You can no longer apply at any time: there are three calls a year, each opening about 8 months before a selection meeting (February/March, June/July, October/November). There is no fixed deadline because each call closes once it gets 800 applications, so it is best to submit soon after 15 March 2027. Postdocs get €3,000 a month for 6–24 months plus extra benefits, and the host institute gets €800 a month for research costs. Carlos appears eligible. He is Spanish and has not been living or working in Germany. His PhD (expected March 2027) can be finished either before he applies or before the selection meeting, as long as he provides a written summary of his findings. So he could apply in the March 2027 call with a German host such as Fabian Hassler (Aachen), Piet Brouwer or Felix von Oppen (FU Berlin). He must not spend more than 90 days in Germany in the 18 months before applying.",
-  "eligibility": "Open to researchers from abroad. For postdocs, the PhD must be from the last 4 years, or finished before the selection meeting with a written summary of findings. Recognised career breaks such as child-rearing extend this, up to 6 years. In the 18 months before applying you must not have spent more than 90 days in Germany, been paid from German funding, or worked on a doctoral project in Germany for more than 90 days. German nationals and educational residents are generally excluded unless they have lived abroad for a long time. You are not eligible if the Humboldt Foundation has funded you directly before. You need good German or English (natural sciences). Returning to your PhD supervisor, a longer-term postdoc mentor, or a host where you already stayed 12 months or more is usually rejected.",
-  "duration": "6–24 months for postdocs, split into up to three stays within three years. The fellowship starts 2–12 months after the selection meeting.",
-  "salary": "€3,000 per month for postdocs, plus family allowances, subsidies for private health insurance, travel allowances and an optional 2–4 month German language course. The host institute receives €800 per month for research costs (natural sciences).",
+  "summary": "Applications are not open right now. The call that opened on 15 Nov 2026 has already reached its limit of 800 applications and is closed. The Foundation says the next call opens on 15 March 2027; later calls open on 15 July and 15 November. There is no fixed deadline: each call closes as soon as it gets 800 applications, which can happen quickly, so submit right when it opens. You can start and save an application now, but you can't submit it until the call opens. The selection meeting is about 8 months after a call opens (about November 2027 for the March call), and the fellowship must start 2–12 months after that meeting. Carlos appears eligible. He is Spanish and lives in Spain, so he counts as a researcher from abroad, provided he spends no more than 90 days in Germany in the 18 months before applying. A PhD expected in March 2027 is acceptable if it is finished before the selection meeting, in which case he must include a written summary of his findings. He also needs internationally peer-reviewed publications. Good hosts would be Fabian Hassler (RWTH Aachen) or Piet Brouwer / Felix von Oppen (FU Berlin). The approval rate is about 20–25%.",
+  "eligibility": "Researchers of any nationality except German (Germans only after more than 10 years abroad, or more than 5 years with strong ties). The doctorate must be completed within the last 4 years; you can apply before finishing if it is completed before the selection meeting, with a written summary of findings. This window can be extended up to 6 years for child-rearing or other career breaks. You need internationally peer-reviewed publications. You may have spent no more than 90 days in Germany in the 18 months before applying. The host cannot be a close relation, and returning to your doctoral supervisor or a long-term mentor is generally rejected. You cannot apply if you were previously funded directly by the Humboldt Foundation.",
+  "duration": "6–24 months, which can be split into up to 3 stays within 3 years. An optional 2–4 month German language course beforehand does not count toward this. At least 6 months must be spent in Germany, and time abroad is usually limited to 25% of the funding period.",
+  "salary": "€3,000 per month, plus family allowances, insurance subsidies and other benefits. The host receives a research cost allowance of €800 per month in the natural sciences.",
   "start_date": null,
   "call_opens": "2027-03-15",
   "deadline": null,
   "rolling": true,
   "dates_estimated": false,
-  "dates_checked": "2026-11-19T14:36:26+00:00",
+  "dates_checked": "2026-12-03T05:21:06+00:00",
   "status": "upcoming",
   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
   "sources": [
@@ -756,7 +756,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -821,7 +821,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -886,7 +886,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -951,7 +951,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1057,7 +1057,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1144,7 +1144,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1309,6 +1309,49 @@
   "notified_on": "2026-11-08"
  },
  {
+  "id": "cd78563dead8",
+  "kind": "fellowship",
+  "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by Martin Leijnse, Solid State Physics, Lund University",
+  "institution": "Lund University (Division of Solid State Physics / NanoLund), host via Marie Skłodowska-Curie Actions",
+  "country": "Sweden",
+  "location": "Lund, Sweden",
+  "pi": "Martin Leijnse",
+  "matched_pis": [
+   "Martin Leijnse"
+  ],
+  "pi_notes": {
+   "Martin Leijnse": "★ PI of this offer"
+  },
+  "topics": [
+   "Topological superconductivity & Majorana modes",
+   "Hybrid semiconductor–superconductor nanostructures",
+   "Quantum transport in mesoscopic systems",
+   "Theoretical & computational condensed matter (broad)"
+  ],
+  "relevance": 85,
+  "relevance_reason": "This is an independent fellowship with a PI you listed, whose group works on your core topics (Majoranas, minimal Kitaev chains, hybrid quantum-dot/superconductor transport). Your expected PhD date (2027-03) and Spanish residence history fit the PhD and mobility rules for the 2027 call.",
+  "summary": "This is an EU-funded individual postdoctoral fellowship that you write together with a host supervisor. Martin Leijnse's theory group (Majoranas, quantum dots, transport, superconducting proximity effect) would be the host. The indicative timeline, still marked TBC, has the call opening on 2027-04-07 and closing on 2027-09-08, and European Fellowships last 12-24 months. Lund University Research Services runs workshops and gives help with templates and budgets for applicants hosted at Lund.",
+  "eligibility": "Must hold a PhD by the call deadline and have at most 8 years of research experience since the PhD. Must also meet the MSCA mobility rule, which requires an international move to the host country. Applicants of any nationality may apply.",
+  "duration": "12-24 months (European Fellowship)",
+  "salary": null,
+  "start_date": null,
+  "call_opens": "2027-04-07",
+  "deadline": "2027-09-08",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "upcoming",
+  "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
+  "sources": [
+   "Web search (pi: Martin Leijnse)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "notified_status": "upcoming",
+  "notified_on": "2026-12-03"
+ },
+ {
   "id": "b1b05942b464",
   "kind": "fellowship",
   "title": "Humboldt Research Fellowship for Postdocs, hosted by AG Brouwer, FU Berlin",
@@ -1384,7 +1427,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -1419,7 +1462,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -1453,7 +1496,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -1488,7 +1531,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -1523,7 +1566,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -1557,7 +1600,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -1594,7 +1637,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -1631,7 +1674,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -1669,7 +1712,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -2012,7 +2055,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },
@@ -2046,7 +2089,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "notified_status": null,
   "notified_on": null
  },

@@ -691,18 +691,38 @@
   "760f3f2d6914": "2026-12-02",
   "f372b91f9e99": "2026-12-02",
   "676771f92820": "2026-12-02",
-  "0be9283560c4": "2026-12-02"
+  "0be9283560c4": "2026-12-02",
+  "8cdaf8b1435f": "2026-12-03",
+  "011d459a07d5": "2026-12-03",
+  "6de63cff1c3b": "2026-12-03",
+  "f00c3421e245": "2026-12-03",
+  "be5b8f672763": "2026-12-03",
+  "83077fa69c67": "2026-12-03",
+  "3f40b1114d0c": "2026-12-03",
+  "657b44d0ea91": "2026-12-03",
+  "78c14626327c": "2026-12-03",
+  "661ecbaab234": "2026-12-03",
+  "bd406349e2b9": "2026-12-03",
+  "16b59b4d127a": "2026-12-03",
+  "4559b389eede": "2026-12-03",
+  "3e330f44260a": "2026-12-03",
+  "cd42ff424d64": "2026-12-03",
+  "2007dd56e875": "2026-12-03",
+  "1b3fe6440adb": "2026-12-03",
+  "120e9699345b": "2026-12-03",
+  "74939d0de358": "2026-12-03",
+  "9f580dc75253": "2026-12-03"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-02T00:01:25+00:00",
+   "checked": "2026-12-03T05:17:22+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-02T00:01:27+00:00",
+   "checked": "2026-12-03T05:17:23+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -717,17 +737,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-02T00:01:34+00:00",
+   "checked": "2026-12-03T05:17:29+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-12-02T00:01:38+00:00",
+   "checked": "2026-12-03T05:17:32+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-02T00:01:43+00:00",
+   "checked": "2026-12-03T05:17:35+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -737,37 +757,37 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-02T00:01:53+00:00",
+   "checked": "2026-12-03T05:17:47+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-02T00:01:28+00:00",
+   "checked": "2026-12-03T05:17:23+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-02T00:01:36+00:00",
+   "checked": "2026-12-03T05:17:30+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-12-02T00:01:54+00:00",
+   "checked": "2026-12-03T05:17:49+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
-   "hash": "26c92a8a25e1e8410351",
-   "checked": "2026-12-02T00:01:37+00:00",
+   "hash": "be285d4c68f8a5782210",
+   "checked": "2026-12-03T05:17:31+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
-  "pi:Karsten Flensberg": "2026-11-29T14:28:05+00:00",
+  "pi:Karsten Flensberg": "2026-12-03T05:18:48+00:00",
   "pi:Piet Brouwer": "2026-11-30T17:10:50+00:00",
   "pi:Bernard van Heck": "2026-12-02T00:02:56+00:00",
   "pi:Michael Wimmer": "2026-12-02T00:03:45+00:00",
   "pi:Anton Akhmerov": "2026-12-02T00:04:36+00:00",
-  "pi:Martin Leijnse": "2026-11-29T14:29:12+00:00",
+  "pi:Martin Leijnse": "2026-12-03T05:19:37+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-11-27T15:21:16+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-11-27T15:23:00+00:00",
   "topic:Quantum transport in mesoscopic systems": "2026-11-30T17:10:09+00:00",
@@ -775,7 +795,7 @@
   "topic:Theory of quantum devices & qubits": "2026-11-26T15:32:05+00:00",
   "topic:Theoretical & computational condensed matter (broad)": "2026-11-29T14:26:51+00:00",
   "pi:Fabian Hassler": "2026-11-30T17:11:52+00:00",
-  "pi:Felix von Oppen": "2026-11-21T13:36:52+00:00",
+  "pi:Felix von Oppen": "2026-12-03T05:20:39+00:00",
   "pi:Annica Black-Schaffer": "2026-11-21T13:37:46+00:00",
   "pi:Michele Burrello": "2026-11-21T13:39:01+00:00",
   "pi:Titus Neupert": "2026-11-22T13:30:35+00:00",
@@ -804,15 +824,15 @@
    ]
   },
   "humboldt-rf": {
-   "checked": "2026-11-19T14:36:26+00:00",
-   "status": "closed",
+   "checked": "2026-12-03T05:21:06+00:00",
+   "status": "upcoming",
    "call_opens": "2027-03-15",
    "deadline": null,
    "dates_estimated": false,
-   "summary": "The current Humboldt Research Fellowship call has reached its cap of 800 applications, so no new applications can be started. The next call opens on 15 March 2027. You can no longer apply at any time: there are three calls a year, each opening about 8 months before a selection meeting (February/March, June/July, October/November). There is no fixed deadline because each call closes once it gets 800 applications, so it is best to submit soon after 15 March 2027. Postdocs get €3,000 a month for 6–24 months plus extra benefits, and the host institute gets €800 a month for research costs. Carlos appears eligible. He is Spanish and has not been living or working in Germany. His PhD (expected March 2027) can be finished either before he applies or before the selection meeting, as long as he provides a written summary of his findings. So he could apply in the March 2027 call with a German host such as Fabian Hassler (Aachen), Piet Brouwer or Felix von Oppen (FU Berlin). He must not spend more than 90 days in Germany in the 18 months before applying.",
-   "eligibility": "Open to researchers from abroad. For postdocs, the PhD must be from the last 4 years, or finished before the selection meeting with a written summary of findings. Recognised career breaks such as child-rearing extend this, up to 6 years. In the 18 months before applying you must not have spent more than 90 days in Germany, been paid from German funding, or worked on a doctoral project in Germany for more than 90 days. German nationals and educational residents are generally excluded unless they have lived abroad for a long time. You are not eligible if the Humboldt Foundation has funded you directly before. You need good German or English (natural sciences). Returning to your PhD supervisor, a longer-term postdoc mentor, or a host where you already stayed 12 months or more is usually rejected.",
-   "duration": "6–24 months for postdocs, split into up to three stays within three years. The fellowship starts 2–12 months after the selection meeting.",
-   "funding": "€3,000 per month for postdocs, plus family allowances, subsidies for private health insurance, travel allowances and an optional 2–4 month German language course. The host institute receives €800 per month for research costs (natural sciences).",
+   "summary": "Applications are not open right now. The call that opened on 15 Nov 2026 has already reached its limit of 800 applications and is closed. The Foundation says the next call opens on 15 March 2027; later calls open on 15 July and 15 November. There is no fixed deadline: each call closes as soon as it gets 800 applications, which can happen quickly, so submit right when it opens. You can start and save an application now, but you can't submit it until the call opens. The selection meeting is about 8 months after a call opens (about November 2027 for the March call), and the fellowship must start 2–12 months after that meeting. Carlos appears eligible. He is Spanish and lives in Spain, so he counts as a researcher from abroad, provided he spends no more than 90 days in Germany in the 18 months before applying. A PhD expected in March 2027 is acceptable if it is finished before the selection meeting, in which case he must include a written summary of his findings. He also needs internationally peer-reviewed publications. Good hosts would be Fabian Hassler (RWTH Aachen) or Piet Brouwer / Felix von Oppen (FU Berlin). The approval rate is about 20–25%.",
+   "eligibility": "Researchers of any nationality except German (Germans only after more than 10 years abroad, or more than 5 years with strong ties). The doctorate must be completed within the last 4 years; you can apply before finishing if it is completed before the selection meeting, with a written summary of findings. This window can be extended up to 6 years for child-rearing or other career breaks. You need internationally peer-reviewed publications. You may have spent no more than 90 days in Germany in the 18 months before applying. The host cannot be a close relation, and returning to your doctoral supervisor or a long-term mentor is generally rejected. You cannot apply if you were previously funded directly by the Humboldt Foundation.",
+   "duration": "6–24 months, which can be split into up to 3 stays within 3 years. An optional 2–4 month German language course beforehand does not count toward this. At least 6 months must be spent in Germany, and time abroad is usually limited to 25% of the funding period.",
+   "funding": "€3,000 per month, plus family allowances, insurance subsidies and other benefits. The host receives a research cost allowance of €800 per month in the natural sciences.",
    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
    "sources": [
     "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship"
@@ -2656,6 +2676,63 @@
     "web_searches": 14,
     "web_fetches": 0,
     "cost_usd": 0.8358,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 28
+  },
+  {
+   "date": "2026-12-03T05:16:00+00:00",
+   "ai_enabled": true,
+   "raw_items": 220,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 2,
+   "search_tasks": [
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "I found no open theory postdoc in Karsten Flensberg's group as of 2026-12-03.\n\nWhat I checked:\n- **QDev positions page** (qdev.nbi.ku.dk/positions): the only listing is an experimental postdoc with a 9 September 2026 deadline. The page says to contact QDev faculty directly about current opportuniti…"
+    },
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "I found no open postdoc position in Martin Leijnse's group. The Lund University job portal (lu.varbi.com) currently lists only unrelated physics postdocs: astrophysics, nuclear medicine physics, battery X-ray imaging, and soft matter. A \"Postdoctoral position in Solid State Physics\" at Lund was pos…"
+    },
+    {
+     "task": "pi:Felix von Oppen",
+     "found": 0,
+     "notes": "As of 2026-12-03 I found no open or soon-to-open postdoc opening with Felix von Oppen (FU Berlin). Used 5 web searches and 3 page fetches.\n- Group page (https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/): no jobs page and no openings. Its news section did not load, so a recent annou…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "humboldt-rf",
+     "status": "upcoming",
+     "deadline": null
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 1,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "notified_via": [
+    "github"
+   ],
+   "ai": {
+    "requests": 5,
+    "input_tokens": 46,
+    "output_tokens": 9884,
+    "cache_read_tokens": 207682,
+    "cache_write_tokens": 52074,
+    "web_searches": 15,
+    "web_fetches": 0,
+    "cost_usd": 0.8443,
     "refusals": 0,
     "backend": "claude-code"
    },
