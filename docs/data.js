@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-03T05:21:08+00:00",
+ "generated_at": "2026-12-04T06:11:25+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -479,7 +479,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -504,16 +504,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Fabian Hassler, Piet Brouwer, Felix von Oppen from your PI list.",
-   "summary": "There is no call cycle for the DFG Walter Benjamin Programme. You can submit a proposal through the DFG elan portal at any time, and a decision takes about six months on average. You write your own project, and DFG funds you for up to two years in one of two ways: a 100% position in Germany in the staff category \"postdoctoral researcher and comparable\", plus €250 a month for project costs, or a fellowship abroad. Carlos appears eligible for the position in Germany, which is open to applicants of any nationality. He can apply once his thesis is with the examinations office (expected around early 2027), but funding can only start after the doctorate is complete. A host in Germany such as Hassler (RWTH Aachen) or Brouwer or von Oppen (FU Berlin) fits him very well. He is not eligible for the fellowship abroad, because he has no schooling in Germany and has not worked in Germany for three years.",
-   "eligibility": "Only researchers in an early postdoctoral phase can apply. DFG sets no fixed limit on years since the PhD; its guide is the EU \"recognised researcher\" (R2) stage, with parental leave taken into account. You are no longer counted as early career if you have already run projects under your own responsibility. You can submit once your dissertation is with the examinations office, but proof of the doctorate is needed before funding starts. Applicants generally have to change institution and must not have worked more than one year at the host institution when they apply. The position in Germany is open regardless of nationality, including to people applying from abroad. The fellowship abroad requires either three continuous years as a researcher in Germany just before applying, or most of your schooling and higher education in Germany plus no more than three years abroad since the doctorate.",
-   "duration": "Up to 24 months as a rule. In France, a fellowship is limited to 12 months, or 24 months if you move to a second French institution.",
-   "salary": "In Germany: a position in the DFG staff category \"postdoctoral researcher and comparable\", generally funded at 100%; DFG states no salary amount and points to its online Award Calculator. The position also comes with €250 a month for project costs, travel and publications. Abroad: a fellowship with a monthly basic amount, plus foreign, cost-of-living, travel and child allowances where they apply, and €313 a month for project costs. Max Planck, Fraunhofer and Helmholtz institutes generally have to cover 45% of the position themselves.",
+   "summary": "The DFG Walter Benjamin Programme has no deadline. You can submit a proposal at any time, the DFG takes about six months on average to decide, and funding must start within one year of approval. It funds your own research project for up to two years. In Germany it is paid as a position at the host in the \"postdoctoral researcher and comparable\" staff category; abroad it is paid as a fellowship. You also get money for project costs, travel and publications. Carlos can apply for the position in Germany: the DFG FAQ says no nationality or prior-German-work restrictions apply to it. He can submit once his dissertation has gone to the examinations office (expected around early 2027), but funding can only start after he completes the PhD. He is not eligible for the abroad fellowship, which requires schooling or at least three years of research work in Germany. A good fit would be a German host such as Brouwer or von Oppen (FU Berlin) or Hassler (RWTH Aachen).",
+   "eligibility": "For postdocs early in their career, measured against the EU \"recognised researcher\" (R2) level. No fixed number of years since the PhD is stated. You can submit once your dissertation has gone to the examinations office, but funding starts only after the doctorate is completed. Position in Germany: no nationality or residence restrictions. You need a host institution other than your PhD or current institution (exceptions must be justified). Fellowship abroad: you must have done most of your schooling and university education in Germany, or have worked at least three continuous years in the German research system right before applying. You must also have spent no more than three years abroad for research after the PhD, and no more than one year at the chosen host. The project cannot be at a for-profit entity.",
+   "duration": "Generally up to 24 months. Fellowships in France are limited to 12 months, or up to 24 months if you move to a second French institution.",
+   "salary": "In Germany: a salaried position at the host in the \"postdoctoral researcher and comparable\" staff category. Abroad: a fellowship with a monthly basic amount plus foreign, cost-of-living, travel and child allowances. Both routes include an allowance for direct project costs, travel and publications. The host institution must provide an employer's declaration, and a local host researcher must give a statement committing to support your project and career development. The host institution also confirms that the project can be administered under DFG rules (form 2.00).",
    "start_date": null,
    "call_opens": null,
    "deadline": null,
    "rolling": true,
    "dates_estimated": false,
-   "dates_checked": "2026-11-20T14:15:00+00:00",
+   "dates_checked": "2026-12-04T06:11:23+00:00",
    "status": "rolling",
    "url": "https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/walter-benjamin",
    "sources": [
@@ -522,7 +522,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -683,7 +683,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -760,7 +760,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -825,7 +825,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -890,7 +890,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -955,7 +955,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1018,6 +1018,7 @@ window.POSTDOC_DATA = {
     "Karsten Flensberg",
     "Martin Leijnse",
     "Michael Wimmer",
+    "Michele Burrello",
     "Piet Brouwer"
    ],
    "pi_notes": {
@@ -1026,7 +1027,8 @@ window.POSTDOC_DATA = {
     "Martin Leijnse": "★ PI of this offer",
     "Bernard van Heck": "★ PI of this offer",
     "Felix von Oppen": "★ PI of this offer",
-    "Michael Wimmer": "★ PI of this offer"
+    "Michael Wimmer": "★ PI of this offer",
+    "Michele Burrello": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1056,12 +1058,13 @@ window.POSTDOC_DATA = {
     "Web search (pi: Karsten Flensberg)",
     "Web search (pi: Martin Leijnse)",
     "Web search (pi: Michael Wimmer)",
+    "Web search (pi: Michele Burrello)",
     "Web search (pi: Piet Brouwer)",
     "Web search (topic: Topological superconductivity & Majorana modes)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1148,7 +1151,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1313,6 +1316,49 @@ window.POSTDOC_DATA = {
    "notified_on": "2026-11-08"
   },
   {
+   "id": "cd78563dead8",
+   "kind": "fellowship",
+   "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by Martin Leijnse, Solid State Physics, Lund University",
+   "institution": "Lund University (Division of Solid State Physics / NanoLund), host via Marie Skłodowska-Curie Actions",
+   "country": "Sweden",
+   "location": "Lund, Sweden",
+   "pi": "Martin Leijnse",
+   "matched_pis": [
+    "Martin Leijnse"
+   ],
+   "pi_notes": {
+    "Martin Leijnse": "★ PI of this offer"
+   },
+   "topics": [
+    "Topological superconductivity & Majorana modes",
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Quantum transport in mesoscopic systems",
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 85,
+   "relevance_reason": "This is an independent fellowship with a PI you listed, whose group works on your core topics (Majoranas, minimal Kitaev chains, hybrid quantum-dot/superconductor transport). Your expected PhD date (2027-03) and Spanish residence history fit the PhD and mobility rules for the 2027 call.",
+   "summary": "This is an EU-funded individual postdoctoral fellowship that you write together with a host supervisor. Martin Leijnse's theory group (Majoranas, quantum dots, transport, superconducting proximity effect) would be the host. The indicative timeline, still marked TBC, has the call opening on 2027-04-07 and closing on 2027-09-08, and European Fellowships last 12-24 months. Lund University Research Services runs workshops and gives help with templates and budgets for applicants hosted at Lund.",
+   "eligibility": "Must hold a PhD by the call deadline and have at most 8 years of research experience since the PhD. Must also meet the MSCA mobility rule, which requires an international move to the host country. Applicants of any nationality may apply.",
+   "duration": "12-24 months (European Fellowship)",
+   "salary": null,
+   "start_date": null,
+   "call_opens": "2027-04-07",
+   "deadline": "2027-09-08",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "upcoming",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
+   "sources": [
+    "Web search (pi: Martin Leijnse)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "notified_status": "upcoming",
+   "notified_on": "2026-12-03"
+  },
+  {
    "id": "b1b05942b464",
    "kind": "fellowship",
    "title": "Humboldt Research Fellowship for Postdocs, hosted by AG Brouwer, FU Berlin",
@@ -1354,7 +1400,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-04",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -1388,7 +1434,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -1423,7 +1469,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -1457,7 +1503,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -1492,7 +1538,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -1527,7 +1573,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -1561,7 +1607,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -1598,7 +1644,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -1635,7 +1681,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -1673,7 +1719,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -2016,7 +2062,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -2050,7 +2096,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "notified_status": null,
    "notified_on": null
   },
@@ -2522,47 +2568,82 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
-   "id": "cd78563dead8",
-   "kind": "fellowship",
-   "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by Martin Leijnse, Solid State Physics, Lund University",
-   "institution": "Lund University (Division of Solid State Physics / NanoLund), host via Marie Skłodowska-Curie Actions",
-   "country": "Sweden",
-   "location": "Lund, Sweden",
-   "pi": "Martin Leijnse",
-   "matched_pis": [
-    "Martin Leijnse"
-   ],
-   "pi_notes": {
-    "Martin Leijnse": "★ PI of this offer"
-   },
+   "id": "a56348ef3c0a",
+   "kind": "position",
+   "title": "Research Fellow in Theoretical Physics",
+   "institution": "University of Birmingham",
+   "country": "United Kingdom",
+   "location": "Birmingham",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
    "topics": [
-    "Topological superconductivity & Majorana modes",
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Quantum transport in mesoscopic systems",
     "Theoretical & computational condensed matter (broad)"
    ],
-   "relevance": 85,
-   "relevance_reason": "This is an independent fellowship with a PI you listed, whose group works on your core topics (Majoranas, minimal Kitaev chains, hybrid quantum-dot/superconductor transport). Your expected PhD date (2027-03) and Spanish residence history fit the PhD and mobility rules for the 2027 call.",
-   "summary": "This is an EU-funded individual postdoctoral fellowship that you write together with a host supervisor. Martin Leijnse's theory group (Majoranas, quantum dots, transport, superconducting proximity effect) would be the host. The indicative timeline, still marked TBC, has the call opening on 2027-04-07 and closing on 2027-09-08, and European Fellowships last 12-24 months. Lund University Research Services runs workshops and gives help with templates and budgets for applicants hosted at Lund.",
-   "eligibility": "Must hold a PhD by the call deadline and have at most 8 years of research experience since the PhD. Must also meet the MSCA mobility rule, which requires an international move to the host country. Applicants of any nationality may apply.",
-   "duration": "12-24 months (European Fellowship)",
-   "salary": null,
+   "relevance": 45,
+   "relevance_reason": "This is a theoretical physics postdoc at a UK university with a condensed matter theory group, but the ad doesn't say what the research covers, and you won't have your PhD until 2027-03.",
+   "summary": "Research Fellow in Theoretical Physics in the School of Physics & Astronomy, College of Engineering and Physical Sciences, paid on Grade 7. The ad was placed on 3 December and closes on 2026-12-15. It doesn't give the research topic, contract length, start date or requirements, so check the full posting for these.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "Grade 7",
    "start_date": null,
-   "call_opens": "2027-04-07",
-   "deadline": "2027-09-08",
+   "call_opens": null,
+   "deadline": "2026-12-15",
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "upcoming",
-   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
+   "status": "open",
+   "url": "https://www.jobs.ac.uk/job/DTV622/research-fellow-in-theoretical-physics",
    "sources": [
-    "Web search (pi: Martin Leijnse)"
+    "jobs.ac.uk"
    ],
    "fellowship_id": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "notified_status": "upcoming",
-   "notified_on": "2026-12-03"
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "36b0d6235848",
+   "kind": "fellowship",
+   "title": "Fellowship co-application to join the Black-Schaffer group (e.g. MSCA Postdoctoral Fellowship) – Quantum Matter Theory, Uppsala University",
+   "institution": "Department of Physics and Astronomy, Uppsala University",
+   "country": "Sweden",
+   "location": "Uppsala",
+   "pi": "Annica Black-Schaffer",
+   "matched_pis": [
+    "Annica Black-Schaffer"
+   ],
+   "pi_notes": {
+    "Annica Black-Schaffer": "★ PI of this offer"
+   },
+   "topics": [
+    "Topological superconductivity & Majorana modes",
+    "Non-Hermitian physics & open quantum systems",
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 78,
+   "relevance_reason": "This is a listed PI working on topological superconductivity and non-Hermitian ordering, which matches the candidate's interests, but it is a fellowship co-application route rather than a funded opening.",
+   "summary": "The group's vacancies page says there are no open positions right now. It also says the group will discuss other routes for outstanding candidates, including co-applications for fellowships to join the group. Research covers unconventional and topological superconductivity, non-Hermitian effects on electronic ordering, quantum geometry and flat bands, and nanoscale inhomogeneity. To start, email annica.black-schaffer@physics.uu.se. A typical route is the MSCA Postdoctoral Fellowship: the 2027 call has not been announced, but in past years it opened in spring with a deadline in September.",
+   "eligibility": "Outstanding candidates. Contact the PI to arrange a joint fellowship application. The usual MSCA PF rules apply: a PhD by the call deadline, up to 8 years of experience after the PhD, and no more than 12 months' residence in Sweden in the 36 months before the deadline. The candidate meets these.",
+   "duration": null,
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": true,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "rolling",
+   "url": "https://materials-theory.physics.uu.se/black-schaffer/index.php/home/vacancies/",
+   "sources": [
+    "Web search (pi: Annica Black-Schaffer)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "notified_status": "rolling",
+   "notified_on": "2026-12-04"
   }
  ],
  "pis": [
@@ -2588,7 +2669,7 @@ window.POSTDOC_DATA = {
    "country": "Germany",
    "website": "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/",
    "priority": "high",
-   "last_searched": "2026-11-30T17:10:50+00:00"
+   "last_searched": "2026-12-04T06:10:38+00:00"
   },
   {
    "name": "Felix von Oppen",
@@ -2628,7 +2709,7 @@ window.POSTDOC_DATA = {
    "country": "Sweden",
    "website": "https://materials-theory.physics.uu.se/black-schaffer/",
    "priority": "normal",
-   "last_searched": "2026-11-21T13:37:46+00:00"
+   "last_searched": "2026-12-04T06:09:01+00:00"
   },
   {
    "name": "Michele Burrello",
@@ -2636,7 +2717,7 @@ window.POSTDOC_DATA = {
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "normal",
-   "last_searched": "2026-11-21T13:39:01+00:00"
+   "last_searched": "2026-12-04T06:10:02+00:00"
   },
   {
    "name": "Titus Neupert",
@@ -4375,6 +4456,63 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 28
+  },
+  {
+   "date": "2026-12-04T06:06:11+00:00",
+   "ai_enabled": true,
+   "raw_items": 223,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Annica Black-Schaffer",
+     "found": 1,
+     "notes": "Checked: the group homepage and vacancies page (which says \"We currently have no open positions\" and invites fellowship co-applications), the 2025 \"Postdoc Scholarship Position(s)\" page (?p=1117), and web or job-board listings. Two recent paid posts in the group have already closed, so I left them…"
+    },
+    {
+     "task": "pi:Michele Burrello",
+     "found": 1,
+     "notes": "No open postdoc position in Michele Burrello's group turned up. The only group-specific posting I found, a theory postdoc on topological order and anyons listed on jobsearch.dk, is marked as filled. Searches of NBI/NQCP listings, AcademicJobsOnline and other job boards found nothing open in condens…"
+    },
+    {
+     "task": "pi:Piet Brouwer",
+     "found": 2,
+     "notes": "Piet Brouwer's group openings page (physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/opening/) lists only a praedoc (PhD-level) post, DM-PHY-912, which I excluded. The group's last postdoc ad, Brouwer-Postdoc-2026, closed on 2026-01-26. It was a 3-year, full-time E13 TV-L post, and the Nature Car…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "dfg-walter-benjamin",
+     "status": "rolling",
+     "deadline": null
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 1,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "notified_via": [
+    "github"
+   ],
+   "ai": {
+    "requests": 5,
+    "input_tokens": 42,
+    "output_tokens": 11035,
+    "cache_read_tokens": 158092,
+    "cache_write_tokens": 43778,
+    "web_searches": 10,
+    "web_fetches": 0,
+    "cost_usd": 0.7331,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 30
   }
  ]
 };
