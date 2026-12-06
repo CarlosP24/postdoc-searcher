@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-05T14:35:30+00:00",
+ "generated_at": "2026-12-06T14:37:15+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -189,6 +189,42 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
+   "id": "b9cbd95ee71f",
+   "kind": "position",
+   "title": "Postdoctoral Researcher, Theoretical Physics (Condensed Matter Theory)",
+   "institution": "KTH Royal Institute of Technology, AlbaNova University Center",
+   "country": "Sweden",
+   "location": "Stockholm",
+   "pi": "Egor Babaev",
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 58,
+   "relevance_reason": "This is a superconductivity theory group in one of your preferred countries. It is adjacent to your field, but its focus is not on hybrid nanowires or mesoscopic transport.",
+   "summary": "Egor Babaev's group expects to have postdoctoral openings in condensed matter theory. The group mainly works on the theory of superconductivity. The listing does not state duration, salary or start date. Apply through AcademicJobsOnline with a cover letter, CV, publication list and three reference letters by 2026-12-29.",
+   "eligibility": "Background in condensed matter theory (applicants from ultracold atoms or mathematical physics are also considered)",
+   "duration": null,
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2026-12-29",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://academicjobsonline.org/ajo/jobs/33504",
+   "sources": [
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "e366ab019f96",
    "kind": "position",
    "title": "Postdoctoral Research Associate in Quantum Condensed Matter Theory (up to three positions)",
@@ -286,7 +322,7 @@ window.POSTDOC_DATA = {
    "eligibility": "Early-career postdoctoral researchers proposing a project at UZH. The rules for the 2027 call are being revised and were due out in late November 2026, so the PhD-completion requirement and the rules for external applicants are not yet confirmed.",
    "duration": null,
    "salary": null,
-   "start_date": null,
+   "start_date": "2027-09",
    "call_opens": "2026-12-01",
    "deadline": "2027-02-01",
    "rolling": false,
@@ -299,7 +335,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-22",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -515,7 +551,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -558,7 +594,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -603,6 +639,53 @@ window.POSTDOC_DATA = {
    "fellowship_id": null,
    "first_seen": "2026-11-10",
    "last_seen": "2026-11-10",
+   "notified_status": "rolling",
+   "notified_on": "2026-11-10"
+  },
+  {
+   "id": "84077a795644",
+   "kind": "fellowship",
+   "title": "NCCR SPIN Postdoctoral Fellowship",
+   "institution": "University of Basel, NCCR SPIN, Department of Physics",
+   "country": "Switzerland",
+   "location": "Basel",
+   "pi": "Jelena Klinovaja",
+   "matched_pis": [
+    "Jelena Klinovaja"
+   ],
+   "pi_notes": {
+    "Jelena Klinovaja": "★ PI of this offer"
+   },
+   "topics": [
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Theoretical & computational condensed matter (broad)",
+    "Theory of quantum devices & qubits",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 85,
+   "relevance_reason": "This is a prestigious independent fellowship led by your listed PI's centre, with topological systems in scope, though the centre prefers spin-qubit projects and the dates in the posting contradict each other.",
+   "summary": "This is a three-year independent postdoctoral fellowship in condensed matter theory within the Swiss NCCR SPIN. Fellows have full freedom to choose their research direction. Topics include quantum information processing (spin qubits preferred, but other qubit platforms are welcome), topological systems and quantum materials. Apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to two pages, a publication list and two reference letters. The listed deadline is 2026-12-31, and applications are evaluated until the positions are filled. The ad still says 'start in 2024', so confirm the start date with the contacts.",
+   "eligibility": "Recent PhD in theoretical physics or a related area. Selection is based on early-career excellence and on the quality of a proposed project in NCCR SPIN target areas (spin qubits preferred; complex quantum systems, topological systems and quantum materials also count).",
+   "duration": "3 years",
+   "salary": null,
+   "start_date": null,
+   "call_opens": "2026-01-15",
+   "deadline": "2026-12-31",
+   "rolling": true,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "rolling",
+   "url": "https://academicjobsonline.org/ajo/jobs/27103",
+   "sources": [
+    "Web search (pi: Jelena Klinovaja)",
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
+    "Web search (topic: Non-Hermitian physics & open quantum systems)",
+    "Web search (topic: Theory of quantum devices & qubits)",
+    "Web search (topic: Topological superconductivity & Majorana modes)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-12-05",
    "notified_status": "rolling",
    "notified_on": "2026-11-10"
   },
@@ -761,7 +844,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -838,7 +921,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -903,7 +986,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -968,7 +1051,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1033,7 +1116,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1142,7 +1225,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1229,7 +1312,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1512,7 +1595,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -1547,7 +1630,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -1581,7 +1664,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -1616,7 +1699,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -1651,7 +1734,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -1685,7 +1768,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -1722,7 +1805,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -1741,16 +1824,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 20,
    "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-   "summary": "This call is closed. The latest Retaining call, labelled \"2027\", opened on 3 July 2026 and closed on 23 September 2026. Pre-selection results are due on 12 January 2027 and final results on 10 March 2027. It offers 20 three-year fellowships worth €320,100 in total each, at any university or research centre in Spain or Portugal. The next call has not been announced. Based on past cycles, it should open around early July 2027 and close around late September 2027 (estimated). Carlos is NOT eligible yet. His PhD is expected in March 2027, but applicants need a PhD awarded 2–7 years before the deadline. The first call he could likely enter is the one closing around September 2029, which would open around July 2029. He meets the residence rule (more than 12 months in Spain during the 3 years before the deadline), but only if he is still in Spain or has recently returned at that point. If he does a postdoc abroad first, the Incoming call might suit him better.",
-   "eligibility": "PhD awarded 2–7 years before the call deadline (for the call closing in September 2026, that meant between 23 September 2019 and 23 September 2024). To join a Spanish host centre, the applicant must have lived or mainly worked in Spain for more than 12 months in the 3 years before the deadline. Any nationality. Host: any university or research centre in Spain or Portugal, chosen by the applicant.",
+   "summary": "The Retaining call for 2027 closed on 23 September 2026 at 14:00 Spanish peninsular time. Pre-selection results come out on 12 January 2027, interviews are on 24–25 February 2027 and final results on 10 March 2027. The 2028 call has not been announced; based on the previous cycle (announced around early August, deadline late September), I estimate it will open around July–August 2027 and close in late September 2027. Carlos does not appear eligible for that call, or for the 2029 call. His PhD is expected in March 2027, and the doctorate must be awarded 2–7 years before the deadline, which would give him only about 6 months (2028 call) or about 1.5 years (2029 call). The first call he could realistically apply to is the 2030 call (deadline around September 2029, about 2.5 years after his PhD). For the Retaining track he would also need to have lived or worked in Spain or Portugal for more than 12 months in the previous 3 years. If he takes a postdoc abroad until then, the Incoming track for Spain would probably fit instead. He also needs at least 6 months of research stays abroad; whether his 2025 Copenhagen visit counts depends on how long it was.",
+   "eligibility": "Open to any nationality in STEM fields, including physics. The PhD must have been awarded 2–7 years before the call deadline. Retaining track: the applicant must have lived or worked in the destination country (Spain or Portugal) for more than 12 months in the 3 years before the deadline. At least 6 months of research stays abroad during the doctorate or postdoc, completed before the deadline. The host can be any university or research centre in Spain or Portugal.",
    "duration": "3 years",
-   "salary": "€320,100 total per fellowship over 3 years. The breakdown between salary and research costs could not be confirmed from the pages I could access. 20 fellowships per call.",
+   "salary": "Up to €320,100 per fellowship over 3 years, covering salary, a research project budget and any additional mobility or family support. There are 40 fellowships per call (20 Incoming, 20 Retaining).",
    "start_date": null,
    "call_opens": "2027-07",
    "deadline": "2027-09",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-11-22T13:31:59+00:00",
+   "dates_checked": "2026-12-06T14:37:15+00:00",
    "status": "upcoming",
    "url": "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-retaining-call",
    "sources": [
@@ -1759,7 +1842,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -1797,7 +1880,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -2140,7 +2223,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -2174,7 +2257,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "notified_status": null,
    "notified_on": null
   },
@@ -2266,53 +2349,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-14",
    "notified_status": "open",
    "notified_on": "2026-11-07"
-  },
-  {
-   "id": "84077a795644",
-   "kind": "fellowship",
-   "title": "NCCR SPIN Postdoctoral Fellowship",
-   "institution": "University of Basel, NCCR SPIN, Department of Physics",
-   "country": "Switzerland",
-   "location": "Basel",
-   "pi": "Jelena Klinovaja",
-   "matched_pis": [
-    "Jelena Klinovaja"
-   ],
-   "pi_notes": {
-    "Jelena Klinovaja": "★ PI of this offer"
-   },
-   "topics": [
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Theoretical & computational condensed matter (broad)",
-    "Theory of quantum devices & qubits",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 85,
-   "relevance_reason": "This is a prestigious independent fellowship led by your listed PI's centre, with topological systems in scope, though the centre prefers spin-qubit projects and the dates in the posting contradict each other.",
-   "summary": "This is a three-year independent postdoctoral fellowship in condensed matter theory within the Swiss NCCR SPIN. Fellows have full freedom to choose their research direction. Topics include quantum information processing (spin qubits preferred, but other qubit platforms are welcome), topological systems and quantum materials. Apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to two pages, a publication list and two reference letters. The listed deadline is 2026-12-31, and applications are evaluated until the positions are filled. The ad still says 'start in 2024', so confirm the start date with the contacts.",
-   "eligibility": "Recent PhD in theoretical physics or a related area. Selection is based on early-career excellence and on the quality of a proposed project in NCCR SPIN target areas (spin qubits preferred; complex quantum systems, topological systems and quantum materials also count).",
-   "duration": "3 years",
-   "salary": null,
-   "start_date": null,
-   "call_opens": "2026-01-15",
-   "deadline": "2026-12-31",
-   "rolling": true,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "rolling",
-   "url": "https://academicjobsonline.org/ajo/jobs/27103",
-   "sources": [
-    "Web search (pi: Jelena Klinovaja)",
-    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-    "Web search (topic: Non-Hermitian physics & open quantum systems)",
-    "Web search (topic: Theory of quantum devices & qubits)",
-    "Web search (topic: Topological superconductivity & Majorana modes)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-12-05",
-   "notified_status": "rolling",
-   "notified_on": "2026-11-10"
   },
   {
    "id": "53db7a097f28",
@@ -2648,42 +2684,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
-  },
-  {
-   "id": "b9cbd95ee71f",
-   "kind": "position",
-   "title": "Postdoctoral Researcher, Theoretical Physics (Condensed Matter Theory)",
-   "institution": "KTH Royal Institute of Technology, AlbaNova University Center",
-   "country": "Sweden",
-   "location": "Stockholm",
-   "pi": "Egor Babaev",
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 58,
-   "relevance_reason": "This is a superconductivity theory group in one of your preferred countries. It is adjacent to your field, but its focus is not on hybrid nanowires or mesoscopic transport.",
-   "summary": "Egor Babaev's group expects to have postdoctoral openings in condensed matter theory. The group mainly works on the theory of superconductivity. The listing does not state duration, salary or start date. Apply through AcademicJobsOnline with a cover letter, CV, publication list and three reference letters by 2026-12-29.",
-   "eligibility": "Background in condensed matter theory (applicants from ultracold atoms or mathematical physics are also considered)",
-   "duration": null,
-   "salary": null,
-   "start_date": null,
-   "call_opens": null,
-   "deadline": "2026-12-29",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "open",
-   "url": "https://academicjobsonline.org/ajo/jobs/33504",
-   "sources": [
-    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "notified_status": null,
-   "notified_on": null
   }
  ],
  "pis": [
@@ -2725,7 +2725,7 @@ window.POSTDOC_DATA = {
    "country": "Italy",
    "website": "https://www.roma1.infn.it/~vanheckb/",
    "priority": "high",
-   "last_searched": "2026-12-02T00:02:56+00:00"
+   "last_searched": "2026-12-06T14:36:34+00:00"
   },
   {
    "name": "Michael Wimmer",
@@ -2765,7 +2765,7 @@ window.POSTDOC_DATA = {
    "country": "Switzerland",
    "website": "https://www.physik.uzh.ch/en/groups/neupert.html",
    "priority": "normal",
-   "last_searched": "2026-11-22T13:30:35+00:00"
+   "last_searched": "2026-12-06T14:34:13+00:00"
   },
   {
    "name": "Pascal Simon",
@@ -2773,7 +2773,7 @@ window.POSTDOC_DATA = {
    "country": "France",
    "website": "https://www.universite-paris-saclay.fr/en/pascal-simon",
    "priority": "normal",
-   "last_searched": "2026-11-22T13:31:27+00:00"
+   "last_searched": "2026-12-06T14:34:54+00:00"
   },
   {
    "name": "Martin Leijnse",
@@ -4603,6 +4603,60 @@ window.POSTDOC_DATA = {
     "web_searches": 17,
     "web_fetches": 0,
     "cost_usd": 0.9476,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 32
+  },
+  {
+   "date": "2026-12-06T14:31:33+00:00",
+   "ai_enabled": true,
+   "raw_items": 233,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Titus Neupert",
+     "found": 1,
+     "notes": "I found no new postdoc opening in Titus Neupert's group beyond the one you already know about (the PostDoc-Neupert-20260923 PDF).\n\n**What I checked:**\n- **Neupert group website:** it has no jobs section, and its footer reads \"© 2023\", so it may be out of date.\n- **Older group postings:** I only fou…"
+    },
+    {
+     "task": "pi:Pascal Simon",
+     "found": 0,
+     "notes": "I found no open or upcoming postdoc opportunity with Pascal Simon (LPS Orsay, CNRS/Université Paris-Saclay) as of 2026-12-06.\n\n1) Simon's group: the most recent postdoc I found was the 2023 LPS theory offer on unconventional and topological superconductivity, co-supervised by Pascal Simon and Andre…"
+    },
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "I found no postdoc post open right now in Bernard van Heck's group.\n\n**What I checked**\n- **Group website** (roma1.infn.it/~vanheckb): it would not load because of an SSL certificate error, so I could not see any \"join us\" information there.\n- **Department job calls** (Sapienza Fisica, transparency…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "la-caixa-junior-leader-retaining",
+     "status": "closed",
+     "deadline": "2027-09"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 50,
+    "output_tokens": 10865,
+    "cache_read_tokens": 219862,
+    "cache_write_tokens": 49041,
+    "web_searches": 15,
+    "web_fetches": 0,
+    "cost_usd": 0.8608,
     "refusals": 0,
     "backend": "claude-code"
    },

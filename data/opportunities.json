@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -318,7 +318,7 @@
   "eligibility": "Early-career postdoctoral researchers proposing a project at UZH. The rules for the 2027 call are being revised and were due out in late November 2026, so the PhD-completion requirement and the rules for external applicants are not yet confirmed.",
   "duration": null,
   "salary": null,
-  "start_date": null,
+  "start_date": "2027-09",
   "call_opens": "2026-12-01",
   "deadline": "2027-02-01",
   "rolling": false,
@@ -331,7 +331,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-11-22",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -547,7 +547,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -590,7 +590,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -840,7 +840,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -917,7 +917,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -982,7 +982,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1047,7 +1047,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1112,7 +1112,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1221,7 +1221,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-06",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1308,7 +1308,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1591,7 +1591,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -1626,7 +1626,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -1660,7 +1660,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -1695,7 +1695,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -1730,7 +1730,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -1764,7 +1764,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -1801,7 +1801,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -1820,16 +1820,16 @@
   "topics": [],
   "relevance": 20,
   "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-  "summary": "This call is closed. The latest Retaining call, labelled \"2027\", opened on 3 July 2026 and closed on 23 September 2026. Pre-selection results are due on 12 January 2027 and final results on 10 March 2027. It offers 20 three-year fellowships worth €320,100 in total each, at any university or research centre in Spain or Portugal. The next call has not been announced. Based on past cycles, it should open around early July 2027 and close around late September 2027 (estimated). Carlos is NOT eligible yet. His PhD is expected in March 2027, but applicants need a PhD awarded 2–7 years before the deadline. The first call he could likely enter is the one closing around September 2029, which would open around July 2029. He meets the residence rule (more than 12 months in Spain during the 3 years before the deadline), but only if he is still in Spain or has recently returned at that point. If he does a postdoc abroad first, the Incoming call might suit him better.",
-  "eligibility": "PhD awarded 2–7 years before the call deadline (for the call closing in September 2026, that meant between 23 September 2019 and 23 September 2024). To join a Spanish host centre, the applicant must have lived or mainly worked in Spain for more than 12 months in the 3 years before the deadline. Any nationality. Host: any university or research centre in Spain or Portugal, chosen by the applicant.",
+  "summary": "The Retaining call for 2027 closed on 23 September 2026 at 14:00 Spanish peninsular time. Pre-selection results come out on 12 January 2027, interviews are on 24–25 February 2027 and final results on 10 March 2027. The 2028 call has not been announced; based on the previous cycle (announced around early August, deadline late September), I estimate it will open around July–August 2027 and close in late September 2027. Carlos does not appear eligible for that call, or for the 2029 call. His PhD is expected in March 2027, and the doctorate must be awarded 2–7 years before the deadline, which would give him only about 6 months (2028 call) or about 1.5 years (2029 call). The first call he could realistically apply to is the 2030 call (deadline around September 2029, about 2.5 years after his PhD). For the Retaining track he would also need to have lived or worked in Spain or Portugal for more than 12 months in the previous 3 years. If he takes a postdoc abroad until then, the Incoming track for Spain would probably fit instead. He also needs at least 6 months of research stays abroad; whether his 2025 Copenhagen visit counts depends on how long it was.",
+  "eligibility": "Open to any nationality in STEM fields, including physics. The PhD must have been awarded 2–7 years before the call deadline. Retaining track: the applicant must have lived or worked in the destination country (Spain or Portugal) for more than 12 months in the 3 years before the deadline. At least 6 months of research stays abroad during the doctorate or postdoc, completed before the deadline. The host can be any university or research centre in Spain or Portugal.",
   "duration": "3 years",
-  "salary": "€320,100 total per fellowship over 3 years. The breakdown between salary and research costs could not be confirmed from the pages I could access. 20 fellowships per call.",
+  "salary": "Up to €320,100 per fellowship over 3 years, covering salary, a research project budget and any additional mobility or family support. There are 40 fellowships per call (20 Incoming, 20 Retaining).",
   "start_date": null,
   "call_opens": "2027-07",
   "deadline": "2027-09",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-11-22T13:31:59+00:00",
+  "dates_checked": "2026-12-06T14:37:15+00:00",
   "status": "upcoming",
   "url": "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-retaining-call",
   "sources": [
@@ -1838,7 +1838,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -1876,7 +1876,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -2219,7 +2219,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
@@ -2253,7 +2253,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-06",
   "notified_status": null,
   "notified_on": null
  },
