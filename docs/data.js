@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-06T14:37:15+00:00",
+ "generated_at": "2026-12-07T17:20:33+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -269,14 +269,19 @@ window.POSTDOC_DATA = {
    "country": "United Kingdom",
    "location": "Leeds, UK",
    "pi": "Zlatko Papic",
-   "matched_pis": [],
-   "pi_notes": {},
+   "matched_pis": [
+    "Fabian Hassler"
+   ],
+   "pi_notes": {
+    "Fabian Hassler": "same institution — ask whether you could join / collaborate"
+   },
    "topics": [
-    "Theoretical & computational condensed matter (broad)"
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
    ],
    "relevance": 52,
    "relevance_reason": "This is a broad condensed-matter theory post on topological phases that you could credibly apply to, but it has no focus on hybrid devices, transport or open systems.",
-   "summary": "Postdoctoral research fellowships on three projects: topological quantum matter (fractional quantum Hall states and Chern insulators), far-from-equilibrium lattice gauge theories, and fuzzy-sphere quantum criticality. The work uses exact diagonalisation, tensor networks and neural quantum states. Apply through the Leeds jobs site (ref. EPSPA1141) by 4 Jan 2027.",
+   "summary": "Leeds is hiring Research Fellows for three separate projects in quantum many-body physics. The topics include topological phases of matter, lattice gauge theories and quantum criticality, using computational methods such as tensor networks and neural quantum states. The ad found does not state the duration, salary or start date. Apply through the Leeds jobs portal (ref EPSPA1141) by 4 January 2027.",
    "eligibility": "PhD in physics or a related field",
    "duration": null,
    "salary": null,
@@ -290,11 +295,12 @@ window.POSTDOC_DATA = {
    "url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=EPSPA1141",
    "sources": [
     "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-    "Web search (topic: Non-Hermitian physics & open quantum systems)"
+    "Web search (topic: Non-Hermitian physics & open quantum systems)",
+    "Web search (topic: Theory of quantum devices & qubits)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-11-17",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -551,7 +557,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -594,7 +600,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -844,7 +850,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -921,7 +927,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -986,7 +992,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1051,7 +1057,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1116,7 +1122,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1129,10 +1135,12 @@ window.POSTDOC_DATA = {
    "location": "Delft",
    "pi": "Anton Akhmerov",
    "matched_pis": [
-    "Anton Akhmerov"
+    "Anton Akhmerov",
+    "Michael Wimmer"
    ],
    "pi_notes": {
-    "Anton Akhmerov": "★ PI of this offer"
+    "Anton Akhmerov": "★ PI of this offer",
+    "Michael Wimmer": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1149,19 +1157,20 @@ window.POSTDOC_DATA = {
    "start_date": null,
    "call_opens": "2027-04",
    "deadline": "2027-09-08",
-   "rolling": false,
+   "rolling": true,
    "dates_estimated": false,
    "dates_checked": null,
    "status": "upcoming",
    "url": "https://quantumtinkerer.tudelft.nl/join/",
    "sources": [
     "Web search (pi: Anton Akhmerov)",
+    "Web search (pi: Michael Wimmer)",
     "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
     "Web search (topic: Topological superconductivity & Majorana modes)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-07",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1294,16 +1303,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 87,
    "relevance_reason": "Could be hosted by Michael Wimmer, Anton Akhmerov from your PI list.",
-   "summary": "The Veni 2026 round, which covers the Science (ENW) domain, is closed to new applicants. Its pre-proposal deadline was 1 September 2026 at 14:00 CEST, and full proposals from applicants who passed the pre-proposal stage are due in January 2027. The 2027 round has not been announced yet. Earlier cycles (2025 and 2026) suggest the call opens around June 2027, pre-proposals are due in early September 2027 (NWO says the pre-application deadline is in September each year) and full proposals in January 2028. Veni is a two-stage personal grant of up to €320,000. The first stage judges the researcher on a narrative CV and a short research idea (ENW allows up to 500 words in its current pilot). The second stage judges the full research proposal. Carlos's PhD is expected in March 2027, so he cannot apply to the 2026 round. He does look eligible for Veni 2027 if he defends before the September 2027 pre-proposal deadline, because the rules accept a PhD earned up to 3 years before the 1 January reference date or between that date and the deadline. Veni has no nationality or mobility restriction, so he would need a Dutch host such as Wimmer or Akhmerov at TU Delft/QuTech, which fits his work on Majoranas and hybrid nanowires very well.",
-   "eligibility": "You must hold a PhD obtained no more than 3 years before the round's reference date (1 January of the call year, so 1 January 2027 for the 2027 round), or between that date and the pre-proposal deadline. The NWO extension clause can push the deadline back for career breaks such as parental leave or illness, by up to 5 years in total for the Talent Programme. Veni has no nationality or mobility requirement, but the research must be done at a recognised Dutch research institution. Carlos (PhD expected 2027-03) would qualify for Veni 2027 if he has defended before the pre-proposal deadline.",
-   "duration": "Up to 3 years of full-time research. Secondary sources mention spreading it over up to 4 years, which I could not confirm in the official call text.",
-   "salary": "Personal grant of up to €320,000, covering the applicant's salary and research costs. In 2026 the ENW budget was about €11.79M, enough for roughly 37 grants.",
+   "summary": "The Veni 2026 round is closed. The official call was published on 6 July 2026, and two secondary sources (a funding listing and a Leiden staff page) put the pre-proposal deadline at 1 September 2026, with full proposals due in January 2027. Veni 2027 has not been announced. Based on past rounds, the call should open around July 2027, with a pre-proposal deadline in early September 2027 and full proposals in about January 2028. These 2027 dates are estimates. Veni is a two-stage personal grant of up to €320,000, usually covering 3 years of full-time research at a Dutch host institution. The pre-proposal is judged on a narrative CV and key outputs, and the full proposal on the research plan and its impact. Carlos looks eligible from the 2027 round onward: the 2026 rules accepted PhDs awarded within 3 years before 1 January of the call year, or between that date and the pre-proposal deadline. His expected PhD date of March 2027 falls before an early-September 2027 deadline, and he would stay eligible in 2028 and 2029 too. There is no known mobility rule, so being Spanish and having lived only in Spain is not a problem. Good host options are Wimmer or Akhmerov at TU Delft/QuTech, or other Dutch hybrid-device theory groups, all with strong experimental links.",
+   "eligibility": "Based on the 2026 rules: you must hold a PhD awarded no more than 3 years before the reference date (1 January of the call year), or awarded between that date and the pre-proposal deadline. Extensions of up to 5 years are possible for parenthood, care leave or illness. No mobility or nationality requirement is known. You need an embedding guarantee from a Dutch research institution confirming that it will host you and provide the necessary facilities.",
+   "duration": "Usually 3 years full-time; NWO's programme page does not state the duration.",
+   "salary": "Up to €320,000 per grant, covering the grantee's salary at the host institution plus research costs.",
    "start_date": null,
-   "call_opens": "2027-06",
-   "deadline": "2027-09-01",
+   "call_opens": "2027-07",
+   "deadline": "2027-09",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-11-23T16:17:18+00:00",
+   "dates_checked": "2026-12-07T17:20:33+00:00",
    "status": "upcoming",
    "url": "https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme",
    "sources": [
@@ -1312,7 +1321,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1485,23 +1494,25 @@ window.POSTDOC_DATA = {
    "location": "Lund, Sweden",
    "pi": "Martin Leijnse",
    "matched_pis": [
+    "Anton Akhmerov",
     "Martin Leijnse"
    ],
    "pi_notes": {
-    "Martin Leijnse": "★ PI of this offer"
+    "Martin Leijnse": "★ PI of this offer",
+    "Anton Akhmerov": "★ PI of this offer"
    },
    "topics": [
-    "Topological superconductivity & Majorana modes",
     "Hybrid semiconductor–superconductor nanostructures",
     "Quantum transport in mesoscopic systems",
-    "Theoretical & computational condensed matter (broad)"
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
    ],
-   "relevance": 85,
-   "relevance_reason": "This is an independent fellowship with a PI you listed, whose group works on your core topics (Majoranas, minimal Kitaev chains, hybrid quantum-dot/superconductor transport). Your expected PhD date (2027-03) and Spanish residence history fit the PhD and mobility rules for the 2027 call.",
+   "relevance": 88,
+   "relevance_reason": "This is a prestigious independent fellowship hosted by a listed PI whose group works on Majoranas, hybrid devices and quantum transport, Carlos's core topics, and he appears eligible.",
    "summary": "This is an EU-funded individual postdoctoral fellowship that you write together with a host supervisor. Martin Leijnse's theory group (Majoranas, quantum dots, transport, superconducting proximity effect) would be the host. The indicative timeline, still marked TBC, has the call opening on 2027-04-07 and closing on 2027-09-08, and European Fellowships last 12-24 months. Lund University Research Services runs workshops and gives help with templates and budgets for applicants hosted at Lund.",
    "eligibility": "Must hold a PhD by the call deadline and have at most 8 years of research experience since the PhD. Must also meet the MSCA mobility rule, which requires an international move to the host country. Applicants of any nationality may apply.",
    "duration": "12-24 months (European Fellowship)",
-   "salary": null,
+   "salary": "MSCA living, mobility and family allowances under EU rules",
    "start_date": null,
    "call_opens": "2027-04-07",
    "deadline": "2027-09-08",
@@ -1511,11 +1522,12 @@ window.POSTDOC_DATA = {
    "status": "upcoming",
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
    "sources": [
+    "Web search (pi: Anton Akhmerov)",
     "Web search (pi: Martin Leijnse)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1595,7 +1607,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -1630,7 +1642,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -1664,7 +1676,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -1699,7 +1711,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -1734,7 +1746,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -1768,7 +1780,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -1805,7 +1817,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -1842,7 +1854,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -1880,7 +1892,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -2223,7 +2235,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -2257,7 +2269,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "notified_status": null,
    "notified_on": null
   },
@@ -2684,6 +2696,42 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
+  },
+  {
+   "id": "a463f56f8e47",
+   "kind": "position",
+   "title": "Postdoctoral Research Associate in Theoretical Quantum Many-Body Physics",
+   "institution": "University of York",
+   "country": "United Kingdom",
+   "location": "York",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 52,
+   "relevance_reason": "This is a UK theory postdoc in quantum many-body physics, which is related to your broad condensed-matter theory background but has no stated link to hybrid devices or Majoranas; your expected 2027-03 PhD date may also be an issue depending on the start date.",
+   "summary": "Postdoctoral Research Associate in theoretical quantum many-body physics in the School of Physics, Engineering and Technology at the University of York. The salary is £38,448–£46,970 per year. The ad excerpt does not give the duration, start date, supervisor or detailed requirements. Apply via jobs.ac.uk by 2027-01-10.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "£38,448 to £46,970\n                                    per year",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2027-01-10",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://www.jobs.ac.uk/job/DTW726/postdoctoral-research-associate-in-theoretical-quantum-many-body-physics",
+   "sources": [
+    "jobs.ac.uk"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified_status": null,
+   "notified_on": null
   }
  ],
  "pis": [
@@ -2733,7 +2781,7 @@ window.POSTDOC_DATA = {
    "country": "Netherlands",
    "website": "https://www.tudelft.nl/staff/m.t.wimmer",
    "priority": "high",
-   "last_searched": "2026-12-02T00:03:45+00:00"
+   "last_searched": "2026-12-07T17:18:06+00:00"
   },
   {
    "name": "Anton Akhmerov",
@@ -2741,7 +2789,7 @@ window.POSTDOC_DATA = {
    "country": "Netherlands",
    "website": "https://quantumtinkerer.tudelft.nl/",
    "priority": "high",
-   "last_searched": "2026-12-02T00:04:36+00:00"
+   "last_searched": "2026-12-07T17:18:36+00:00"
   },
   {
    "name": "Annica Black-Schaffer",
@@ -2823,7 +2871,7 @@ window.POSTDOC_DATA = {
   },
   {
    "name": "Theory of quantum devices & qubits",
-   "last_searched": "2026-11-26T15:32:05+00:00"
+   "last_searched": "2026-12-07T17:19:39+00:00"
   }
  ],
  "runs": [
@@ -4661,6 +4709,60 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 32
+  },
+  {
+   "date": "2026-12-07T17:15:20+00:00",
+   "ai_enabled": true,
+   "raw_items": 236,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 1,
+     "notes": "I found no open postdoc vacancy in Michael Wimmer's group (he became a full professor at QuTech/TU Delft in 2026). The group's \"join us\" page (quantumtinkerer.tudelft.nl/join/) says \"We do not have open positions at the moment.\" It invites people applying for their own fellowships to get in touch b…"
+    },
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 1,
+     "notes": "The Quantum Tinkerer group has no open positions. Its join page (https://quantumtinkerer.tudelft.nl/join/) says \"We do not have open positions at the moment.\" It also asks fellowship applicants to contact Anton Akhmerov (contact@antonakhmerov.org) or Michael Wimmer (m.t.wimmer@tudelft.nl) with a CV…"
+    },
+    {
+     "task": "topic:Theory of quantum devices & qubits",
+     "found": 1,
+     "notes": "I found only one new opportunity, and it is a weak fit: research fellowships in quantum many-body physics at the University of Leeds, closing 4 January 2027. I found no new open postdoc on the theory of superconducting, spin, Andreev or hybrid qubits in Europe that isn't already on your list. I use…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "nwo-veni",
+     "status": "upcoming",
+     "deadline": "2027-09"
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 48,
+    "output_tokens": 10359,
+    "cache_read_tokens": 189408,
+    "cache_write_tokens": 47438,
+    "web_searches": 13,
+    "web_fetches": 0,
+    "cost_usd": 0.7995,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 33
   }
  ]
 };
