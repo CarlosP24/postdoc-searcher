@@ -787,18 +787,38 @@
   "27de4df384c3": "2026-12-07",
   "cdea1f872a03": "2026-12-07",
   "4fefa450cef6": "2026-12-07",
-  "a463f56f8e47": "2026-12-07"
+  "a463f56f8e47": "2026-12-07",
+  "953145a436c6": "2026-12-08",
+  "1f803f15e3c0": "2026-12-08",
+  "06ce29f0bb24": "2026-12-08",
+  "cf4ebafce0e5": "2026-12-08",
+  "9445435d7646": "2026-12-08",
+  "94231b717738": "2026-12-08",
+  "b38fe901e7c0": "2026-12-08",
+  "ea32d7248be6": "2026-12-08",
+  "6aeb994ec485": "2026-12-08",
+  "0f186c5f53c1": "2026-12-08",
+  "91aea699bd92": "2026-12-08",
+  "0768a1372300": "2026-12-08",
+  "caf37482e3b8": "2026-12-08",
+  "73df79a4c9e7": "2026-12-08",
+  "70cbfd06fcd2": "2026-12-08",
+  "f797f7de4f7e": "2026-12-08",
+  "b546d434c1ba": "2026-12-08",
+  "22abd6e305f8": "2026-12-08",
+  "5724cdd72120": "2026-12-08",
+  "d8b19b490854": "2026-12-08"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-07T17:16:48+00:00",
+   "checked": "2026-12-08T16:54:50+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-07T17:16:50+00:00",
+   "checked": "2026-12-08T16:54:52+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -813,17 +833,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-07T17:16:58+00:00",
+   "checked": "2026-12-08T16:55:00+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-12-07T17:17:02+00:00",
+   "checked": "2026-12-08T16:55:05+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-07T17:17:12+00:00",
+   "checked": "2026-12-08T16:55:08+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -833,37 +853,37 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-07T17:17:15+00:00",
+   "checked": "2026-12-08T16:55:11+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-07T17:16:50+00:00",
+   "checked": "2026-12-08T16:54:52+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-07T17:16:58+00:00",
+   "checked": "2026-12-08T16:55:01+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-12-07T17:17:16+00:00",
+   "checked": "2026-12-08T16:55:13+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "be285d4c68f8a5782210",
-   "checked": "2026-12-07T17:17:00+00:00",
+   "checked": "2026-12-08T16:55:03+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
-  "pi:Karsten Flensberg": "2026-12-03T05:18:48+00:00",
+  "pi:Karsten Flensberg": "2026-12-08T16:56:12+00:00",
   "pi:Piet Brouwer": "2026-12-04T06:10:38+00:00",
   "pi:Bernard van Heck": "2026-12-06T14:36:34+00:00",
   "pi:Michael Wimmer": "2026-12-07T17:18:06+00:00",
   "pi:Anton Akhmerov": "2026-12-07T17:18:36+00:00",
-  "pi:Martin Leijnse": "2026-12-03T05:19:37+00:00",
+  "pi:Martin Leijnse": "2026-12-08T16:57:04+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-05T14:32:27+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-05T14:33:34+00:00",
   "topic:Quantum transport in mesoscopic systems": "2026-11-30T17:10:09+00:00",
@@ -876,7 +896,7 @@
   "pi:Michele Burrello": "2026-12-04T06:10:02+00:00",
   "pi:Titus Neupert": "2026-12-06T14:34:13+00:00",
   "pi:Pascal Simon": "2026-12-06T14:34:54+00:00",
-  "pi:Bruno Amorim": "2026-11-25T15:52:53+00:00",
+  "pi:Bruno Amorim": "2026-12-08T16:58:07+00:00",
   "pi:Jelena Klinovaja": "2026-11-25T15:53:45+00:00"
  },
  "fellowships": {
@@ -1135,6 +1155,25 @@
     "https://www.lancaster.ac.uk/humanities-arts-and-social-sciences/research/leverhulme-trust-early-career-fellowships/",
     "https://www.humanities.ox.ac.uk/node/111096",
     "https://www.york.ac.uk/history/about/news/2026/leverhulme-trust-fellowship-competition-2027/"
+   ]
+  },
+  "fwo-junior-postdoc": {
+   "checked": "2026-12-08T16:59:42+00:00",
+   "status": "upcoming",
+   "call_opens": "2027-09",
+   "deadline": "2027-11",
+   "dates_estimated": true,
+   "summary": "The deadline is mid-November, not 1 December as we had believed. The latest call (for fellowships starting 1 October or 1 November 2027) opened on 17 September 2026 and closed on 16 November 2026 at 17:00, so it shut three weeks ago. Its interviews run from April to May 2027 and results come out on 13 May 2027. The next call is not announced yet. Based on past cycles, it should open around mid-September 2027 and close around mid-November 2027, for a start on 1 October or 1 November 2028. Carlos appears eligible: his PhD is expected in March 2027, well within the junior limit (PhD no more than 3 years before 1 October of the start year), and nationality is not restricted. He would need a supervisor at a Flemish university, though none of his listed PIs are based in Flanders. I couldn't confirm whether there is a mobility rule from the FWO call text, so he should check it before applying.",
+   "eligibility": "The PhD must have been awarded no more than 3 years before 1 October of the year the fellowship starts (the date on the PhD diploma counts). Candidates can also apply before finishing if the PhD is obtained by 15 September of the start year; the defence date must be reported to FWO by 1 July. Nationality is not restricted. Each candidate can apply at most twice for the same type of fellowship, and from the 2027 call a second application is only allowed if the first one ranked in the top 50% at preselection. No explicit mobility requirement turned up in the sources I could see; FWO mentions mobility as an aim of the fellowship, not a condition. The candidate needs a host supervisor at a Flemish university.",
+   "duration": "3 years (can be followed directly by an FWO senior postdoctoral fellowship)",
+   "funding": "FWO is the employer and pays a full salary: €5,616.81 gross per month (junior scale, 4 years' seniority, index of 1 March 2026). On top of that there is a bench fee of €4,000–10,000 per year.",
+   "url": "https://www.fwo.be/en/fellowships-funding/postdoctoral-fellowships/junior-postdoctoral-fellowship/",
+   "sources": [
+    "https://www.fwo.be/en/fellowships-funding/postdoctoral-fellowships/junior-postdoctoral-fellowship/",
+    "https://fwo.be/en/support-programmes/all-calls/postdoctoral-researchers/junior-postdoctoral-fellowship/",
+    "https://www.fwo.be/en/fellowships-funding/postdoctoral-fellowships/senior-postdoctoral-fellowship/",
+    "https://www.ugent.be/en/research/funding/national/fwo/postdoctoralfellowships.htm",
+    "https://www.uhasselt.be/en/calls-research/detail/1655-fwo-junior-and-senior-postdoctoral-fellowships-2026"
    ]
   }
  },
@@ -3027,6 +3066,60 @@
     "backend": "claude-code"
    },
    "open_total": 33
+  },
+  {
+   "date": "2026-12-08T16:53:31+00:00",
+   "ai_enabled": true,
+   "raw_items": 229,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "I found no open postdoc position in Karsten Flensberg's group as of 2026-12-08.\n\n**Sources checked**\n- **UCPH job portal (employment.ku.dk/all-vacancies):** Only two physics-related ads are listed.\n  - A fixed-term assistant professorship in experimental nanophotonics. This is a faculty post, so I…"
+    },
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "Searched on 2026-12-08: Lund's job portal (lu.varbi.com), web searches for Leijnse and NanoLund, and the MSCA 2027 call dates. Lund's portal currently lists no theory or solid-state physics postdocs. Recent quantum-transport and low-temperature postdocs at Lund were experimental and are closed. A S…"
+    },
+    {
+     "task": "pi:Bruno Amorim",
+     "found": 1,
+     "notes": "No open postdoc position was found in Bruno Amorim's group. His website (amorimbruno.weebly.com) has no openings or 'join us' page. The 2026 postdoc grants advertised by CF-UM-UP (Centro de Física) on ecum.uminho.pt (SelfDetect4Health, MuSSHeal, NanOx, LaPMET, EnBrIon) are experimental or applied m…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "fwo-junior-postdoc",
+     "status": "upcoming",
+     "deadline": "2027-11"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 50,
+    "output_tokens": 11742,
+    "cache_read_tokens": 230399,
+    "cache_write_tokens": 50441,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.8891,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 32
   }
  ]
 }

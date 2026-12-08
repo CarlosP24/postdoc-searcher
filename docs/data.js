@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-07T17:20:33+00:00",
+ "generated_at": "2026-12-08T16:59:42+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -305,6 +305,42 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
+   "id": "a463f56f8e47",
+   "kind": "position",
+   "title": "Postdoctoral Research Associate in Theoretical Quantum Many-Body Physics",
+   "institution": "University of York",
+   "country": "United Kingdom",
+   "location": "York",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 52,
+   "relevance_reason": "This is a UK theory postdoc in quantum many-body physics, which is related to your broad condensed-matter theory background but has no stated link to hybrid devices or Majoranas; your expected 2027-03 PhD date may also be an issue depending on the start date.",
+   "summary": "Postdoctoral Research Associate in theoretical quantum many-body physics in the School of Physics, Engineering and Technology at the University of York. The salary is £38,448–£46,970 per year. The ad excerpt does not give the duration, start date, supervisor or detailed requirements. Apply via jobs.ac.uk by 2027-01-10.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "£38,448 to £46,970\n                                    per year",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2027-01-10",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://www.jobs.ac.uk/job/DTW726/postdoctoral-research-associate-in-theoretical-quantum-many-body-physics",
+   "sources": [
+    "jobs.ac.uk"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "4ca39c3d0fae",
    "kind": "fellowship",
    "title": "UZH Postdoc Grant 2027 call (University of Zurich internal postdoc funding, can be hosted in the Neupert group)",
@@ -540,24 +576,25 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 30,
    "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-   "summary": "PhD within ~3 years; any nationality; host at a Flemish university. Duration: 3 years (renewable). Funding: Full postdoctoral salary. Call: Opens ~autumn; deadline 1 December.",
-   "eligibility": "PhD within ~3 years; any nationality; host at a Flemish university.",
-   "duration": "3 years (renewable)",
-   "salary": "Full postdoctoral salary.",
+   "summary": "The deadline is mid-November, not 1 December as we had believed. The latest call (for fellowships starting 1 October or 1 November 2027) opened on 17 September 2026 and closed on 16 November 2026 at 17:00, so it shut three weeks ago. Its interviews run from April to May 2027 and results come out on 13 May 2027. The next call is not announced yet. Based on past cycles, it should open around mid-September 2027 and close around mid-November 2027, for a start on 1 October or 1 November 2028. Carlos appears eligible: his PhD is expected in March 2027, well within the junior limit (PhD no more than 3 years before 1 October of the start year), and nationality is not restricted. He would need a supervisor at a Flemish university, though none of his listed PIs are based in Flanders. I couldn't confirm whether there is a mobility rule from the FWO call text, so he should check it before applying.",
+   "eligibility": "The PhD must have been awarded no more than 3 years before 1 October of the year the fellowship starts (the date on the PhD diploma counts). Candidates can also apply before finishing if the PhD is obtained by 15 September of the start year; the defence date must be reported to FWO by 1 July. Nationality is not restricted. Each candidate can apply at most twice for the same type of fellowship, and from the 2027 call a second application is only allowed if the first one ranked in the top 50% at preselection. No explicit mobility requirement turned up in the sources I could see; FWO mentions mobility as an aim of the fellowship, not a condition. The candidate needs a host supervisor at a Flemish university.",
+   "duration": "3 years (can be followed directly by an FWO senior postdoctoral fellowship)",
+   "salary": "FWO is the employer and pays a full salary: €5,616.81 gross per month (junior scale, 4 years' seniority, index of 1 March 2026). On top of that there is a bench fee of €4,000–10,000 per year.",
    "start_date": null,
-   "call_opens": "2026-09-01",
-   "deadline": "2026-12-31",
+   "call_opens": "2027-09",
+   "deadline": "2027-11",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": null,
-   "status": "open",
+   "dates_checked": "2026-12-08T16:59:42+00:00",
+   "status": "upcoming",
    "url": "https://www.fwo.be/en/fellowships-funding/postdoctoral-fellowships/junior-postdoctoral-fellowship/",
    "sources": [
-    "fellowship catalog"
+    "fellowship catalog",
+    "web check"
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -600,7 +637,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -850,7 +887,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -927,7 +964,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -992,7 +1029,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1057,7 +1094,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1122,7 +1159,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1239,6 +1276,56 @@ window.POSTDOC_DATA = {
    "notified_on": "2026-11-05"
   },
   {
+   "id": "cd78563dead8",
+   "kind": "fellowship",
+   "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by Martin Leijnse, Solid State Physics, Lund University",
+   "institution": "Lund University (Division of Solid State Physics / NanoLund), host via Marie Skłodowska-Curie Actions",
+   "country": "Sweden",
+   "location": "Lund, Sweden",
+   "pi": "Martin Leijnse",
+   "matched_pis": [
+    "Anton Akhmerov",
+    "Karsten Flensberg",
+    "Martin Leijnse"
+   ],
+   "pi_notes": {
+    "Martin Leijnse": "★ PI of this offer",
+    "Anton Akhmerov": "★ PI of this offer",
+    "Karsten Flensberg": "★ PI of this offer"
+   },
+   "topics": [
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Non-Hermitian physics & open quantum systems",
+    "Quantum transport in mesoscopic systems",
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 88,
+   "relevance_reason": "This is a prestigious independent fellowship hosted by a listed PI whose group works on Majoranas, hybrid devices and quantum transport, Carlos's core topics, and he appears eligible.",
+   "summary": "This is the EU's MSCA Postdoctoral Fellowships call for 2027. You would write a joint proposal with a host supervisor, here Karsten Flensberg at NBI/QDev. The EU page gives 7 April 2027 as the indicative opening date (still to be confirmed). The deadline is not announced yet; the 2026 call closed on 9 September 2026, so expect something similar. European Fellowships usually last 12–24 months and pay the standard MSCA living, mobility and family allowances. Contact Flensberg early to agree on a project, for example extending the non-Hermitian transport work started during your 2025 visit.",
+   "eligibility": "Must hold a PhD by the call deadline and have at most 8 years of research experience since the PhD. Must also meet the MSCA mobility rule, which requires an international move to the host country. Applicants of any nationality may apply.",
+   "duration": "12-24 months (European Fellowship)",
+   "salary": "MSCA living, mobility and family allowances under EU rules",
+   "start_date": null,
+   "call_opens": "2027-04-07",
+   "deadline": "2027-09-08",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "upcoming",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
+   "sources": [
+    "Web search (pi: Anton Akhmerov)",
+    "Web search (pi: Karsten Flensberg)",
+    "Web search (pi: Martin Leijnse)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-08",
+   "notified_status": "upcoming",
+   "notified_on": "2026-12-03"
+  },
+  {
    "id": "f4c53c51d741",
    "kind": "fellowship",
    "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by the Wimmer group (Quantum Tinkerer), QuTech / TU Delft",
@@ -1321,7 +1408,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1335,6 +1422,7 @@ window.POSTDOC_DATA = {
    "pi": "Michael Wimmer",
    "matched_pis": [
     "Anton Akhmerov",
+    "Bruno Amorim",
     "Karsten Flensberg",
     "Martin Leijnse",
     "Michael Wimmer"
@@ -1343,7 +1431,8 @@ window.POSTDOC_DATA = {
     "Michael Wimmer": "★ PI of this offer",
     "Martin Leijnse": "★ PI of this offer",
     "Anton Akhmerov": "★ PI of this offer",
-    "Karsten Flensberg": "★ PI of this offer"
+    "Karsten Flensberg": "★ PI of this offer",
+    "Bruno Amorim": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1360,8 +1449,8 @@ window.POSTDOC_DATA = {
    "duration": "12-24 months (European Fellowship)",
    "salary": null,
    "start_date": null,
-   "call_opens": "2027-04",
-   "deadline": null,
+   "call_opens": "2027-04-07",
+   "deadline": "2027-09-08",
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
@@ -1369,13 +1458,14 @@ window.POSTDOC_DATA = {
    "url": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-postdoctoral-fellowships_en",
    "sources": [
     "Web search (pi: Anton Akhmerov)",
+    "Web search (pi: Bruno Amorim)",
     "Web search (pi: Karsten Flensberg)",
     "Web search (pi: Martin Leijnse)",
     "Web search (pi: Michael Wimmer)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-11-19",
+   "last_seen": "2026-12-08",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1486,52 +1576,6 @@ window.POSTDOC_DATA = {
    "notified_on": "2026-11-08"
   },
   {
-   "id": "cd78563dead8",
-   "kind": "fellowship",
-   "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by Martin Leijnse, Solid State Physics, Lund University",
-   "institution": "Lund University (Division of Solid State Physics / NanoLund), host via Marie Skłodowska-Curie Actions",
-   "country": "Sweden",
-   "location": "Lund, Sweden",
-   "pi": "Martin Leijnse",
-   "matched_pis": [
-    "Anton Akhmerov",
-    "Martin Leijnse"
-   ],
-   "pi_notes": {
-    "Martin Leijnse": "★ PI of this offer",
-    "Anton Akhmerov": "★ PI of this offer"
-   },
-   "topics": [
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Quantum transport in mesoscopic systems",
-    "Theoretical & computational condensed matter (broad)",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 88,
-   "relevance_reason": "This is a prestigious independent fellowship hosted by a listed PI whose group works on Majoranas, hybrid devices and quantum transport, Carlos's core topics, and he appears eligible.",
-   "summary": "This is an EU-funded individual postdoctoral fellowship that you write together with a host supervisor. Martin Leijnse's theory group (Majoranas, quantum dots, transport, superconducting proximity effect) would be the host. The indicative timeline, still marked TBC, has the call opening on 2027-04-07 and closing on 2027-09-08, and European Fellowships last 12-24 months. Lund University Research Services runs workshops and gives help with templates and budgets for applicants hosted at Lund.",
-   "eligibility": "Must hold a PhD by the call deadline and have at most 8 years of research experience since the PhD. Must also meet the MSCA mobility rule, which requires an international move to the host country. Applicants of any nationality may apply.",
-   "duration": "12-24 months (European Fellowship)",
-   "salary": "MSCA living, mobility and family allowances under EU rules",
-   "start_date": null,
-   "call_opens": "2027-04-07",
-   "deadline": "2027-09-08",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "upcoming",
-   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
-   "sources": [
-    "Web search (pi: Anton Akhmerov)",
-    "Web search (pi: Martin Leijnse)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
-   "notified_status": "upcoming",
-   "notified_on": "2026-12-03"
-  },
-  {
    "id": "b1b05942b464",
    "kind": "fellowship",
    "title": "Humboldt Research Fellowship for Postdocs, hosted by AG Brouwer, FU Berlin",
@@ -1607,7 +1651,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -1642,7 +1686,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -1676,7 +1720,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -1711,7 +1755,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -1746,7 +1790,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -1780,7 +1824,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -1817,7 +1861,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -1854,7 +1898,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -1892,7 +1936,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -2235,7 +2279,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -2269,7 +2313,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "notified_status": null,
    "notified_on": null
   },
@@ -2696,42 +2740,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
-  },
-  {
-   "id": "a463f56f8e47",
-   "kind": "position",
-   "title": "Postdoctoral Research Associate in Theoretical Quantum Many-Body Physics",
-   "institution": "University of York",
-   "country": "United Kingdom",
-   "location": "York",
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 52,
-   "relevance_reason": "This is a UK theory postdoc in quantum many-body physics, which is related to your broad condensed-matter theory background but has no stated link to hybrid devices or Majoranas; your expected 2027-03 PhD date may also be an issue depending on the start date.",
-   "summary": "Postdoctoral Research Associate in theoretical quantum many-body physics in the School of Physics, Engineering and Technology at the University of York. The salary is £38,448–£46,970 per year. The ad excerpt does not give the duration, start date, supervisor or detailed requirements. Apply via jobs.ac.uk by 2027-01-10.",
-   "eligibility": null,
-   "duration": null,
-   "salary": "£38,448 to £46,970\n                                    per year",
-   "start_date": null,
-   "call_opens": null,
-   "deadline": "2027-01-10",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "open",
-   "url": "https://www.jobs.ac.uk/job/DTW726/postdoctoral-research-associate-in-theoretical-quantum-many-body-physics",
-   "sources": [
-    "jobs.ac.uk"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "notified_status": null,
-   "notified_on": null
   }
  ],
  "pis": [
@@ -2741,7 +2749,7 @@ window.POSTDOC_DATA = {
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "high",
-   "last_searched": "2026-12-03T05:18:48+00:00"
+   "last_searched": "2026-12-08T16:56:12+00:00"
   },
   {
    "name": "Fabian Hassler",
@@ -2829,7 +2837,7 @@ window.POSTDOC_DATA = {
    "country": "Sweden",
    "website": "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/",
    "priority": "high",
-   "last_searched": "2026-12-03T05:19:37+00:00"
+   "last_searched": "2026-12-08T16:57:04+00:00"
   },
   {
    "name": "Bruno Amorim",
@@ -2837,7 +2845,7 @@ window.POSTDOC_DATA = {
    "country": "Portugal",
    "website": "https://amorimbruno.weebly.com/",
    "priority": "normal",
-   "last_searched": "2026-11-25T15:52:53+00:00"
+   "last_searched": "2026-12-08T16:58:07+00:00"
   },
   {
    "name": "Jelena Klinovaja",
@@ -4763,6 +4771,60 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 33
+  },
+  {
+   "date": "2026-12-08T16:53:31+00:00",
+   "ai_enabled": true,
+   "raw_items": 229,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "I found no open postdoc position in Karsten Flensberg's group as of 2026-12-08.\n\n**Sources checked**\n- **UCPH job portal (employment.ku.dk/all-vacancies):** Only two physics-related ads are listed.\n  - A fixed-term assistant professorship in experimental nanophotonics. This is a faculty post, so I…"
+    },
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "Searched on 2026-12-08: Lund's job portal (lu.varbi.com), web searches for Leijnse and NanoLund, and the MSCA 2027 call dates. Lund's portal currently lists no theory or solid-state physics postdocs. Recent quantum-transport and low-temperature postdocs at Lund were experimental and are closed. A S…"
+    },
+    {
+     "task": "pi:Bruno Amorim",
+     "found": 1,
+     "notes": "No open postdoc position was found in Bruno Amorim's group. His website (amorimbruno.weebly.com) has no openings or 'join us' page. The 2026 postdoc grants advertised by CF-UM-UP (Centro de Física) on ecum.uminho.pt (SelfDetect4Health, MuSSHeal, NanOx, LaPMET, EnBrIon) are experimental or applied m…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "fwo-junior-postdoc",
+     "status": "upcoming",
+     "deadline": "2027-11"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 50,
+    "output_tokens": 11742,
+    "cache_read_tokens": 230399,
+    "cache_write_tokens": 50441,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.8891,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 32
   }
  ]
 };
