@@ -42,25 +42,25 @@
   "topics": [],
   "relevance": 95,
   "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-  "summary": "The call for the 2027 intake is open now, and the online portal closes on 15 January 2027 at 17:00 CET. The site does not say when the portal opened. Shortlisted candidates hear in May 2027, Zoom interviews with a Zurich panel run 7–9 June 2027, and fellows start between 1 October and 31 December 2027. Carlos does not appear eligible for this round because he must have passed his PhD defence by 15 January 2027, and his PhD is expected in March 2027. He should aim for the next call (2028 intake). Its deadline is not announced, but based on this cycle it will probably be around 15 January 2028. He would be well within the five-year limit after his PhD. One caveat: the programme wants projects that depart from the mainstream of their discipline and include engagement with society, so a standard Majorana or hybrid-device proposal would need a clearly unconventional angle.",
-  "eligibility": "You must officially hold a PhD (defence passed) by the deadline, 15 January 2027 for this round. The PhD must be no more than 5 years old on that date, extendable by up to 1 year only for parental leave or illness. You must not hold, or have held, a faculty-equivalent or permanent academic post, and you need an outstanding scientific record. The project can be in any field but must depart from the mainstream of the discipline, and the proposal must show willingness to engage with social, cultural, political or economic issues. The rules set no nationality or mobility restriction on where you come from. You must be able to travel to the Greater Zurich Area for the annual symposium. Your chosen mentor can back only one candidate per round. The fellowship is run from ETH Zurich, and you can carry out the project at a host institution anywhere in the world. Carlos is not eligible for the 2027 round (PhD expected 2027-03) but should be for the 2028 round.",
-  "duration": "Up to 5 years. The first 2.5 years are a \"pioneer phase\", reviewed with a site visit before the end of year 2. If the review is positive, the remaining 2.5 years are an \"exploitation phase\". The fellowship continues if the fellow takes up a faculty post after the first year.",
-  "salary": "Up to CHF 600,000 over up to 5 years. It covers all legitimate research costs, including the fellow's salary, equipment, travel, consumables and staff.",
+  "summary": "The 2027 call is open now. Registration and applications go through the online portal, and the deadline is 15 January 2027 at 5 p.m. CET. Shortlisted candidates hear in May 2027, interviews by Zoom are on 7–9 June 2027, and fellows start between 1 October and 31 December 2027. The fellowship lasts up to 5 years with up to CHF 600,000 for salary and research costs. It is designed for high-risk projects outside the mainstream of a field, combined with engagement with society. Carlos does NOT appear eligible this round: you must officially hold your PhD (defence passed) by 15 January 2027, and his PhD is expected in March 2027. The next realistic cycle is the 2028 intake. By analogy with this cycle, its deadline would be around mid-January 2028 (estimated, not announced). He would then be well within the 5-year post-PhD limit. A further caveat: the Branco Weiss explicitly does not fund mainstream projects that other funders would support, so a standard Majorana/hybrid-nanowire theory proposal would probably not fit. He would need an unconventional, interdisciplinary angle.",
+  "eligibility": "You must hold your PhD (defence passed) by the application deadline (15 Jan 2027 for this round), and obtained it no more than 5 years earlier. Only parental leave or illness/accident can extend this, by up to 1 year in total. You must not hold or have held a faculty-equivalent or permanent academic post. You need an outstanding track record, a project that departs from the mainstream of your discipline, and willingness to engage with social, cultural, political or economic issues. The fellowship is open to any field and any nationality. There is no mobility rule beyond being able to travel to the Zurich area for the annual symposium. Your chosen mentor/host may support only one candidate per round.",
+  "duration": "Up to 5 years: a 2.5-year pioneer phase, a review/site visit before the end of year 2, then a 2.5-year exploitation phase. The fellowship continues if you take up a faculty post after year 1.",
+  "salary": "Up to CHF 600,000 over up to 5 years. It can cover your salary and research costs (equipment, travel, consumables, personnel).",
   "start_date": null,
   "call_opens": null,
   "deadline": "2027-01-15",
   "rolling": false,
   "dates_estimated": false,
-  "dates_checked": "2026-11-25T15:55:21+00:00",
+  "dates_checked": "2026-12-09T19:11:39+00:00",
   "status": "open",
-  "url": "https://brancoweissfellowship.org/eligibility",
+  "url": "https://brancoweissfellowship.org/eligibility-duration-and-funding/",
   "sources": [
    "fellowship catalog",
    "web check"
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -258,6 +258,43 @@
   "notified_on": null
  },
  {
+  "id": "ec1e92cddb62",
+  "kind": "position",
+  "title": "Postdoctoral Research Associate in Non-Equilibrium Many-Body Physics",
+  "institution": "King's College London (Department of Mathematics)",
+  "country": "United Kingdom",
+  "location": "London, UK",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Non-Hermitian physics & open quantum systems",
+   "Theoretical & computational condensed matter (broad)"
+  ],
+  "relevance": 55,
+  "relevance_reason": "This is a theory postdoc in non-equilibrium many-body physics, a field next to yours where your open-systems and numerical skills could carry over.",
+  "summary": "King's College London's Department of Mathematics is hiring a postdoctoral research associate in non-equilibrium many-body physics. The salary is £46,004–£50,941 a year, including London Weighting. Apply through jobs.ac.uk by 2027-01-10. The listing doesn't give the duration or the requirements.",
+  "eligibility": null,
+  "duration": null,
+  "salary": "£46,004 to £50,941\n                                    per annum, including London Weighting Allowance",
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2027-01-10",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "open",
+  "url": "https://www.jobs.ac.uk/job/DTX453/postdoctoral-research-associate-in-non-equilibrium-many-body-physics",
+  "sources": [
+   "jobs.ac.uk"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
   "id": "0530a2ff4214",
   "kind": "position",
   "title": "Research Fellows in Quantum Many-Body Physics",
@@ -412,6 +449,42 @@
   "fellowship_id": null,
   "first_seen": "2026-11-06",
   "last_seen": "2026-11-06",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "5d68e82b19a7",
+  "kind": "position",
+  "title": "Postdoctoral Researcher in Quantum Information and Open Quantum Systems (NCN SONATA project DyResQ)",
+  "institution": "Nicolaus Copernicus University (UMK), Toruń",
+  "country": "Poland",
+  "location": "Toruń, Poland",
+  "pi": "Giovanni Scala",
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Non-Hermitian physics & open quantum systems"
+  ],
+  "relevance": 45,
+  "relevance_reason": "The open-quantum-systems theory overlaps with your non-Hermitian interests, but the focus is quantum information rather than mesoscopic transport, and the 2027-02 start comes before your expected PhD date of 2027-03.",
+  "summary": "Theory postdoc on the NCN-funded project 'Dynamical Resources of Multipartite Quantum Systems'. It covers noisy and non-Markovian open-system dynamics, multipartite entanglement and resource theories. The contract runs 12 months, extendable to 36, at 210,000 PLN gross per year, starting 1 February 2027. Apply through the official UMK announcement; contact giosca@umk.pl for details.",
+  "eligibility": "PhD (or close to obtaining one) in theoretical or mathematical physics or a related field; strong background in quantum theory; analytical and/or numerical experience",
+  "duration": "12 months initially, extendable to 36 months",
+  "salary": "210,000 PLN gross per year",
+  "start_date": "2027-02-01",
+  "call_opens": null,
+  "deadline": "2026-12-20",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "open",
+  "url": "https://www.umk.pl/en/jobs/?task=offer&action=one&id=5014",
+  "sources": [
+   "Web search (topic: Quantum transport in mesoscopic systems)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -598,7 +671,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -658,7 +731,7 @@
    "Jelena Klinovaja"
   ],
   "pi_notes": {
-   "Jelena Klinovaja": "★ PI of this offer"
+   "Jelena Klinovaja": "found while searching this PI's institution"
   },
   "topics": [
    "Hybrid semiconductor–superconductor nanostructures",
@@ -689,7 +762,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-09",
   "notified_status": "rolling",
   "notified_on": "2026-11-10"
  },
@@ -848,7 +921,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -925,7 +998,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -990,7 +1063,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1055,7 +1128,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1120,7 +1193,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1232,7 +1305,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-09",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1369,7 +1442,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1578,7 +1651,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-09",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -1612,7 +1685,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -1647,7 +1720,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -1682,7 +1755,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -1716,7 +1789,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -1751,7 +1824,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -1786,7 +1859,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -1820,7 +1893,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -1857,7 +1930,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -1894,7 +1967,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -1932,7 +2005,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -2033,16 +2106,16 @@
    "Jelena Klinovaja"
   ],
   "pi_notes": {
-   "Jelena Klinovaja": "★ PI of this offer"
+   "Jelena Klinovaja": "found while searching this PI's institution"
   },
   "topics": [
    "Theoretical & computational condensed matter (broad)",
    "Theory of quantum devices & qubits",
    "Topological superconductivity & Majorana modes"
   ],
-  "relevance": 60,
-  "relevance_reason": "This would be a good fit with Klinovaja as host, but no call is open now and the next opening date is estimated, not confirmed.",
-  "summary": "This is a 2-year independent postdoc fellowship hosted by a Basel Quantum Center PI. The 9th call (two fellows) opened on 2026-04-26 and closed on 2026-06-24. No later call has been announced. If the next call follows the same pattern it would open in spring 2027, but that is an estimate, not a published date.",
+  "relevance": 72,
+  "relevance_reason": "This prestigious quantum fellowship can be held in Klinovaja's group, but the 2026 call has closed and the next one is unconfirmed, though its timing would suit your March 2027 PhD.",
+  "summary": "This is an independent two-year fellowship hosted at Basel or Freiburg in quantum computation, simulation, sensing or quantum materials. Fellows choose their own research direction. The 9th call ran from 26 April to 24 June 2026 and is now closed, and the next call has not yet been announced; if it follows the 2026 timing, it would open around spring 2027. Applications go through AJO with a CV, a research statement of up to two pages and two reference letters. Applicants are strongly encouraged to contact a host PI, such as Klinovaja, and include their endorsement.",
   "eligibility": "Applicants must contact their chosen host PI at the Basel Quantum Center (or Freiburg) before applying, and need a CV, a research statement of up to 2 pages and two reference letters.",
   "duration": "2 years",
   "salary": null,
@@ -2059,9 +2132,9 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-10",
-  "last_seen": "2026-11-10",
-  "notified_status": null,
-  "notified_on": null
+  "last_seen": "2026-12-09",
+  "notified_status": "unknown",
+  "notified_on": "2026-12-09"
  },
  {
   "id": "06b1198f8ede",
@@ -2137,6 +2210,42 @@
   "fellowship_id": null,
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "cc3a1bb0840b",
+  "kind": "position",
+  "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors",
+  "institution": "Aalto University (School of Science)",
+  "country": "Finland",
+  "location": "Espoo, Finland",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theory of quantum devices & qubits"
+  ],
+  "relevance": 45,
+  "relevance_reason": "This post is about superconducting quantum processors, which fits your qubit-device interest, but the ad doesn't say whether it is a theory role and it may well be experimental.",
+  "summary": "Aalto's School of Science is hiring a postdoctoral researcher to work on autonomous superconducting quantum processors. The salary is 4256–4667 €/month. The listing doesn't give the duration, the deadline or the requirements, so check the full ad for those.",
+  "eligibility": null,
+  "duration": null,
+  "salary": "4256 to 4667 €/month",
+  "start_date": null,
+  "call_opens": null,
+  "deadline": null,
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "unknown",
+  "url": "https://www.timeshighereducation.com/unijobs/listing/418506/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+  "sources": [
+   "Times Higher Education Jobs"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -2275,7 +2384,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -2309,7 +2418,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "notified_status": null,
   "notified_on": null
  },
@@ -2334,9 +2443,9 @@
    "Theory of quantum devices & qubits",
    "Topological superconductivity & Majorana modes"
   ],
-  "relevance": 93,
-  "relevance_reason": "This is an open post in your listed PI's group, which works on your core topics (Majoranas, topological superconductivity, hybrid nanowires), and your PhD date (2027-03) falls within the 'expected within a year' rule.",
-  "summary": "This is a postdoc in the theory group led by Jelena Klinovaja and Daniel Loss. The posting covers topological condensed matter, spin qubits and quantum computing. It was updated on 2026-10-06, has a 2026-12-01 deadline, and says applications are considered until the positions are filled. Apply via AcademicJobsOnline with a CV, research statement, publication list, academic records, two reference letters and an optional cover letter. The posting gives no salary, duration or start date.",
+  "relevance": 95,
+  "relevance_reason": "This is a postdoc directly in the group of a PI on your list, working on topological superconductivity and Majoranas. Your expected March 2027 PhD falls within the 'expected within one year' rule, and the listing says applications are still considered until the posts are filled.",
+  "summary": "This is the open call for postdoctoral researchers in the group led by Jelena Klinovaja and Daniel Loss. Topics include topological condensed matter, spin qubits, spintronics, many-body physics and quantum computing. The AcademicJobsOnline listing gives a deadline of 1 December 2026 and was last updated on 6 October 2026. Screening is ongoing and applications are considered until the positions are filled, and the listing stays visible until 1 January 2027. Apply online with a CV, research statement, publication list, academic records and at least two reference letters.",
   "eligibility": "PhD in hand, or expected within one year (the candidate's March 2027 PhD date qualifies).",
   "duration": null,
   "salary": null,
@@ -2355,7 +2464,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-10",
+  "last_seen": "2026-12-09",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },

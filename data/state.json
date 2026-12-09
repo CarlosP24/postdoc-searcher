@@ -807,18 +807,46 @@
   "b546d434c1ba": "2026-12-08",
   "22abd6e305f8": "2026-12-08",
   "5724cdd72120": "2026-12-08",
-  "d8b19b490854": "2026-12-08"
+  "d8b19b490854": "2026-12-08",
+  "a671c554bf54": "2026-12-09",
+  "7abda3f22e0a": "2026-12-09",
+  "2af1841df1fa": "2026-12-09",
+  "dc2c5448dd07": "2026-12-09",
+  "0b3bfe225013": "2026-12-09",
+  "a7f9a77390fa": "2026-12-09",
+  "ca7950529c57": "2026-12-09",
+  "16c6a6008e6b": "2026-12-09",
+  "36d2e7d5885b": "2026-12-09",
+  "a514cda616a9": "2026-12-09",
+  "5e166e78b188": "2026-12-09",
+  "f690fe083318": "2026-12-09",
+  "c3e233993cb1": "2026-12-09",
+  "49dddd27487d": "2026-12-09",
+  "2a1833688f8e": "2026-12-09",
+  "fae8e5147d38": "2026-12-09",
+  "c4ee5ab8a256": "2026-12-09",
+  "1edbede72ad2": "2026-12-09",
+  "c5dee58cf9f2": "2026-12-09",
+  "4cec35aacd1f": "2026-12-09",
+  "99520d6ef964": "2026-12-09",
+  "37326cac4349": "2026-12-09",
+  "5ed49fef919d": "2026-12-09",
+  "cc3a1bb0840b": "2026-12-09",
+  "ec1e92cddb62": "2026-12-09",
+  "cb33e0b441ba": "2026-12-09",
+  "9dfb107fe4b3": "2026-12-09",
+  "bce12feaf312": "2026-12-09"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-08T16:54:50+00:00",
+   "checked": "2026-12-09T19:08:19+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-08T16:54:52+00:00",
+   "checked": "2026-12-09T19:08:21+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -833,17 +861,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-08T16:55:00+00:00",
+   "checked": "2026-12-09T19:08:30+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-12-08T16:55:05+00:00",
+   "checked": "2026-12-09T19:08:37+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-08T16:55:08+00:00",
+   "checked": "2026-12-09T19:08:38+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -853,40 +881,40 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-08T16:55:11+00:00",
+   "checked": "2026-12-09T19:08:41+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-08T16:54:52+00:00",
+   "checked": "2026-12-09T19:08:22+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-08T16:55:01+00:00",
+   "checked": "2026-12-09T19:08:31+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-12-08T16:55:13+00:00",
+   "checked": "2026-12-09T19:08:42+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "be285d4c68f8a5782210",
-   "checked": "2026-12-08T16:55:03+00:00",
+   "checked": "2026-12-09T19:08:36+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
   "pi:Karsten Flensberg": "2026-12-08T16:56:12+00:00",
-  "pi:Piet Brouwer": "2026-12-04T06:10:38+00:00",
+  "pi:Piet Brouwer": "2026-12-09T19:09:24+00:00",
   "pi:Bernard van Heck": "2026-12-06T14:36:34+00:00",
   "pi:Michael Wimmer": "2026-12-07T17:18:06+00:00",
   "pi:Anton Akhmerov": "2026-12-07T17:18:36+00:00",
   "pi:Martin Leijnse": "2026-12-08T16:57:04+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-05T14:32:27+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-05T14:33:34+00:00",
-  "topic:Quantum transport in mesoscopic systems": "2026-11-30T17:10:09+00:00",
+  "topic:Quantum transport in mesoscopic systems": "2026-12-09T19:10:21+00:00",
   "topic:Non-Hermitian physics & open quantum systems": "2026-12-05T14:34:46+00:00",
   "topic:Theory of quantum devices & qubits": "2026-12-07T17:19:39+00:00",
   "topic:Theoretical & computational condensed matter (broad)": "2026-11-29T14:26:51+00:00",
@@ -897,7 +925,7 @@
   "pi:Titus Neupert": "2026-12-06T14:34:13+00:00",
   "pi:Pascal Simon": "2026-12-06T14:34:54+00:00",
   "pi:Bruno Amorim": "2026-12-08T16:58:07+00:00",
-  "pi:Jelena Klinovaja": "2026-11-25T15:53:45+00:00"
+  "pi:Jelena Klinovaja": "2026-12-09T19:11:07+00:00"
  },
  "fellowships": {
   "msca-pf-ef": {
@@ -1025,20 +1053,20 @@
    ]
   },
   "branco-weiss": {
-   "checked": "2026-11-25T15:55:21+00:00",
+   "checked": "2026-12-09T19:11:39+00:00",
    "status": "open",
    "call_opens": null,
    "deadline": "2027-01-15",
    "dates_estimated": false,
-   "summary": "The call for the 2027 intake is open now, and the online portal closes on 15 January 2027 at 17:00 CET. The site does not say when the portal opened. Shortlisted candidates hear in May 2027, Zoom interviews with a Zurich panel run 7–9 June 2027, and fellows start between 1 October and 31 December 2027. Carlos does not appear eligible for this round because he must have passed his PhD defence by 15 January 2027, and his PhD is expected in March 2027. He should aim for the next call (2028 intake). Its deadline is not announced, but based on this cycle it will probably be around 15 January 2028. He would be well within the five-year limit after his PhD. One caveat: the programme wants projects that depart from the mainstream of their discipline and include engagement with society, so a standard Majorana or hybrid-device proposal would need a clearly unconventional angle.",
-   "eligibility": "You must officially hold a PhD (defence passed) by the deadline, 15 January 2027 for this round. The PhD must be no more than 5 years old on that date, extendable by up to 1 year only for parental leave or illness. You must not hold, or have held, a faculty-equivalent or permanent academic post, and you need an outstanding scientific record. The project can be in any field but must depart from the mainstream of the discipline, and the proposal must show willingness to engage with social, cultural, political or economic issues. The rules set no nationality or mobility restriction on where you come from. You must be able to travel to the Greater Zurich Area for the annual symposium. Your chosen mentor can back only one candidate per round. The fellowship is run from ETH Zurich, and you can carry out the project at a host institution anywhere in the world. Carlos is not eligible for the 2027 round (PhD expected 2027-03) but should be for the 2028 round.",
-   "duration": "Up to 5 years. The first 2.5 years are a \"pioneer phase\", reviewed with a site visit before the end of year 2. If the review is positive, the remaining 2.5 years are an \"exploitation phase\". The fellowship continues if the fellow takes up a faculty post after the first year.",
-   "funding": "Up to CHF 600,000 over up to 5 years. It covers all legitimate research costs, including the fellow's salary, equipment, travel, consumables and staff.",
-   "url": "https://brancoweissfellowship.org/eligibility",
+   "summary": "The 2027 call is open now. Registration and applications go through the online portal, and the deadline is 15 January 2027 at 5 p.m. CET. Shortlisted candidates hear in May 2027, interviews by Zoom are on 7–9 June 2027, and fellows start between 1 October and 31 December 2027. The fellowship lasts up to 5 years with up to CHF 600,000 for salary and research costs. It is designed for high-risk projects outside the mainstream of a field, combined with engagement with society. Carlos does NOT appear eligible this round: you must officially hold your PhD (defence passed) by 15 January 2027, and his PhD is expected in March 2027. The next realistic cycle is the 2028 intake. By analogy with this cycle, its deadline would be around mid-January 2028 (estimated, not announced). He would then be well within the 5-year post-PhD limit. A further caveat: the Branco Weiss explicitly does not fund mainstream projects that other funders would support, so a standard Majorana/hybrid-nanowire theory proposal would probably not fit. He would need an unconventional, interdisciplinary angle.",
+   "eligibility": "You must hold your PhD (defence passed) by the application deadline (15 Jan 2027 for this round), and obtained it no more than 5 years earlier. Only parental leave or illness/accident can extend this, by up to 1 year in total. You must not hold or have held a faculty-equivalent or permanent academic post. You need an outstanding track record, a project that departs from the mainstream of your discipline, and willingness to engage with social, cultural, political or economic issues. The fellowship is open to any field and any nationality. There is no mobility rule beyond being able to travel to the Zurich area for the annual symposium. Your chosen mentor/host may support only one candidate per round.",
+   "duration": "Up to 5 years: a 2.5-year pioneer phase, a review/site visit before the end of year 2, then a 2.5-year exploitation phase. The fellowship continues if you take up a faculty post after year 1.",
+   "funding": "Up to CHF 600,000 over up to 5 years. It can cover your salary and research costs (equipment, travel, consumables, personnel).",
+   "url": "https://brancoweissfellowship.org/eligibility-duration-and-funding/",
    "sources": [
     "https://brancoweissfellowship.org/",
-    "https://brancoweissfellowship.org/eligibility",
-    "https://brancoweissfellowship.org/timelines"
+    "https://brancoweissfellowship.org/eligibility-duration-and-funding/",
+    "https://brancoweissfellowship.org/timelines/"
    ]
   },
   "ramon-areces-abroad": {
@@ -3120,6 +3148,63 @@
     "backend": "claude-code"
    },
    "open_total": 32
+  },
+  {
+   "date": "2026-12-09T19:06:50+00:00",
+   "ai_enabled": true,
+   "raw_items": 224,
+   "candidates": 5,
+   "triaged": 5,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Piet Brouwer",
+     "found": 2,
+     "notes": "I found no open postdoc position in Piet Brouwer's group. The two options listed are fellowships you would apply for with Brouwer as host, and neither has a confirmed date: the MSCA call (opening and deadline) and the Humboldt fellowship (rolling, but salary not checked).\n\n- **Last postdoc post:**…"
+    },
+    {
+     "task": "topic:Quantum transport in mesoscopic systems",
+     "found": 1,
+     "notes": "I found only one new posting that is open and checked, and it is a weak fit. I used 5 searches and 4 page fetches. Few theory postdocs focused on mesoscopic or quantum transport are advertised right now; most hits were experimental roles or had already closed.\n\nLeads I could not confirm:\n1) QuTech…"
+    },
+    {
+     "task": "pi:Jelena Klinovaja",
+     "found": 3,
+     "notes": "1. Klinovaja group postdoc (the call you already knew about): the new information is a deadline. The listing (academicjobsonline.org/ajo/jobs/21540) gives 1 December 2026, which has already passed. It also says applications are considered until the positions are filled, the listing stays visible un…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "branco-weiss",
+     "status": "open",
+     "deadline": "2027-01-15"
+    }
+   ],
+   "new_positions": 3,
+   "emailed": 1,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "notified_via": [
+    "github"
+   ],
+   "ai": {
+    "requests": 5,
+    "input_tokens": 38,
+    "output_tokens": 11454,
+    "cache_read_tokens": 135399,
+    "cache_write_tokens": 44814,
+    "web_searches": 10,
+    "web_fetches": 0,
+    "cost_usd": 0.7475,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
   }
  ]
 }
