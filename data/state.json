@@ -835,18 +835,41 @@
   "ec1e92cddb62": "2026-12-09",
   "cb33e0b441ba": "2026-12-09",
   "9dfb107fe4b3": "2026-12-09",
-  "bce12feaf312": "2026-12-09"
+  "bce12feaf312": "2026-12-09",
+  "930d6337d92d": "2026-12-10",
+  "c4358f63bc85": "2026-12-10",
+  "fca7a2b3c42b": "2026-12-10",
+  "f93f0c8fd52f": "2026-12-10",
+  "eb79ed492373": "2026-12-10",
+  "06e2f8292376": "2026-12-10",
+  "68f16c5c8dda": "2026-12-10",
+  "c1a11048047b": "2026-12-10",
+  "1a073555c630": "2026-12-10",
+  "b1e2b7822da7": "2026-12-10",
+  "39be653ca2a4": "2026-12-10",
+  "e3f2f852e3d4": "2026-12-10",
+  "53b81d72af4a": "2026-12-10",
+  "e1f872a7d7f6": "2026-12-10",
+  "d8cf6bbfbf54": "2026-12-10",
+  "71d96e5aa15c": "2026-12-10",
+  "c386821d994c": "2026-12-10",
+  "96d5bbde505d": "2026-12-10",
+  "ef7fb1f7bed7": "2026-12-10",
+  "04a5b4f58882": "2026-12-10",
+  "a71276b1d7f6": "2026-12-10",
+  "7a210086b98b": "2026-12-10",
+  "ff8b57acd376": "2026-12-10"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-09T19:08:19+00:00",
+   "checked": "2026-12-10T21:01:35+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-09T19:08:21+00:00",
+   "checked": "2026-12-10T21:01:36+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -861,17 +884,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-09T19:08:30+00:00",
+   "checked": "2026-12-10T21:01:43+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-12-09T19:08:37+00:00",
+   "checked": "2026-12-10T21:02:02+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-09T19:08:38+00:00",
+   "checked": "2026-12-10T21:02:05+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -881,12 +904,12 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-09T19:08:41+00:00",
+   "checked": "2026-12-10T21:02:07+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-09T19:08:22+00:00",
+   "checked": "2026-12-10T21:01:36+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
@@ -896,20 +919,20 @@
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-12-09T19:08:42+00:00",
+   "checked": "2026-12-10T21:02:08+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
-   "hash": "be285d4c68f8a5782210",
-   "checked": "2026-12-09T19:08:36+00:00",
+   "hash": "a3a22fbd3ce27fe7f039",
+   "checked": "2026-12-10T21:02:01+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
   "pi:Karsten Flensberg": "2026-12-08T16:56:12+00:00",
   "pi:Piet Brouwer": "2026-12-09T19:09:24+00:00",
-  "pi:Bernard van Heck": "2026-12-06T14:36:34+00:00",
-  "pi:Michael Wimmer": "2026-12-07T17:18:06+00:00",
+  "pi:Bernard van Heck": "2026-12-10T21:03:06+00:00",
+  "pi:Michael Wimmer": "2026-12-10T21:05:30+00:00",
   "pi:Anton Akhmerov": "2026-12-07T17:18:36+00:00",
   "pi:Martin Leijnse": "2026-12-08T16:57:04+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-05T14:32:27+00:00",
@@ -917,7 +940,7 @@
   "topic:Quantum transport in mesoscopic systems": "2026-12-09T19:10:21+00:00",
   "topic:Non-Hermitian physics & open quantum systems": "2026-12-05T14:34:46+00:00",
   "topic:Theory of quantum devices & qubits": "2026-12-07T17:19:39+00:00",
-  "topic:Theoretical & computational condensed matter (broad)": "2026-11-29T14:26:51+00:00",
+  "topic:Theoretical & computational condensed matter (broad)": "2026-12-10T21:04:26+00:00",
   "pi:Fabian Hassler": "2026-11-30T17:11:52+00:00",
   "pi:Felix von Oppen": "2026-12-03T05:20:39+00:00",
   "pi:Annica Black-Schaffer": "2026-12-04T06:09:01+00:00",
@@ -1070,23 +1093,23 @@
    ]
   },
   "ramon-areces-abroad": {
-   "checked": "2026-11-26T15:35:09+00:00",
+   "checked": "2026-12-10T21:06:18+00:00",
    "status": "upcoming",
    "call_opens": "2027-01",
    "deadline": "2027-02",
    "dates_estimated": true,
-   "summary": "The 2026-2027 call (XXXVIII, Ciencias de la Vida y de la Materia, which includes Physics) ran from 21 January to 23 February 2026 (BOE 21/01/2026) and is now closed. Grants under it run from 1 October 2026 to 30 September 2027. The next call (XXXIX, 2027-2028) is not announced yet. Based on past cycles (27 Jan to 3 Mar 2025; 21 Jan to 23 Feb 2026), it should open in late January 2027 and close in late February or early March 2027. Carlos meets the Spanish-nationality rule and has not had a long stay abroad. However, applicants must already hold the PhD when they apply, and his is expected in March 2027, so he is likely not eligible for the 2027 call unless he defends before the deadline. His realistic target is the 2028 call (around January to March 2028), with a host such as Flensberg's group in Copenhagen.",
-   "eligibility": "Spanish nationality. Must hold the PhD when applying. Must know English or the host country's language. The grant is meant for a first postdoctoral stay abroad: under the 2025 rules, anyone who had already spent a year or more abroad was excluded. Requires an acceptance or invitation letter from a foreign university or research centre. Fields: Biomedicine, Physics and Mathematics, Chemistry, Biosphere Preservation. No limit on years since the PhD was found.",
-   "duration": "1 year, renewable for a second year on request with a favourable report from the Foundation's Scientific Council (October to September academic year)",
-   "funding": "Monthly stipend (amount not confirmed in the sources found) plus a return economy flight paid by the Foundation; insurance not confirmed",
-   "url": "https://www.fundacionareces.es/fundacionareces/es/tratarAplicacionConvocatoria.do",
+   "summary": "The call is closed now. The last edition (XXXVIII, academic year 2026-27; Biomedicine, Physics & Mathematics, Chemistry, Preservation of the Biosphere) was published in the BOE on 2026-01-21 and accepted applications until 2026-02-23. Awards were made in May 2026 for grants running 1 Oct 2026–30 Sep 2027. No XXXIX call (2027-28) has been announced. Earlier editions were published in January or March (BOE 2025-01-24, 2026-01-21; university notices in March 2023 and March 2024), so the next call is estimated to open around late January 2027 with a deadline in late February or March 2027. Each grant lasts 1 year and can be extended by a second year. It pays €2,800 net per month plus one round-trip economy flight per year and travel/medical insurance. The host must provide an acceptance letter that also confirms no bench fees. Carlos meets the Spanish-nationality and first-postdoc mobility rules, since he has had only a short research visit abroad. But the call requires the PhD to be held when applying, and his defence is expected in March 2027, probably after the estimated deadline. So he is likely ineligible for the 2027 call unless he defends earlier, and would be a strong fit for the 2028 call (for example, with Flensberg in Copenhagen as host).",
+   "eligibility": "Spanish nationality. PhD held at the time of application, with preference for PhDs from the previous ~4 years (2022–2026 in the last call, counted from the defence date). No more than 1 year spent abroad before 30 June of the call year (intended for a first postdoctoral stay). Excellent English or host-country language. The grant cannot be combined with other grants, funding or loans. Selection is by CV, quality of the host centre and supervisor, and an online interview.",
+   "duration": "1 year (October–September), extendable to a 2nd year on request and with a favourable report from the Scientific Council",
+   "funding": "€2,800 net/month plus one round-trip economy flight per year (via the Foundation's travel agency) and travel/medical insurance. No bench fees may be charged by the host.",
+   "url": "https://www.becas.com/fundacion-ramon-areces/becas-ramon-areces-estudios-postdoctorales-ampliacion-extranjero-ciencias-de-vida-y-materia",
    "sources": [
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-1428",
+    "https://www.fundacionareces.es/",
     "https://boe.es/boe/dias/2026/01/21/pdfs/BOE-B-2026-1428.pdf",
+    "https://boe.es/boe/dias/2025/01/24/pdfs/BOE-B-2025-2180.pdf",
     "https://www.becas.com/fundacion-ramon-areces/becas-ramon-areces-estudios-postdoctorales-ampliacion-extranjero-ciencias-de-vida-y-materia",
-    "https://www.fundacionareces.es/fundacionareces/becas-fundacion-ramon-areces-para-estudios-postdoctorales-xxxvii-convocatoria-para-ampliacion-de-estudios-en-el-extranjero-en-ciencias-de-la-vida.html",
-    "https://www.injuve.es/en/convocatorias/becas/becas-fundacion-ramon-areces-para-estudios-postdoctorales-xxxvii-convocatoria-para-ampliacion-de-estudios-en-el-extranjero-en-ciencias-de-la-vida-y-de-la-materia",
-    "https://www.fundacionareces.es/fundacionareces/es/tratarAplicacionConvocatoria.do"
+    "https://canal.ugr.es/wp-content/uploads/2024/03/BG7FRAEstudios-Postdoctorales-Extranjero-Ciencias-Vida070324.pdf",
+    "https://canal.ugr.es/wp-content/uploads/2023/03/BG7FRAestudios-postdoctorales-en-el-extranjero060323.pdf"
    ]
   },
   "martin-escudero-abroad": {
@@ -3205,6 +3228,61 @@
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2026-12-10T21:00:12+00:00",
+   "ai_enabled": true,
+   "raw_items": 238,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 1,
+   "search_tasks": [
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "I didn't find any open postdoc position in Bernard van Heck's group. He is an Associate Professor in Sapienza's Physics Department (since 2025). I couldn't read his group website (roma1.infn.it/~vanheckb) because of an SSL certificate error over both https and http, so a jobs notice there may have…"
+    },
+    {
+     "task": "topic:Theoretical & computational condensed matter (broad)",
+     "found": 3,
+     "notes": "I found three openings within the search budget (5 searches, 4 fetches), and none is a perfect fit:\n\n- **NCCR SPIN Fellowship (Basel), relevance 78:** the strongest match. The deadline is 2026-12-31, so apply soon. This is separate from the Klinovaja open call you already know about.\n- **TU Munich…"
+    },
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 0,
+     "notes": "No new postdoc openings or fellowships to report in Michael Wimmer's group at QuTech / TU Delft as of 2026-12-10. The only theory match is the one you already have: \"Postdoc researcher in spin-based platforms\" (https://qutech.nl/vacancy/postdoc-researcher-in-spin-based-platforms/). It is a theory p…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "ramon-areces-abroad",
+     "status": "upcoming",
+     "deadline": "2027-02"
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://materials-theory.physics.uu.se/black-schaffer/: HTTPSConnectionPool(host='materials-theory.physics.uu.se', port=443): Max retries exceeded with url: /black-schaffer/ (Caused by ConnectTimeout…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 56,
+    "output_tokens": 12362,
+    "cache_read_tokens": 254413,
+    "cache_write_tokens": 56003,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.9582,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 36
   }
  ]
 }

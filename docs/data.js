@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-09T19:11:41+00:00",
+ "generated_at": "2026-12-10T21:06:18+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -262,6 +262,43 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
+   "id": "ec1e92cddb62",
+   "kind": "position",
+   "title": "Postdoctoral Research Associate in Non-Equilibrium Many-Body Physics",
+   "institution": "King's College London (Department of Mathematics)",
+   "country": "United Kingdom",
+   "location": "London, UK",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Non-Hermitian physics & open quantum systems",
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 55,
+   "relevance_reason": "This is a theory postdoc in non-equilibrium many-body physics, a field next to yours where your open-systems and numerical skills could carry over.",
+   "summary": "King's College London's Department of Mathematics is hiring a postdoctoral research associate in non-equilibrium many-body physics. The salary is £46,004–£50,941 a year, including London Weighting. Apply through jobs.ac.uk by 2027-01-10. The listing doesn't give the duration or the requirements.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "£46,004 to £50,941\n                                    per annum, including London Weighting Allowance",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2027-01-10",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://www.jobs.ac.uk/job/DTX453/postdoctoral-research-associate-in-non-equilibrium-many-body-physics",
+   "sources": [
+    "jobs.ac.uk"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "0530a2ff4214",
    "kind": "position",
    "title": "Research Fellows in Quantum Many-Body Physics",
@@ -416,6 +453,42 @@ window.POSTDOC_DATA = {
    "fellowship_id": null,
    "first_seen": "2026-11-06",
    "last_seen": "2026-11-06",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "5d68e82b19a7",
+   "kind": "position",
+   "title": "Postdoctoral Researcher in Quantum Information and Open Quantum Systems (NCN SONATA project DyResQ)",
+   "institution": "Nicolaus Copernicus University (UMK), Toruń",
+   "country": "Poland",
+   "location": "Toruń, Poland",
+   "pi": "Giovanni Scala",
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Non-Hermitian physics & open quantum systems"
+   ],
+   "relevance": 45,
+   "relevance_reason": "The open-quantum-systems theory overlaps with your non-Hermitian interests, but the focus is quantum information rather than mesoscopic transport, and the 2027-02 start comes before your expected PhD date of 2027-03.",
+   "summary": "Theory postdoc on the NCN-funded project 'Dynamical Resources of Multipartite Quantum Systems'. It covers noisy and non-Markovian open-system dynamics, multipartite entanglement and resource theories. The contract runs 12 months, extendable to 36, at 210,000 PLN gross per year, starting 1 February 2027. Apply through the official UMK announcement; contact giosca@umk.pl for details.",
+   "eligibility": "PhD (or close to obtaining one) in theoretical or mathematical physics or a related field; strong background in quantum theory; analytical and/or numerical experience",
+   "duration": "12 months initially, extendable to 36 months",
+   "salary": "210,000 PLN gross per year",
+   "start_date": "2027-02-01",
+   "call_opens": null,
+   "deadline": "2026-12-20",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://www.umk.pl/en/jobs/?task=offer&action=one&id=5014",
+   "sources": [
+    "Web search (topic: Quantum transport in mesoscopic systems)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
    "notified_status": null,
    "notified_on": null
   },
@@ -602,7 +675,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -688,12 +761,13 @@ window.POSTDOC_DATA = {
     "Web search (pi: Jelena Klinovaja)",
     "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
     "Web search (topic: Non-Hermitian physics & open quantum systems)",
+    "Web search (topic: Theoretical & computational condensed matter (broad))",
     "Web search (topic: Theory of quantum devices & qubits)",
     "Web search (topic: Topological superconductivity & Majorana modes)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": "rolling",
    "notified_on": "2026-11-10"
   },
@@ -852,7 +926,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -929,7 +1003,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -994,7 +1068,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1059,7 +1133,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1106,25 +1180,25 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-   "summary": "The 2026-2027 call (XXXVIII, Ciencias de la Vida y de la Materia, which includes Physics) ran from 21 January to 23 February 2026 (BOE 21/01/2026) and is now closed. Grants under it run from 1 October 2026 to 30 September 2027. The next call (XXXIX, 2027-2028) is not announced yet. Based on past cycles (27 Jan to 3 Mar 2025; 21 Jan to 23 Feb 2026), it should open in late January 2027 and close in late February or early March 2027. Carlos meets the Spanish-nationality rule and has not had a long stay abroad. However, applicants must already hold the PhD when they apply, and his is expected in March 2027, so he is likely not eligible for the 2027 call unless he defends before the deadline. His realistic target is the 2028 call (around January to March 2028), with a host such as Flensberg's group in Copenhagen.",
-   "eligibility": "Spanish nationality. Must hold the PhD when applying. Must know English or the host country's language. The grant is meant for a first postdoctoral stay abroad: under the 2025 rules, anyone who had already spent a year or more abroad was excluded. Requires an acceptance or invitation letter from a foreign university or research centre. Fields: Biomedicine, Physics and Mathematics, Chemistry, Biosphere Preservation. No limit on years since the PhD was found.",
-   "duration": "1 year, renewable for a second year on request with a favourable report from the Foundation's Scientific Council (October to September academic year)",
-   "salary": "Monthly stipend (amount not confirmed in the sources found) plus a return economy flight paid by the Foundation; insurance not confirmed",
+   "summary": "The call is closed now. The last edition (XXXVIII, academic year 2026-27; Biomedicine, Physics & Mathematics, Chemistry, Preservation of the Biosphere) was published in the BOE on 2026-01-21 and accepted applications until 2026-02-23. Awards were made in May 2026 for grants running 1 Oct 2026–30 Sep 2027. No XXXIX call (2027-28) has been announced. Earlier editions were published in January or March (BOE 2025-01-24, 2026-01-21; university notices in March 2023 and March 2024), so the next call is estimated to open around late January 2027 with a deadline in late February or March 2027. Each grant lasts 1 year and can be extended by a second year. It pays €2,800 net per month plus one round-trip economy flight per year and travel/medical insurance. The host must provide an acceptance letter that also confirms no bench fees. Carlos meets the Spanish-nationality and first-postdoc mobility rules, since he has had only a short research visit abroad. But the call requires the PhD to be held when applying, and his defence is expected in March 2027, probably after the estimated deadline. So he is likely ineligible for the 2027 call unless he defends earlier, and would be a strong fit for the 2028 call (for example, with Flensberg in Copenhagen as host).",
+   "eligibility": "Spanish nationality. PhD held at the time of application, with preference for PhDs from the previous ~4 years (2022–2026 in the last call, counted from the defence date). No more than 1 year spent abroad before 30 June of the call year (intended for a first postdoctoral stay). Excellent English or host-country language. The grant cannot be combined with other grants, funding or loans. Selection is by CV, quality of the host centre and supervisor, and an online interview.",
+   "duration": "1 year (October–September), extendable to a 2nd year on request and with a favourable report from the Scientific Council",
+   "salary": "€2,800 net/month plus one round-trip economy flight per year (via the Foundation's travel agency) and travel/medical insurance. No bench fees may be charged by the host.",
    "start_date": null,
    "call_opens": "2027-01",
    "deadline": "2027-02",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-11-26T15:35:09+00:00",
+   "dates_checked": "2026-12-10T21:06:18+00:00",
    "status": "upcoming",
-   "url": "https://www.fundacionareces.es/fundacionareces/es/tratarAplicacionConvocatoria.do",
+   "url": "https://www.becas.com/fundacion-ramon-areces/becas-ramon-areces-estudios-postdoctorales-ampliacion-extranjero-ciencias-de-vida-y-materia",
    "sources": [
     "fellowship catalog",
     "web check"
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1373,7 +1447,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1456,7 +1530,7 @@ window.POSTDOC_DATA = {
    ],
    "relevance": 85,
    "relevance_reason": "You'd write a prestigious independent fellowship with a listed PI whose work on Majoranas and Andreev qubits is close to your full-shell nanowire research, and the 2027 call timing fits your expected PhD date.",
-   "summary": "This is a self-written Marie Skłodowska-Curie European Postdoctoral Fellowship, with Bernard van Heck (now Associate Professor at Sapienza) as host supervisor. It funds 12-24 months at the standard MSCA living, mobility and family allowances. The 2027 call has not been officially announced yet. Going by past cycles it should open around April 2027 and close around early-mid September 2027. Sapienza's International Research Office runs an MSCA-PF Grant Writing Lab and info days for applicants who choose Sapienza as host. First step is to email van Heck (bernard.vanheck@uniroma1.it) to agree a joint project.",
+   "summary": "This is an individual Marie Skłodowska-Curie Postdoctoral Fellowship (European Fellowship, 1–2 years), applied for jointly with a host supervisor. Here the host would be Bernard van Heck at Sapienza Physics. Sapienza's Grant Office runs support for applicants who choose Sapienza as host: an MSCA-PF workshop in April and a Grant Writing Lab in May (2026 edition). Sapienza has not yet published dates for the next call. The candidate should contact van Heck (bernard.vanheck@uniroma1.it) to agree on a project, and Sapienza's international research office (ricercainternazionale@uniroma1.it) for help with the application.",
    "eligibility": "PhD awarded by the call deadline; at most 8 years since PhD; MSCA mobility rule: no residence or main activity in Italy for more than 12 months in the 36 months before the deadline. Carlos (PhD expected 2027-03, has lived in Spain) should meet these.",
    "duration": "12-24 months (European Fellowship, standard MSCA-PF rules)",
    "salary": null,
@@ -1473,7 +1547,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-12-10",
    "notified_status": "upcoming",
    "notified_on": "2026-11-11"
   },
@@ -1616,7 +1690,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -1651,7 +1725,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -1686,7 +1760,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -1720,7 +1794,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -1755,7 +1829,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -1790,7 +1864,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -1824,7 +1898,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -1861,7 +1935,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -1898,7 +1972,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -1936,7 +2010,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -2145,6 +2219,42 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
+   "id": "cc3a1bb0840b",
+   "kind": "position",
+   "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors",
+   "institution": "Aalto University (School of Science)",
+   "country": "Finland",
+   "location": "Espoo, Finland",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theory of quantum devices & qubits"
+   ],
+   "relevance": 45,
+   "relevance_reason": "This post is about superconducting quantum processors, which fits your qubit-device interest, but the ad doesn't say whether it is a theory role and it may well be experimental.",
+   "summary": "Aalto's School of Science is hiring a postdoctoral researcher to work on autonomous superconducting quantum processors. The salary is 4256–4667 €/month. The listing doesn't give the duration, the deadline or the requirements, so check the full ad for those.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "4256 to 4667 €/month",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418506/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "sources": [
+    "Times Higher Education Jobs"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "46d6183b49a6",
    "kind": "position",
    "title": "Research Fellow in Quantum Electronic Structure Theory",
@@ -2279,7 +2389,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -2313,7 +2423,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -2484,7 +2594,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -2742,111 +2852,39 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
-   "id": "cc3a1bb0840b",
+   "id": "0e09f9da9d74",
    "kind": "position",
-   "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors",
-   "institution": "Aalto University (School of Science)",
-   "country": "Finland",
-   "location": "Espoo, Finland",
-   "pi": null,
+   "title": "Research Associate in Theoretical Condensed Matter Physics (QQQS programme)",
+   "institution": "University of Cambridge, Cavendish Laboratory, Theory of Condensed Matter group",
+   "country": "United Kingdom",
+   "location": "Cambridge, UK",
+   "pi": "Nigel R. Cooper",
    "matched_pis": [],
    "pi_notes": {},
    "topics": [
-    "Theory of quantum devices & qubits"
+    "Theoretical & computational condensed matter (broad)",
+    "Non-Hermitian physics & open quantum systems"
    ],
-   "relevance": 45,
-   "relevance_reason": "This post is about superconducting quantum processors, which fits your qubit-device interest, but the ad doesn't say whether it is a theory role and it may well be experimental.",
-   "summary": "Aalto's School of Science is hiring a postdoctoral researcher to work on autonomous superconducting quantum processors. The salary is 4256–4667 €/month. The listing doesn't give the duration, the deadline or the requirements, so check the full ad for those.",
-   "eligibility": null,
-   "duration": null,
-   "salary": "4256 to 4667 €/month",
-   "start_date": null,
+   "relevance": 55,
+   "relevance_reason": "This is a strong many-body theory group with close experimental links, and the decoherence topic overlaps your open-systems interest, but the core focus is cold-atom quantum simulation rather than hybrid devices.",
+   "summary": "This is a two-year research associate post on the EPSRC Programme Grant 'Quantum Advantage in Quantitative Quantum Simulation'. Topics are quantum gases, topological order under decoherence and light-matter coupling, and experience working with experimental groups is desirable. The anticipated start is autumn 2027, and referees must be ready to provide references by 2027-01-08. Apply through the Cambridge recruitment system quoting reference KA51845.",
+   "eligibility": "PhD in Physics or closely related field (or near completion); expertise in quantum many-body theory.",
+   "duration": "2 years initially",
+   "salary": null,
+   "start_date": "2027-09",
    "call_opens": null,
    "deadline": null,
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
    "status": "unknown",
-   "url": "https://www.timeshighereducation.com/unijobs/listing/418506/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
+   "url": "https://freehire.me/jobs/research-associate-in-theoretical-condensed-matter-physics-university-of-cambridge-kdq3rn6r",
    "sources": [
-    "Times Higher Education Jobs"
+    "Web search (topic: Theoretical & computational condensed matter (broad))"
    ],
    "fellowship_id": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
-   "id": "ec1e92cddb62",
-   "kind": "position",
-   "title": "Postdoctoral Research Associate in Non-Equilibrium Many-Body Physics",
-   "institution": "King's College London (Department of Mathematics)",
-   "country": "United Kingdom",
-   "location": "London, UK",
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Non-Hermitian physics & open quantum systems",
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 55,
-   "relevance_reason": "This is a theory postdoc in non-equilibrium many-body physics, a field next to yours where your open-systems and numerical skills could carry over.",
-   "summary": "King's College London's Department of Mathematics is hiring a postdoctoral research associate in non-equilibrium many-body physics. The salary is £46,004–£50,941 a year, including London Weighting. Apply through jobs.ac.uk by 2027-01-10. The listing doesn't give the duration or the requirements.",
-   "eligibility": null,
-   "duration": null,
-   "salary": "£46,004 to £50,941\n                                    per annum, including London Weighting Allowance",
-   "start_date": null,
-   "call_opens": null,
-   "deadline": "2027-01-10",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "open",
-   "url": "https://www.jobs.ac.uk/job/DTX453/postdoctoral-research-associate-in-non-equilibrium-many-body-physics",
-   "sources": [
-    "jobs.ac.uk"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
-   "id": "5d68e82b19a7",
-   "kind": "position",
-   "title": "Postdoctoral Researcher in Quantum Information and Open Quantum Systems (NCN SONATA project DyResQ)",
-   "institution": "Nicolaus Copernicus University (UMK), Toruń",
-   "country": "Poland",
-   "location": "Toruń, Poland",
-   "pi": "Giovanni Scala",
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Non-Hermitian physics & open quantum systems"
-   ],
-   "relevance": 45,
-   "relevance_reason": "The open-quantum-systems theory overlaps with your non-Hermitian interests, but the focus is quantum information rather than mesoscopic transport, and the 2027-02 start comes before your expected PhD date of 2027-03.",
-   "summary": "Theory postdoc on the NCN-funded project 'Dynamical Resources of Multipartite Quantum Systems'. It covers noisy and non-Markovian open-system dynamics, multipartite entanglement and resource theories. The contract runs 12 months, extendable to 36, at 210,000 PLN gross per year, starting 1 February 2027. Apply through the official UMK announcement; contact giosca@umk.pl for details.",
-   "eligibility": "PhD (or close to obtaining one) in theoretical or mathematical physics or a related field; strong background in quantum theory; analytical and/or numerical experience",
-   "duration": "12 months initially, extendable to 36 months",
-   "salary": "210,000 PLN gross per year",
-   "start_date": "2027-02-01",
-   "call_opens": null,
-   "deadline": "2026-12-20",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "open",
-   "url": "https://www.umk.pl/en/jobs/?task=offer&action=one&id=5014",
-   "sources": [
-    "Web search (topic: Quantum transport in mesoscopic systems)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   }
@@ -2890,7 +2928,7 @@ window.POSTDOC_DATA = {
    "country": "Italy",
    "website": "https://www.roma1.infn.it/~vanheckb/",
    "priority": "high",
-   "last_searched": "2026-12-06T14:36:34+00:00"
+   "last_searched": "2026-12-10T21:03:06+00:00"
   },
   {
    "name": "Michael Wimmer",
@@ -2898,7 +2936,7 @@ window.POSTDOC_DATA = {
    "country": "Netherlands",
    "website": "https://www.tudelft.nl/staff/m.t.wimmer",
    "priority": "high",
-   "last_searched": "2026-12-07T17:18:06+00:00"
+   "last_searched": "2026-12-10T21:05:30+00:00"
   },
   {
    "name": "Anton Akhmerov",
@@ -2984,7 +3022,7 @@ window.POSTDOC_DATA = {
   },
   {
    "name": "Theoretical & computational condensed matter (broad)",
-   "last_searched": "2026-11-29T14:26:51+00:00"
+   "last_searched": "2026-12-10T21:04:26+00:00"
   },
   {
    "name": "Theory of quantum devices & qubits",
@@ -4991,6 +5029,61 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2026-12-10T21:00:12+00:00",
+   "ai_enabled": true,
+   "raw_items": 238,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 1,
+   "search_tasks": [
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "I didn't find any open postdoc position in Bernard van Heck's group. He is an Associate Professor in Sapienza's Physics Department (since 2025). I couldn't read his group website (roma1.infn.it/~vanheckb) because of an SSL certificate error over both https and http, so a jobs notice there may have…"
+    },
+    {
+     "task": "topic:Theoretical & computational condensed matter (broad)",
+     "found": 3,
+     "notes": "I found three openings within the search budget (5 searches, 4 fetches), and none is a perfect fit:\n\n- **NCCR SPIN Fellowship (Basel), relevance 78:** the strongest match. The deadline is 2026-12-31, so apply soon. This is separate from the Klinovaja open call you already know about.\n- **TU Munich…"
+    },
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 0,
+     "notes": "No new postdoc openings or fellowships to report in Michael Wimmer's group at QuTech / TU Delft as of 2026-12-10. The only theory match is the one you already have: \"Postdoc researcher in spin-based platforms\" (https://qutech.nl/vacancy/postdoc-researcher-in-spin-based-platforms/). It is a theory p…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "ramon-areces-abroad",
+     "status": "upcoming",
+     "deadline": "2027-02"
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://materials-theory.physics.uu.se/black-schaffer/: HTTPSConnectionPool(host='materials-theory.physics.uu.se', port=443): Max retries exceeded with url: /black-schaffer/ (Caused by ConnectTimeout…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 56,
+    "output_tokens": 12362,
+    "cache_read_tokens": 254413,
+    "cache_write_tokens": 56003,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.9582,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 36
   }
  ]
 };
