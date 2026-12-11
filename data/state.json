@@ -858,18 +858,36 @@
   "04a5b4f58882": "2026-12-10",
   "a71276b1d7f6": "2026-12-10",
   "7a210086b98b": "2026-12-10",
-  "ff8b57acd376": "2026-12-10"
+  "ff8b57acd376": "2026-12-10",
+  "7e1fa6ab7914": "2026-12-11",
+  "4e6885ef9a88": "2026-12-11",
+  "550a47df8fc7": "2026-12-11",
+  "689840b51053": "2026-12-11",
+  "e25c4c6867be": "2026-12-11",
+  "9523ebefd9be": "2026-12-11",
+  "c85680f8a6f8": "2026-12-11",
+  "a42e8a94fdd8": "2026-12-11",
+  "11f739f149b5": "2026-12-11",
+  "b3a5800b33d2": "2026-12-11",
+  "43b8e6987758": "2026-12-11",
+  "85a93c820d54": "2026-12-11",
+  "c2d75afd1e17": "2026-12-11",
+  "b2a110ddcfd7": "2026-12-11",
+  "bcdd0013282f": "2026-12-11",
+  "457432d85567": "2026-12-11",
+  "21b28036da08": "2026-12-11",
+  "d011b031f2ba": "2026-12-11"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-10T21:01:35+00:00",
+   "checked": "2026-12-11T22:08:21+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-10T21:01:36+00:00",
+   "checked": "2026-12-11T22:08:22+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -884,17 +902,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-10T21:01:43+00:00",
+   "checked": "2026-12-11T22:08:29+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-12-10T21:02:02+00:00",
+   "checked": "2026-12-11T22:08:33+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-10T21:02:05+00:00",
+   "checked": "2026-12-11T22:08:37+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -904,36 +922,36 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-10T21:02:07+00:00",
+   "checked": "2026-12-11T22:08:39+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-10T21:01:36+00:00",
+   "checked": "2026-12-11T22:08:23+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-09T19:08:31+00:00",
+   "checked": "2026-12-11T22:08:31+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-12-10T21:02:08+00:00",
+   "checked": "2026-12-11T22:08:41+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-10T21:02:01+00:00",
+   "checked": "2026-12-11T22:08:32+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
-  "pi:Karsten Flensberg": "2026-12-08T16:56:12+00:00",
+  "pi:Karsten Flensberg": "2026-12-11T22:11:08+00:00",
   "pi:Piet Brouwer": "2026-12-09T19:09:24+00:00",
   "pi:Bernard van Heck": "2026-12-10T21:03:06+00:00",
   "pi:Michael Wimmer": "2026-12-10T21:05:30+00:00",
-  "pi:Anton Akhmerov": "2026-12-07T17:18:36+00:00",
+  "pi:Anton Akhmerov": "2026-12-11T22:09:14+00:00",
   "pi:Martin Leijnse": "2026-12-08T16:57:04+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-05T14:32:27+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-05T14:33:34+00:00",
@@ -941,7 +959,7 @@
   "topic:Non-Hermitian physics & open quantum systems": "2026-12-05T14:34:46+00:00",
   "topic:Theory of quantum devices & qubits": "2026-12-07T17:19:39+00:00",
   "topic:Theoretical & computational condensed matter (broad)": "2026-12-10T21:04:26+00:00",
-  "pi:Fabian Hassler": "2026-11-30T17:11:52+00:00",
+  "pi:Fabian Hassler": "2026-12-11T22:10:07+00:00",
   "pi:Felix von Oppen": "2026-12-03T05:20:39+00:00",
   "pi:Annica Black-Schaffer": "2026-12-04T06:09:01+00:00",
   "pi:Michele Burrello": "2026-12-04T06:10:02+00:00",
@@ -1113,22 +1131,22 @@
    ]
   },
   "martin-escudero-abroad": {
-   "checked": "2026-11-27T15:24:17+00:00",
-   "status": "closed",
+   "checked": "2026-12-11T22:12:03+00:00",
+   "status": "upcoming",
    "call_opens": "2027-03",
    "deadline": "2027-04",
    "dates_estimated": true,
-   "summary": "The 2026 FUNDAME call for postdoctoral research grants at universities and centres abroad is closed. It offered 30 grants and ran from 2 March 2026 (09:00) to 17 April 2026; the deadline was then extended to 3 May 2026. Awards were announced at the end of September 2026 and grantees must start at the host centre in January–March 2027. The 2027 call has not been announced yet. If it follows past cycles, it should open in early March 2027 with a deadline in mid/late April 2027 (estimate). Carlos meets the formal requirements: he is Spanish, his PhD from a Spanish university is due in March 2027 (it only needs to be held by the award date), and he has not held a postdoc abroad for more than 12 months. However, the call only covers four thematic areas: Agriculture & livestock, Marine sciences, Health sciences and Food technology. Theoretical condensed matter physics is not one of them, so he is effectively not eligible unless future calls add physics.",
-   "eligibility": "Spanish nationality. A doctorate from a Spanish university (or a recognised/validated foreign one), or a health specialty title (MIR, BIR, FIR, PIR, QIR, RFIR), held by the award date. Admission to a foreign university or research centre for the requested period. Good command of the host country's language or another working language. Applicants must not have held another postdoctoral grant or contract abroad for more than 12 months. No explicit limit on years since PhD was found. Applicants choose one thematic area only, and the 2026 areas were Agriculture & livestock, Marine sciences, Health sciences and Food technology (physics is not included). Host PI role: provides proof of admission (acceptance letter) for the requested period.",
-   "duration": "12–24 months; start at the host centre in January–March of the year after the award (2027 for the 2026 call)",
-   "funding": "Monthly allowance that depends on the destination country (2026 rates): USA €3,600; UK €3,200; Switzerland €3,000; Canada €2,900; Germany, Denmark, Netherlands, France, Italy, Sweden, Norway, Finland, Belgium, Austria, Ireland €2,800. Plus a one-off travel and installation allowance of €3,100, and travel/health insurance paid by the foundation.",
+   "summary": "The FUNDAME call for research grants at universities and centres abroad is closed. fundame.org marks the 2026 call \"CONVOCATORIA CERRADA\". That call opened on 2026-03-02 and originally closed on 2026-04-17, later extended to 2026-05-03. The 2025 call closed on 2025-04-30. The next call has not been announced. Based on past cycles, it will probably open in early March 2027 with a deadline in April or early May 2027 (estimated). The 2026 call offered 30 grants of 12 to 24 months, with a monthly allowance of €2,000–3,600 depending on the destination country, a one-off €3,100 travel and setup allowance, and travel insurance. The call is restricted to four areas: agriculture and livestock, marine sciences, health sciences, and food technology. Carlos does not appear eligible because theoretical condensed-matter physics is outside these areas, even though he is a Spanish national. He also won't hold a PhD until March 2027, around the time the next call would open. This is a poor fit (relevance well below 40) unless a future call adds physics.",
+   "eligibility": "The 2026 call was limited to these areas: agriculture and livestock, marine sciences, health sciences, and food technology. The grants support research at foreign universities or research centres, and Spanish nationality is required according to prior knowledge. I could not confirm the PhD-date and nationality rules because the full bases PDF could not be read. The foreign host centre must accept the applicant, and the call requires any insurance the host demands.",
+   "duration": "12–24 months",
+   "funding": "€2,000–3,600 per month depending on the destination country, plus a one-off €3,100 travel and setup allowance and travel insurance (2026 call).",
    "url": "https://fundame.org/convocatoria-de-becas-de-investigacion-en-universidades-y-centros-en-el-extranjero-2026/",
    "sources": [
     "https://fundame.org/",
     "https://fundame.org/convocatoria-de-becas-de-investigacion-en-universidades-y-centros-en-el-extranjero-2026/",
     "https://www.upv.es/entidades/vinv/2026/03/16/becas-fundame-investigacion-en-universidades-y-centros-en-el-extranjero-2026",
     "https://www.becas.com/fundacion-alfonso-martin-escudero/becas-investigacion-universidades-o-centros-en-el-extranjero",
-    "https://www.uspceu.com/Portals/0/adam/Investigacion/4ubFYs3l9kSIhLXY35Y9PA/Archivo/Bases-Convocatoria BECAS FUNDAME.pdf"
+    "https://anque.es/wp-content/uploads/2025/03/Bases-becas-FUNDAME-2025-F.pdf"
    ]
   },
   "msca-pf-gf": {
@@ -3283,6 +3301,60 @@
     "backend": "claude-code"
    },
    "open_total": 36
+  },
+  {
+   "date": "2026-12-11T22:07:01+00:00",
+   "ai_enabled": true,
+   "raw_items": 230,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 1,
+     "notes": "I found no open postdoc vacancy in Anton Akhmerov's group. The group's join page (https://quantumtinkerer.tudelft.nl/join/) says: \"We do not have open positions at the moment.\" It also asks fellowship-funded applicants to contact Anton Akhmerov or Michael Wimmer with a CV and a short research state…"
+    },
+    {
+     "task": "pi:Fabian Hassler",
+     "found": 1,
+     "notes": "Fabian Hassler's group has no open postdoc position. Both the Institute for Quantum Information jobs pages (iqi.rwth-aachen.de/jobs and the older quantuminfo.physik.rwth-aachen.de job-openings page) show nothing from Hassler. The only Hassler posting found is a PhD ad from 2023, which has closed.…"
+    },
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 0,
+     "notes": "I found no open or upcoming postdoc in Karsten Flensberg's group (NBI condensed matter theory / QDev) as of 2026-12-11. I used all of my allowed searches (5 of 5) and all of my page fetches (4 of 4).\n\nWhat I found:\n(a) A 2024 NBI theory postdoc (nbi.ku.dk/Jobs/postdoc-in-theoretical-condensed-matte…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "martin-escudero-abroad",
+     "status": "upcoming",
+     "deadline": "2027-04"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 54,
+    "output_tokens": 10451,
+    "cache_read_tokens": 226976,
+    "cache_write_tokens": 46995,
+    "web_searches": 11,
+    "web_fetches": 0,
+    "cost_usd": 0.7784,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
   }
  ]
 }

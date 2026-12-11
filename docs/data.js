@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-10T21:06:18+00:00",
+ "generated_at": "2026-12-11T22:12:03+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -121,7 +121,7 @@ window.POSTDOC_DATA = {
     "Fabian Hassler"
    ],
    "pi_notes": {
-    "Fabian Hassler": "★ PI of this offer"
+    "Fabian Hassler": "found while searching this PI's institution"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -131,12 +131,12 @@ window.POSTDOC_DATA = {
    ],
    "relevance": 85,
    "relevance_reason": "This prestigious independent fellowship could be held in Hassler's Majorana/mesoscopics theory group, and the autumn-2027 start fits your expected March 2027 PhD. Ask ML4Q whether you can apply before defending, since that is still unclear.",
-   "summary": "Independent 2-year postdoctoral fellowship from the ML4Q Cluster of Excellence. It funds your position plus consumables and travel, held in an ML4Q host group of your choice (Aachen is a listed host city). The earliest start is autumn 2027. Up to two fellowships are funded centrally, with more if extra funding is available. Send one PDF to ml4q-office@uni-koeln.de by 2026-12-14 containing: research statement (max. 3 pages), statement on connections to the cluster (max. 0.5 page), CV (max. 2 pages), publication list with the top 3 highlighted, two referees, and the host group's name.",
+   "summary": "This is an independent 2-year postdoctoral fellowship hosted by an ML4Q group of your choice; it covers the position plus consumables and travel. Up to two fellowships are funded centrally, with more possible if extra funding becomes available. The earliest start is autumn 2027. Apply by 14 December 2026 with a single PDF sent to ml4q-office@uni-koeln.de. The PDF should contain a research statement (up to 3 pages), a statement on connections to the cluster (up to 0.5 page), a CV, a publication list, two referees and the name of the host group. You must discuss the application with the host group beforehand.",
    "eligibility": "Usually no more than 4 years since your PhD, with allowance for career breaks. You must agree on a host ML4Q group before applying. Not open to current or recent (within 3 years) ML4Q group members, or to anyone whose current or former (co-)supervisor is an ML4Q member.",
    "duration": "2 years",
    "salary": null,
    "start_date": "2027-09",
-   "call_opens": null,
+   "call_opens": "2026-10-15",
    "deadline": "2026-12-14",
    "rolling": false,
    "dates_estimated": false,
@@ -148,7 +148,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-11",
    "notified_status": "open",
    "notified_on": "2026-11-07"
   },
@@ -625,7 +625,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "open",
+   "status": "closed",
    "url": "https://www.jobs.ac.uk/job/DTJ793/research-fellow",
    "sources": [
     "jobs.ac.uk"
@@ -675,7 +675,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -926,7 +926,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -1003,7 +1003,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1050,16 +1050,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-   "summary": "The 2026 FUNDAME call for postdoctoral research grants at universities and centres abroad is closed. It offered 30 grants and ran from 2 March 2026 (09:00) to 17 April 2026; the deadline was then extended to 3 May 2026. Awards were announced at the end of September 2026 and grantees must start at the host centre in January–March 2027. The 2027 call has not been announced yet. If it follows past cycles, it should open in early March 2027 with a deadline in mid/late April 2027 (estimate). Carlos meets the formal requirements: he is Spanish, his PhD from a Spanish university is due in March 2027 (it only needs to be held by the award date), and he has not held a postdoc abroad for more than 12 months. However, the call only covers four thematic areas: Agriculture & livestock, Marine sciences, Health sciences and Food technology. Theoretical condensed matter physics is not one of them, so he is effectively not eligible unless future calls add physics.",
-   "eligibility": "Spanish nationality. A doctorate from a Spanish university (or a recognised/validated foreign one), or a health specialty title (MIR, BIR, FIR, PIR, QIR, RFIR), held by the award date. Admission to a foreign university or research centre for the requested period. Good command of the host country's language or another working language. Applicants must not have held another postdoctoral grant or contract abroad for more than 12 months. No explicit limit on years since PhD was found. Applicants choose one thematic area only, and the 2026 areas were Agriculture & livestock, Marine sciences, Health sciences and Food technology (physics is not included). Host PI role: provides proof of admission (acceptance letter) for the requested period.",
-   "duration": "12–24 months; start at the host centre in January–March of the year after the award (2027 for the 2026 call)",
-   "salary": "Monthly allowance that depends on the destination country (2026 rates): USA €3,600; UK €3,200; Switzerland €3,000; Canada €2,900; Germany, Denmark, Netherlands, France, Italy, Sweden, Norway, Finland, Belgium, Austria, Ireland €2,800. Plus a one-off travel and installation allowance of €3,100, and travel/health insurance paid by the foundation.",
+   "summary": "The FUNDAME call for research grants at universities and centres abroad is closed. fundame.org marks the 2026 call \"CONVOCATORIA CERRADA\". That call opened on 2026-03-02 and originally closed on 2026-04-17, later extended to 2026-05-03. The 2025 call closed on 2025-04-30. The next call has not been announced. Based on past cycles, it will probably open in early March 2027 with a deadline in April or early May 2027 (estimated). The 2026 call offered 30 grants of 12 to 24 months, with a monthly allowance of €2,000–3,600 depending on the destination country, a one-off €3,100 travel and setup allowance, and travel insurance. The call is restricted to four areas: agriculture and livestock, marine sciences, health sciences, and food technology. Carlos does not appear eligible because theoretical condensed-matter physics is outside these areas, even though he is a Spanish national. He also won't hold a PhD until March 2027, around the time the next call would open. This is a poor fit (relevance well below 40) unless a future call adds physics.",
+   "eligibility": "The 2026 call was limited to these areas: agriculture and livestock, marine sciences, health sciences, and food technology. The grants support research at foreign universities or research centres, and Spanish nationality is required according to prior knowledge. I could not confirm the PhD-date and nationality rules because the full bases PDF could not be read. The foreign host centre must accept the applicant, and the call requires any insurance the host demands.",
+   "duration": "12–24 months",
+   "salary": "€2,000–3,600 per month depending on the destination country, plus a one-off €3,100 travel and setup allowance and travel insurance (2026 call).",
    "start_date": null,
    "call_opens": "2027-03",
    "deadline": "2027-04",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-11-27T15:24:17+00:00",
+   "dates_checked": "2026-12-11T22:12:03+00:00",
    "status": "upcoming",
    "url": "https://fundame.org/convocatoria-de-becas-de-investigacion-en-universidades-y-centros-en-el-extranjero-2026/",
    "sources": [
@@ -1068,7 +1068,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1133,7 +1133,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1198,7 +1198,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1360,7 +1360,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-11",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1447,7 +1447,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1690,7 +1690,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -1725,7 +1725,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -1760,7 +1760,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -1794,7 +1794,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -1829,7 +1829,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -1864,7 +1864,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -1898,7 +1898,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -1935,7 +1935,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -1972,7 +1972,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -2010,7 +2010,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -2178,6 +2178,43 @@ window.POSTDOC_DATA = {
    "fellowship_id": null,
    "first_seen": "2026-11-09",
    "last_seen": "2026-11-09",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "0e09f9da9d74",
+   "kind": "position",
+   "title": "Research Associate in Theoretical Condensed Matter Physics (QQQS programme)",
+   "institution": "University of Cambridge, Cavendish Laboratory, Theory of Condensed Matter group",
+   "country": "United Kingdom",
+   "location": "Cambridge, UK",
+   "pi": "Nigel R. Cooper",
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)",
+    "Non-Hermitian physics & open quantum systems"
+   ],
+   "relevance": 55,
+   "relevance_reason": "This is a strong many-body theory group with close experimental links, and the decoherence topic overlaps your open-systems interest, but the core focus is cold-atom quantum simulation rather than hybrid devices.",
+   "summary": "This is a two-year research associate post on the EPSRC Programme Grant 'Quantum Advantage in Quantitative Quantum Simulation'. Topics are quantum gases, topological order under decoherence and light-matter coupling, and experience working with experimental groups is desirable. The anticipated start is autumn 2027, and referees must be ready to provide references by 2027-01-08. Apply through the Cambridge recruitment system quoting reference KA51845.",
+   "eligibility": "PhD in Physics or closely related field (or near completion); expertise in quantum many-body theory.",
+   "duration": "2 years initially",
+   "salary": null,
+   "start_date": "2027-09",
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://freehire.me/jobs/research-associate-in-theoretical-condensed-matter-physics-university-of-cambridge-kdq3rn6r",
+   "sources": [
+    "Web search (topic: Theoretical & computational condensed matter (broad))"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
    "notified_status": null,
    "notified_on": null
   },
@@ -2389,7 +2426,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -2423,7 +2460,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "notified_status": null,
    "notified_on": null
   },
@@ -2850,43 +2887,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
-  },
-  {
-   "id": "0e09f9da9d74",
-   "kind": "position",
-   "title": "Research Associate in Theoretical Condensed Matter Physics (QQQS programme)",
-   "institution": "University of Cambridge, Cavendish Laboratory, Theory of Condensed Matter group",
-   "country": "United Kingdom",
-   "location": "Cambridge, UK",
-   "pi": "Nigel R. Cooper",
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Theoretical & computational condensed matter (broad)",
-    "Non-Hermitian physics & open quantum systems"
-   ],
-   "relevance": 55,
-   "relevance_reason": "This is a strong many-body theory group with close experimental links, and the decoherence topic overlaps your open-systems interest, but the core focus is cold-atom quantum simulation rather than hybrid devices.",
-   "summary": "This is a two-year research associate post on the EPSRC Programme Grant 'Quantum Advantage in Quantitative Quantum Simulation'. Topics are quantum gases, topological order under decoherence and light-matter coupling, and experience working with experimental groups is desirable. The anticipated start is autumn 2027, and referees must be ready to provide references by 2027-01-08. Apply through the Cambridge recruitment system quoting reference KA51845.",
-   "eligibility": "PhD in Physics or closely related field (or near completion); expertise in quantum many-body theory.",
-   "duration": "2 years initially",
-   "salary": null,
-   "start_date": "2027-09",
-   "call_opens": null,
-   "deadline": null,
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "unknown",
-   "url": "https://freehire.me/jobs/research-associate-in-theoretical-condensed-matter-physics-university-of-cambridge-kdq3rn6r",
-   "sources": [
-    "Web search (topic: Theoretical & computational condensed matter (broad))"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "notified_status": null,
-   "notified_on": null
   }
  ],
  "pis": [
@@ -2896,7 +2896,7 @@ window.POSTDOC_DATA = {
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "high",
-   "last_searched": "2026-12-08T16:56:12+00:00"
+   "last_searched": "2026-12-11T22:11:08+00:00"
   },
   {
    "name": "Fabian Hassler",
@@ -2904,7 +2904,7 @@ window.POSTDOC_DATA = {
    "country": "Germany",
    "website": "https://www.quantuminfo.physik.rwth-aachen.de/",
    "priority": "normal",
-   "last_searched": "2026-11-30T17:11:52+00:00"
+   "last_searched": "2026-12-11T22:10:07+00:00"
   },
   {
    "name": "Piet Brouwer",
@@ -2944,7 +2944,7 @@ window.POSTDOC_DATA = {
    "country": "Netherlands",
    "website": "https://quantumtinkerer.tudelft.nl/",
    "priority": "high",
-   "last_searched": "2026-12-07T17:18:36+00:00"
+   "last_searched": "2026-12-11T22:09:14+00:00"
   },
   {
    "name": "Annica Black-Schaffer",
@@ -5084,6 +5084,60 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 36
+  },
+  {
+   "date": "2026-12-11T22:07:01+00:00",
+   "ai_enabled": true,
+   "raw_items": 230,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 1,
+     "notes": "I found no open postdoc vacancy in Anton Akhmerov's group. The group's join page (https://quantumtinkerer.tudelft.nl/join/) says: \"We do not have open positions at the moment.\" It also asks fellowship-funded applicants to contact Anton Akhmerov or Michael Wimmer with a CV and a short research state…"
+    },
+    {
+     "task": "pi:Fabian Hassler",
+     "found": 1,
+     "notes": "Fabian Hassler's group has no open postdoc position. Both the Institute for Quantum Information jobs pages (iqi.rwth-aachen.de/jobs and the older quantuminfo.physik.rwth-aachen.de job-openings page) show nothing from Hassler. The only Hassler posting found is a PhD ad from 2023, which has closed.…"
+    },
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 0,
+     "notes": "I found no open or upcoming postdoc in Karsten Flensberg's group (NBI condensed matter theory / QDev) as of 2026-12-11. I used all of my allowed searches (5 of 5) and all of my page fetches (4 of 4).\n\nWhat I found:\n(a) A 2024 NBI theory postdoc (nbi.ku.dk/Jobs/postdoc-in-theoretical-condensed-matte…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "martin-escudero-abroad",
+     "status": "upcoming",
+     "deadline": "2027-04"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 54,
+    "output_tokens": 10451,
+    "cache_read_tokens": 226976,
+    "cache_write_tokens": 46995,
+    "web_searches": 11,
+    "web_fetches": 0,
+    "cost_usd": 0.7784,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
   }
  ]
 };
