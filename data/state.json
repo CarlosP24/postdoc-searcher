@@ -876,18 +876,36 @@
   "bcdd0013282f": "2026-12-11",
   "457432d85567": "2026-12-11",
   "21b28036da08": "2026-12-11",
-  "d011b031f2ba": "2026-12-11"
+  "d011b031f2ba": "2026-12-11",
+  "66256e7183c7": "2026-12-12",
+  "bf94d0f178d4": "2026-12-12",
+  "5d7c60be6897": "2026-12-12",
+  "bf5dbe4596e5": "2026-12-12",
+  "9a2767b4777c": "2026-12-12",
+  "5f5aba446bb0": "2026-12-12",
+  "711b837925f1": "2026-12-12",
+  "31cefead2afb": "2026-12-12",
+  "c2d8fe3dea26": "2026-12-12",
+  "df0fcc1f5009": "2026-12-12",
+  "d567d0afd118": "2026-12-12",
+  "aaee9a8de7b7": "2026-12-12",
+  "e36417df3400": "2026-12-12",
+  "800662f1b5a5": "2026-12-12",
+  "37e07782a2b8": "2026-12-12",
+  "d956932788d0": "2026-12-12",
+  "19609b0a3a25": "2026-12-12",
+  "a70ef12598bc": "2026-12-12"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-11T22:08:21+00:00",
+   "checked": "2026-12-12T20:54:02+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-11T22:08:22+00:00",
+   "checked": "2026-12-12T20:54:03+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -902,17 +920,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-11T22:08:29+00:00",
+   "checked": "2026-12-12T20:54:10+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-12-11T22:08:33+00:00",
+   "checked": "2026-12-12T20:54:14+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-11T22:08:37+00:00",
+   "checked": "2026-12-12T20:54:14+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -922,27 +940,27 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-11T22:08:39+00:00",
+   "checked": "2026-12-12T20:54:16+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-11T22:08:23+00:00",
+   "checked": "2026-12-12T20:54:04+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-11T22:08:31+00:00",
+   "checked": "2026-12-12T20:54:11+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-12-11T22:08:41+00:00",
+   "checked": "2026-12-12T20:54:18+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-11T22:08:32+00:00",
+   "checked": "2026-12-12T20:54:13+00:00",
    "pi": "Michele Burrello"
   }
  },
@@ -952,9 +970,9 @@
   "pi:Bernard van Heck": "2026-12-10T21:03:06+00:00",
   "pi:Michael Wimmer": "2026-12-10T21:05:30+00:00",
   "pi:Anton Akhmerov": "2026-12-11T22:09:14+00:00",
-  "pi:Martin Leijnse": "2026-12-08T16:57:04+00:00",
-  "topic:Topological superconductivity & Majorana modes": "2026-12-05T14:32:27+00:00",
-  "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-05T14:33:34+00:00",
+  "pi:Martin Leijnse": "2026-12-12T20:55:19+00:00",
+  "topic:Topological superconductivity & Majorana modes": "2026-12-12T20:56:26+00:00",
+  "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-12T20:57:42+00:00",
   "topic:Quantum transport in mesoscopic systems": "2026-12-09T19:10:21+00:00",
   "topic:Non-Hermitian physics & open quantum systems": "2026-12-05T14:34:46+00:00",
   "topic:Theory of quantum devices & qubits": "2026-12-07T17:19:39+00:00",
@@ -1243,6 +1261,22 @@
     "https://www.fwo.be/en/fellowships-funding/postdoctoral-fellowships/senior-postdoctoral-fellowship/",
     "https://www.ugent.be/en/research/funding/national/fwo/postdoctoralfellowships.htm",
     "https://www.uhasselt.be/en/calls-research/detail/1655-fwo-junior-and-senior-postdoctoral-fellowships-2026"
+   ]
+  },
+  "fwf-esprit": {
+   "checked": "2026-12-12T20:58:19+00:00",
+   "status": "rolling",
+   "call_opens": null,
+   "deadline": null,
+   "dates_estimated": false,
+   "summary": "FWF ESPRIT is still open, with no fixed deadline. You can submit at any time through the FWF elane portal (\"ESP – ESPRIT Program\" in PROFI mode), and the FWF Scientific Board decides five times a year. New application guidelines apply from 16 Nov 2026. Applications created before then can be filed under the old (\"phasing out\") rules until 15 Dec 2026, and from 16 Dec 2026 only the new rules apply. Under the new rules you must apply within 0–4 years of your PhD, and a mentor may have at most two pending or running ESPRIT projects. Carlos appears eligible. He expects his PhD in March 2027, and FWF accepts applications up to about 4–6 months before the doctorate is finished, so he can apply now, but the project cannot start until he submits his degree certificate. There is no nationality or mobility restriction, and he can apply from Spain. He needs an Austrian research institution and a mentor in Austria, for example a condensed-matter or mesoscopic theory group at ISTA, TU Wien, Innsbruck or Graz. He cannot apply to Erwin Schrödinger or ASTRA at the same time.",
+   "eligibility": "Highly qualified early-career postdoc-level researchers in any discipline. The PhD must be no more than 4 years old when applying (new guidelines from 16 Nov 2026: 0–4 years after the PhD). Applicants may apply before finishing the doctorate if it will be completed within about 4–6 months, but the project starts only once the degree certificate is submitted. No nationality requirement is stated. The territoriality principle does not apply, so applicants may be abroad when they apply. The project must be carried out at an Austrian research institution, with a mentor based in Austria. A mentor may hold at most two pending or active mentorships and receives no payment. The applicant cannot apply to ESPRIT, ASTRA and Erwin Schrödinger at the same time and may have at most one career-programme project. Half of the funding goes to women.",
+   "duration": "36 months",
+   "funding": "The fellow's own salary at the FWF senior postdoc rate, plus a €45,000 flat rate for project costs, which can be raised to €75,000 on a justified request.",
+   "url": "https://www.fwf.ac.at/en/funding/portfolio/careers/esprit",
+   "sources": [
+    "https://www.fwf.ac.at/en/funding/portfolio/careers/esprit",
+    "https://www.fwf.ac.at/en/news/detail/neue-antragsrichtlinien-treten-in-kraft"
    ]
   }
  },
@@ -3355,6 +3389,60 @@
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2026-12-12T20:52:46+00:00",
+   "ai_enabled": true,
+   "raw_items": 229,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "I found no open postdoc position in Martin Leijnse's group as of 2026-12-12.\n\n- **Lund job portal (lu.varbi.com):** the current listings include no postdoc in solid state, mathematical or quantum physics. The physics-related ones are nuclear medicine physics, soft matter, batteries and mathematics.…"
+    },
+    {
+     "task": "topic:Topological superconductivity & Majorana modes",
+     "found": 0,
+     "notes": "I found no new postdoc positions or fellowships on topological superconductivity or Majorana modes that are confirmed open, apart from the four you already know about. I used all 5 searches and 3 of the 4 page fetches.\n\nLeads I checked and left out:\n- **Niels Bohr Institute, Copenhagen – Synthetic…"
+    },
+    {
+     "task": "topic:Hybrid semiconductor–superconductor nanostructures",
+     "found": 2,
+     "notes": "I used all my searches and fetches but found very few new, open postdoc posts on hybrid semiconductor–superconductor theory. The two results:\n\n1. **MSCA fellowship with Bernard van Heck (Sapienza, Rome), relevance 85.** This is a strong fit, but it is a fellowship you must apply for, not an open jo…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "fwf-esprit",
+     "status": "rolling",
+     "deadline": null
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 52,
+    "output_tokens": 11747,
+    "cache_read_tokens": 250324,
+    "cache_write_tokens": 48668,
+    "web_searches": 17,
+    "web_fetches": 0,
+    "cost_usd": 0.8929,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 33
   }
  ]
 }

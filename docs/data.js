@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-11T22:12:03+00:00",
+ "generated_at": "2026-12-12T20:58:19+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -177,7 +177,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "open",
+   "status": "closed",
    "url": "https://www.jobs.ac.uk/job/DTS124/postdoctoral-research-associate-in-quantum-condensed-matter-theory",
    "sources": [
     "jobs.ac.uk"
@@ -250,7 +250,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "open",
+   "status": "closed",
    "url": "https://academicjobsonline.org/ajo/jobs/33537",
    "sources": [
     "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
@@ -318,7 +318,7 @@ window.POSTDOC_DATA = {
    ],
    "relevance": 52,
    "relevance_reason": "This is a broad condensed-matter theory post on topological phases that you could credibly apply to, but it has no focus on hybrid devices, transport or open systems.",
-   "summary": "Leeds is hiring Research Fellows for three separate projects in quantum many-body physics. The topics include topological phases of matter, lattice gauge theories and quantum criticality, using computational methods such as tensor networks and neural quantum states. The ad found does not state the duration, salary or start date. Apply through the Leeds jobs portal (ref EPSPA1141) by 4 January 2027.",
+   "summary": "These are postdoctoral research fellowships in Zlatko Papic's group, with three theory projects: fractional quantum Hall states and fractional Chern insulators, far-from-equilibrium lattice gauge theories, and quantum criticality on the fuzzy sphere. The work relies heavily on numerics. Apply through the University of Leeds vacancy page (ref. EPSPA1141), not through AcademicJobsOnline. The deadline is 4 January 2027. Salary and duration are not stated.",
    "eligibility": "PhD in physics or a related field",
    "duration": null,
    "salary": null,
@@ -337,7 +337,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -603,40 +603,6 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
-   "id": "f1be3de72269",
-   "kind": "position",
-   "title": "Research Fellow",
-   "institution": "University of Warwick",
-   "country": "United Kingdom",
-   "location": "Coventry",
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [],
-   "relevance": 40,
-   "relevance_reason": "This is a physics research fellowship at Warwick, but the ad does not say the topic, so it is only a weak, possible fit.",
-   "summary": "Research Fellow post in Physics at the University of Warwick. The salary is £36,320–£46,970 per year. The ad does not state the project or duration. Apply via jobs.ac.uk by 10 December 2026.",
-   "eligibility": null,
-   "duration": null,
-   "salary": "£36,320 to £46,970\n                                    per annum",
-   "start_date": null,
-   "call_opens": null,
-   "deadline": "2026-12-10",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "closed",
-   "url": "https://www.jobs.ac.uk/job/DTJ793/research-fellow",
-   "sources": [
-    "jobs.ac.uk"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-11-04",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
    "id": "fellowship-dfg-walter-benjamin",
    "kind": "fellowship",
    "title": "DFG Walter Benjamin Programme",
@@ -675,7 +641,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -909,24 +875,25 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 30,
    "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-   "summary": "Early-career researchers within ~4 years of the PhD; any nationality. Duration: 3 years. Funding: Personal salary plus project costs. Call: Continuous submission (no fixed deadline).",
-   "eligibility": "Early-career researchers within ~4 years of the PhD; any nationality.",
-   "duration": "3 years",
-   "salary": "Personal salary plus project costs.",
+   "summary": "FWF ESPRIT is still open, with no fixed deadline. You can submit at any time through the FWF elane portal (\"ESP – ESPRIT Program\" in PROFI mode), and the FWF Scientific Board decides five times a year. New application guidelines apply from 16 Nov 2026. Applications created before then can be filed under the old (\"phasing out\") rules until 15 Dec 2026, and from 16 Dec 2026 only the new rules apply. Under the new rules you must apply within 0–4 years of your PhD, and a mentor may have at most two pending or running ESPRIT projects. Carlos appears eligible. He expects his PhD in March 2027, and FWF accepts applications up to about 4–6 months before the doctorate is finished, so he can apply now, but the project cannot start until he submits his degree certificate. There is no nationality or mobility restriction, and he can apply from Spain. He needs an Austrian research institution and a mentor in Austria, for example a condensed-matter or mesoscopic theory group at ISTA, TU Wien, Innsbruck or Graz. He cannot apply to Erwin Schrödinger or ASTRA at the same time.",
+   "eligibility": "Highly qualified early-career postdoc-level researchers in any discipline. The PhD must be no more than 4 years old when applying (new guidelines from 16 Nov 2026: 0–4 years after the PhD). Applicants may apply before finishing the doctorate if it will be completed within about 4–6 months, but the project starts only once the degree certificate is submitted. No nationality requirement is stated. The territoriality principle does not apply, so applicants may be abroad when they apply. The project must be carried out at an Austrian research institution, with a mentor based in Austria. A mentor may hold at most two pending or active mentorships and receives no payment. The applicant cannot apply to ESPRIT, ASTRA and Erwin Schrödinger at the same time and may have at most one career-programme project. Half of the funding goes to women.",
+   "duration": "36 months",
+   "salary": "The fellow's own salary at the FWF senior postdoc rate, plus a €45,000 flat rate for project costs, which can be raised to €75,000 on a justified request.",
    "start_date": null,
    "call_opens": null,
    "deadline": null,
    "rolling": true,
    "dates_estimated": false,
-   "dates_checked": null,
+   "dates_checked": "2026-12-12T20:58:19+00:00",
    "status": "rolling",
    "url": "https://www.fwf.ac.at/en/funding/portfolio/careers/esprit",
    "sources": [
-    "fellowship catalog"
+    "fellowship catalog",
+    "web check"
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -1003,7 +970,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1068,7 +1035,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1133,7 +1100,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1198,7 +1165,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1360,7 +1327,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1447,7 +1414,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1535,7 +1502,7 @@ window.POSTDOC_DATA = {
    "duration": "12-24 months (European Fellowship, standard MSCA-PF rules)",
    "salary": null,
    "start_date": null,
-   "call_opens": "2027-04-07",
+   "call_opens": "2027-04",
    "deadline": "2027-09-08",
    "rolling": false,
    "dates_estimated": false,
@@ -1543,11 +1510,12 @@ window.POSTDOC_DATA = {
    "status": "upcoming",
    "url": "https://www.uniroma1.it/en/pagina/mscasapienza-2026",
    "sources": [
-    "Web search (pi: Bernard van Heck)"
+    "Web search (pi: Bernard van Heck)",
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "notified_status": "upcoming",
    "notified_on": "2026-11-11"
   },
@@ -1690,7 +1658,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -1725,7 +1693,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -1760,7 +1728,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -1794,7 +1762,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -1829,7 +1797,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -1864,7 +1832,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -1898,7 +1866,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -1935,7 +1903,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -1972,7 +1940,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -2010,7 +1978,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -2426,7 +2394,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -2460,7 +2428,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "notified_status": null,
    "notified_on": null
   },
@@ -2887,6 +2855,40 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
+  },
+  {
+   "id": "f1be3de72269",
+   "kind": "position",
+   "title": "Research Fellow",
+   "institution": "University of Warwick",
+   "country": "United Kingdom",
+   "location": "Coventry",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [],
+   "relevance": 40,
+   "relevance_reason": "This is a physics research fellowship at Warwick, but the ad does not say the topic, so it is only a weak, possible fit.",
+   "summary": "Research Fellow post in Physics at the University of Warwick. The salary is £36,320–£46,970 per year. The ad does not state the project or duration. Apply via jobs.ac.uk by 10 December 2026.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "£36,320 to £46,970\n                                    per annum",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2026-12-10",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "closed",
+   "url": "https://www.jobs.ac.uk/job/DTJ793/research-fellow",
+   "sources": [
+    "jobs.ac.uk"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-11-04",
+   "notified_status": null,
+   "notified_on": null
   }
  ],
  "pis": [
@@ -2984,7 +2986,7 @@ window.POSTDOC_DATA = {
    "country": "Sweden",
    "website": "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/",
    "priority": "high",
-   "last_searched": "2026-12-08T16:57:04+00:00"
+   "last_searched": "2026-12-12T20:55:19+00:00"
   },
   {
    "name": "Bruno Amorim",
@@ -3006,11 +3008,11 @@ window.POSTDOC_DATA = {
  "topics": [
   {
    "name": "Topological superconductivity & Majorana modes",
-   "last_searched": "2026-12-05T14:32:27+00:00"
+   "last_searched": "2026-12-12T20:56:26+00:00"
   },
   {
    "name": "Hybrid semiconductor–superconductor nanostructures",
-   "last_searched": "2026-12-05T14:33:34+00:00"
+   "last_searched": "2026-12-12T20:57:42+00:00"
   },
   {
    "name": "Quantum transport in mesoscopic systems",
@@ -5138,6 +5140,60 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2026-12-12T20:52:46+00:00",
+   "ai_enabled": true,
+   "raw_items": 229,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "I found no open postdoc position in Martin Leijnse's group as of 2026-12-12.\n\n- **Lund job portal (lu.varbi.com):** the current listings include no postdoc in solid state, mathematical or quantum physics. The physics-related ones are nuclear medicine physics, soft matter, batteries and mathematics.…"
+    },
+    {
+     "task": "topic:Topological superconductivity & Majorana modes",
+     "found": 0,
+     "notes": "I found no new postdoc positions or fellowships on topological superconductivity or Majorana modes that are confirmed open, apart from the four you already know about. I used all 5 searches and 3 of the 4 page fetches.\n\nLeads I checked and left out:\n- **Niels Bohr Institute, Copenhagen – Synthetic…"
+    },
+    {
+     "task": "topic:Hybrid semiconductor–superconductor nanostructures",
+     "found": 2,
+     "notes": "I used all my searches and fetches but found very few new, open postdoc posts on hybrid semiconductor–superconductor theory. The two results:\n\n1. **MSCA fellowship with Bernard van Heck (Sapienza, Rome), relevance 85.** This is a strong fit, but it is a fellowship you must apply for, not an open jo…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "fwf-esprit",
+     "status": "rolling",
+     "deadline": null
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 52,
+    "output_tokens": 11747,
+    "cache_read_tokens": 250324,
+    "cache_write_tokens": 48668,
+    "web_searches": 17,
+    "web_fetches": 0,
+    "cost_usd": 0.8929,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 33
   }
  ]
 };
