@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-12T20:58:19+00:00",
+ "generated_at": "2026-12-13T20:09:43+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -153,42 +153,6 @@ window.POSTDOC_DATA = {
    "notified_on": "2026-11-07"
   },
   {
-   "id": "b2c1ba4195dd",
-   "kind": "position",
-   "title": "Postdoctoral Research Associate in Quantum Condensed Matter Theory",
-   "institution": "University of Oxford, Rudolf Peierls Centre for Theoretical Physics",
-   "country": "United Kingdom",
-   "location": "Oxford",
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 62,
-   "relevance_reason": "This is a broad quantum condensed matter theory postdoc at a top UK theory centre, but the ad doesn't name a specific topic or PI, so the match to your work isn't confirmed.",
-   "summary": "Postdoctoral Research Associate in quantum condensed matter theory at the Rudolf Peierls Centre for Theoretical Physics, Oxford. Salary is £40,178–£48,700 per annum (Research Grade 7). The listing does not give the duration, start date or requirements. Apply via the jobs.ac.uk posting by 2026-12-11.",
-   "eligibility": null,
-   "duration": null,
-   "salary": "£40,178 to £48,700\n                                    per annum. Research Grade 7",
-   "start_date": null,
-   "call_opens": null,
-   "deadline": "2026-12-11",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "closed",
-   "url": "https://www.jobs.ac.uk/job/DTS124/postdoctoral-research-associate-in-quantum-condensed-matter-theory",
-   "sources": [
-    "jobs.ac.uk"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-20",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
    "id": "b9cbd95ee71f",
    "kind": "position",
    "title": "Postdoctoral Researcher, Theoretical Physics (Condensed Matter Theory)",
@@ -221,43 +185,6 @@ window.POSTDOC_DATA = {
    "fellowship_id": null,
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-05",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
-   "id": "e366ab019f96",
-   "kind": "position",
-   "title": "Postdoctoral Research Associate in Quantum Condensed Matter Theory (up to three positions)",
-   "institution": "University of Oxford, Rudolf Peierls Centre for Theoretical Physics (Oxford Quantum Condensed Matter Theory group)",
-   "country": "United Kingdom",
-   "location": "Oxford",
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Theoretical & computational condensed matter (broad)",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 55,
-   "relevance_reason": "This is a prestigious condensed-matter theory post with a topological-phases and quantum-device angle that fits your 2027 PhD timing, but it leans toward many-body and quantum-information methods rather than hybrid nanowires or transport.",
-   "summary": "Up to three 2-year fixed-term theory postdocs (extension possible) on strongly correlated topological phases, quantum information in many-body systems and non-equilibrium dynamics, including how new phases can be realised in quantum computing devices. The start date is 1 October 2027 or by agreement. Apply through Oxford's CoreHR portal, not AcademicJobsOnline, with a CV and a supporting statement that addresses the selection criteria. Two referees email tp-recruitment@physics.ox.ac.uk. The deadline is 11 Dec 2026 at noon GMT.",
-   "eligibility": "PhD/DPhil in physics or a related field, or close to completing one; strong background in theoretical physics and analytical and/or numerical methods",
-   "duration": "2 years (possible extension subject to funding)",
-   "salary": null,
-   "start_date": "2027-10-01",
-   "call_opens": null,
-   "deadline": "2026-12-11",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "closed",
-   "url": "https://academicjobsonline.org/ajo/jobs/33537",
-   "sources": [
-    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-11-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -641,7 +568,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -893,7 +820,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -970,7 +897,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -1035,7 +962,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1100,7 +1027,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1165,7 +1092,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1291,19 +1218,22 @@ window.POSTDOC_DATA = {
    "pi": "Martin Leijnse",
    "matched_pis": [
     "Anton Akhmerov",
+    "Bernard van Heck",
     "Karsten Flensberg",
     "Martin Leijnse"
    ],
    "pi_notes": {
     "Martin Leijnse": "★ PI of this offer",
     "Anton Akhmerov": "★ PI of this offer",
-    "Karsten Flensberg": "★ PI of this offer"
+    "Karsten Flensberg": "★ PI of this offer",
+    "Bernard van Heck": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
     "Non-Hermitian physics & open quantum systems",
     "Quantum transport in mesoscopic systems",
     "Theoretical & computational condensed matter (broad)",
+    "Theory of quantum devices & qubits",
     "Topological superconductivity & Majorana modes"
    ],
    "relevance": 88,
@@ -1322,12 +1252,13 @@ window.POSTDOC_DATA = {
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
    "sources": [
     "Web search (pi: Anton Akhmerov)",
+    "Web search (pi: Bernard van Heck)",
     "Web search (pi: Karsten Flensberg)",
     "Web search (pi: Martin Leijnse)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1414,7 +1345,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1600,13 +1531,14 @@ window.POSTDOC_DATA = {
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
+    "Non-Hermitian physics & open quantum systems",
     "Quantum transport in mesoscopic systems",
     "Theoretical & computational condensed matter (broad)",
     "Topological superconductivity & Majorana modes"
    ],
    "relevance": 76,
    "relevance_reason": "This is a prestigious independent fellowship that can be held in a listed PI's group, and Carlos appears eligible as a Spaniard who has not worked in Germany. However, calls fill up quickly and he can only apply once his PhD is done (around March 2027).",
-   "summary": "This is an independent fellowship for an individual research project at a German host institution; the host here would be Piet Brouwer at FU Berlin. It pays EUR 3,000 per month for 6-24 months, and the time can be split into up to three stays. There are three calls a year. Each call closes once it reaches 800 applications, and the current one is already full. The next call opens on 15 March 2027, which is just after the candidate's expected PhD date.",
+   "summary": "This independent fellowship pays for a 6–24-month research stay at a German host institution. You apply directly to the Humboldt Foundation with your own research proposal and a hosting commitment from the host PI. Selection rounds run continuously, and eligibility is checked on the date the application arrives. Carlos could apply once his PhD is finished (expected March 2027). A project on full-shell nanowires, topological superconductivity or non-Hermitian transport would fit Brouwer's group well.",
    "eligibility": "Open to researchers who are not German nationals and have completed a doctorate. Carlos could apply only after defending his PhD (expected March 2027). The host must confirm support.",
    "duration": "6-24 months",
    "salary": "EUR 3,000/month plus additional benefits",
@@ -1624,7 +1556,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -1658,7 +1590,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -1693,7 +1625,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -1728,7 +1660,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -1762,7 +1694,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -1797,7 +1729,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -1832,7 +1764,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -1866,7 +1798,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -1903,7 +1835,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -1940,7 +1872,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -1978,7 +1910,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -2238,7 +2170,7 @@ window.POSTDOC_DATA = {
    ],
    "relevance": 45,
    "relevance_reason": "This post is about superconducting quantum processors, which fits your qubit-device interest, but the ad doesn't say whether it is a theory role and it may well be experimental.",
-   "summary": "Aalto's School of Science is hiring a postdoctoral researcher to work on autonomous superconducting quantum processors. The salary is 4256–4667 €/month. The listing doesn't give the duration, the deadline or the requirements, so check the full ad for those.",
+   "summary": "A postdoctoral researcher post on autonomous superconducting quantum processors at Aalto University's School of Science. The salary is about €4,256–4,667 per month. The ad does not state the duration, start date, deadline or whether the role is theory or experiment, so check the full posting.",
    "eligibility": null,
    "duration": null,
    "salary": "4256 to 4667 €/month",
@@ -2251,11 +2183,12 @@ window.POSTDOC_DATA = {
    "status": "unknown",
    "url": "https://www.timeshighereducation.com/unijobs/listing/418506/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
    "sources": [
+    "Nature Careers",
     "Times Higher Education Jobs"
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -2394,7 +2327,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -2428,7 +2361,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "notified_status": null,
    "notified_on": null
   },
@@ -2600,6 +2533,79 @@ window.POSTDOC_DATA = {
    "fellowship_id": null,
    "first_seen": "2026-11-06",
    "last_seen": "2026-12-10",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "b2c1ba4195dd",
+   "kind": "position",
+   "title": "Postdoctoral Research Associate in Quantum Condensed Matter Theory",
+   "institution": "University of Oxford, Rudolf Peierls Centre for Theoretical Physics",
+   "country": "United Kingdom",
+   "location": "Oxford",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 62,
+   "relevance_reason": "This is a broad quantum condensed matter theory postdoc at a top UK theory centre, but the ad doesn't name a specific topic or PI, so the match to your work isn't confirmed.",
+   "summary": "Postdoctoral Research Associate in quantum condensed matter theory at the Rudolf Peierls Centre for Theoretical Physics, Oxford. Salary is £40,178–£48,700 per annum (Research Grade 7). The listing does not give the duration, start date or requirements. Apply via the jobs.ac.uk posting by 2026-12-11.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "£40,178 to £48,700\n                                    per annum. Research Grade 7",
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2026-12-11",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "closed",
+   "url": "https://www.jobs.ac.uk/job/DTS124/postdoctoral-research-associate-in-quantum-condensed-matter-theory",
+   "sources": [
+    "jobs.ac.uk"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-11-20",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "e366ab019f96",
+   "kind": "position",
+   "title": "Postdoctoral Research Associate in Quantum Condensed Matter Theory (up to three positions)",
+   "institution": "University of Oxford, Rudolf Peierls Centre for Theoretical Physics (Oxford Quantum Condensed Matter Theory group)",
+   "country": "United Kingdom",
+   "location": "Oxford",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 55,
+   "relevance_reason": "This is a prestigious condensed-matter theory post with a topological-phases and quantum-device angle that fits your 2027 PhD timing, but it leans toward many-body and quantum-information methods rather than hybrid nanowires or transport.",
+   "summary": "Up to three 2-year fixed-term theory postdocs (extension possible) on strongly correlated topological phases, quantum information in many-body systems and non-equilibrium dynamics, including how new phases can be realised in quantum computing devices. The start date is 1 October 2027 or by agreement. Apply through Oxford's CoreHR portal, not AcademicJobsOnline, with a CV and a supporting statement that addresses the selection criteria. Two referees email tp-recruitment@physics.ox.ac.uk. The deadline is 11 Dec 2026 at noon GMT.",
+   "eligibility": "PhD/DPhil in physics or a related field, or close to completing one; strong background in theoretical physics and analytical and/or numerical methods",
+   "duration": "2 years (possible extension subject to funding)",
+   "salary": null,
+   "start_date": "2027-10-01",
+   "call_opens": null,
+   "deadline": "2026-12-11",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "closed",
+   "url": "https://academicjobsonline.org/ajo/jobs/33537",
+   "sources": [
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-11-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -2889,6 +2895,42 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
+  },
+  {
+   "id": "aa6fdc8931ab",
+   "kind": "position",
+   "title": "Postdoc in Control of Open Quantum Systems and Quantum Optimisation (QUANTA project)",
+   "institution": "Aalborg University, Department of Electronic Systems",
+   "country": "Denmark",
+   "location": "Aalborg, Denmark",
+   "pi": "Rafal Wisniewski",
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Non-Hermitian physics & open quantum systems"
+   ],
+   "relevance": 45,
+   "relevance_reason": "Uses Lindblad open-system dynamics directly, but it is a control-theory and mathematics role in an engineering department, far from hybrid superconducting devices, and the deadline may be close or already passed given the January 2027 start.",
+   "summary": "A 32-month postdoc in the QUANTA project, funded by the Independent Research Fund Denmark, starting 1 January 2027. The work covers stability theory for open quantum systems described by Lindblad master equations and Kraus maps, reach-avoidance problems, and convergence analysis of control-based quantum optimisation algorithms. Applications go through Aalborg University's recruitment system via the official job ad. The deadline was not visible: the aggregator page blocked access, and the official AAU listing was not reached.",
+   "eligibility": "PhD required; strong mathematical background in stability theory of nonlinear/stochastic systems, quantum control or open quantum systems, or optimisation.",
+   "duration": "32 months",
+   "salary": null,
+   "start_date": "2027-01-01",
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://jobbank.dk/en/job/3157869/aalborg-universitet-aau/postdoc-in-control-of-open-quantum-systems-and-quantum-optimisation",
+   "sources": [
+    "Web search (topic: Non-Hermitian physics & open quantum systems)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "notified_status": null,
+   "notified_on": null
   }
  ],
  "pis": [
@@ -2914,7 +2956,7 @@ window.POSTDOC_DATA = {
    "country": "Germany",
    "website": "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/",
    "priority": "high",
-   "last_searched": "2026-12-09T19:09:24+00:00"
+   "last_searched": "2026-12-13T20:07:06+00:00"
   },
   {
    "name": "Felix von Oppen",
@@ -2930,7 +2972,7 @@ window.POSTDOC_DATA = {
    "country": "Italy",
    "website": "https://www.roma1.infn.it/~vanheckb/",
    "priority": "high",
-   "last_searched": "2026-12-10T21:03:06+00:00"
+   "last_searched": "2026-12-13T20:08:55+00:00"
   },
   {
    "name": "Michael Wimmer",
@@ -3020,7 +3062,7 @@ window.POSTDOC_DATA = {
   },
   {
    "name": "Non-Hermitian physics & open quantum systems",
-   "last_searched": "2026-12-05T14:34:46+00:00"
+   "last_searched": "2026-12-13T20:08:01+00:00"
   },
   {
    "name": "Theoretical & computational condensed matter (broad)",
@@ -5194,6 +5236,60 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 33
+  },
+  {
+   "date": "2026-12-13T20:04:09+00:00",
+   "ai_enabled": true,
+   "raw_items": 222,
+   "candidates": 2,
+   "triaged": 2,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Piet Brouwer",
+     "found": 1,
+     "notes": "I didn't find a group postdoc with Piet Brouwer that is open now. The group's last postdoc ad (Brouwer-Postdoc-2026: 3 years, full-time, E13 TV-L FU; https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/opening/Brouwer-Postdoc-2026.html) closed on 2026-01-26. The group's openings page now…"
+    },
+    {
+     "task": "topic:Non-Hermitian physics & open quantum systems",
+     "found": 1,
+     "notes": "I found only one new posting that fits, and it's a weak match. I used 5 searches and 4 page fetches. Two of the fetches were blocked (jobbank.dk returned 403) or returned an empty page (Jooble), so I couldn't read the Aalborg ad itself.\n\nWhat I left out:\n- **OIST Many-Body Open Quantum Systems unit…"
+    },
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "I found no advertised postdoc in Bernard van Heck's group. The group website (roma1.infn.it/~vanheckb) wouldn't load because of a certificate error, so I couldn't check it for a jobs or \"join us\" page. Searches of Sapienza's transparency portal, which is where calls for postdoc grants (\"assegni\") a…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "jsps-postdoc",
+     "status": "upcoming",
+     "deadline": "2027-04-23"
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 52,
+    "output_tokens": 11254,
+    "cache_read_tokens": 214965,
+    "cache_write_tokens": 52664,
+    "web_searches": 15,
+    "web_fetches": 0,
+    "cost_usd": 0.8797,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 34
   }
  ]
 };
