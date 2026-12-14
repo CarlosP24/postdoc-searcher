@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-13T20:09:43+00:00",
+ "generated_at": "2026-12-14T23:01:10+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -568,7 +568,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -820,7 +820,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -897,7 +897,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -962,7 +962,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1027,7 +1027,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1092,7 +1092,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1204,7 +1204,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-14",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1220,13 +1220,15 @@ window.POSTDOC_DATA = {
     "Anton Akhmerov",
     "Bernard van Heck",
     "Karsten Flensberg",
-    "Martin Leijnse"
+    "Martin Leijnse",
+    "Michael Wimmer"
    ],
    "pi_notes": {
     "Martin Leijnse": "★ PI of this offer",
     "Anton Akhmerov": "★ PI of this offer",
     "Karsten Flensberg": "★ PI of this offer",
-    "Bernard van Heck": "★ PI of this offer"
+    "Bernard van Heck": "★ PI of this offer",
+    "Michael Wimmer": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1254,11 +1256,12 @@ window.POSTDOC_DATA = {
     "Web search (pi: Anton Akhmerov)",
     "Web search (pi: Bernard van Heck)",
     "Web search (pi: Karsten Flensberg)",
-    "Web search (pi: Martin Leijnse)"
+    "Web search (pi: Martin Leijnse)",
+    "Web search (pi: Michael Wimmer)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1345,7 +1348,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1509,7 +1512,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-14",
    "notified_status": "upcoming",
    "notified_on": "2026-11-08"
   },
@@ -1590,7 +1593,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -1625,7 +1628,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -1660,7 +1663,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -1694,7 +1697,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -1729,7 +1732,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -1764,7 +1767,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -1798,7 +1801,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -1835,7 +1838,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -1872,7 +1875,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -1892,16 +1895,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 20,
    "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-   "summary": "The 2026 SNSF Ambizione call opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET. It was the last Ambizione call. The SNSF says a new postdoctoral scheme will replace both Ambizione and Postdoc.Mobility, launching in early 2028; the final Postdoc.Mobility call closes in August 2027. Details of the new scheme (eligibility, duration, funding) are due by the end of 2026. Its call dates have not been announced, so the 2028-01 opening is an estimate based only on \"early 2028\". Carlos was not eligible for the 2026 call because his PhD is expected in March 2027 and he has no Swiss link (no Swiss nationality or degree, and no 12 months at a Swiss institution). He cannot apply to Ambizione again. The successor scheme looks more open to him: it targets R2-level postdocs, has no time-since-PhD window, and requires employment at a Swiss host, e.g. with Klinovaja (Basel) or Neupert (Zurich). He should check the details expected at the end of 2026.",
-   "eligibility": "Rules for the 2026 (final) Ambizione call: a PhD defended no more than 4 years before the deadline, plus at least 12 months of postdoctoral research by the deadline, with no exceptions. Applicants also needed a Swiss link: Swiss nationality, a Swiss degree (master's or PhD), or at least 12 months of research at a Swiss institution after the PhD. The planned successor scheme from 2028 targets R2-level postdocs, has no time-based eligibility window, and requires employment at a Swiss host for the whole grant.",
-   "duration": "Up to 4 years (Ambizione)",
-   "salary": "The grant covers the grantee's own salary plus project funds. A separate project-only grant covers project funds without salary. Part-time work at a minimum of 0.8 FTE is allowed.",
+   "summary": "Ambizione is closed and there will be no more calls. The 2026 call opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET. SNSF says this was the last Ambizione deadline. There is no Ambizione call in 2027. A new SNSF postdoctoral scheme will replace both Ambizione and Postdoc.Mobility, starting in early 2028. It will drop fixed time-since-PhD windows and target R2-level researchers (postdoc or equivalent). SNSF has not announced a first-call date; it promised details on duration, funding and the transition by the end of 2026. The 2026 call gave up to 4 years of funding for the applicant's own salary plus project costs, at a Swiss higher education institution. Carlos was not eligible: he has no PhD yet (expected March 2027), Ambizione needed at least 12 months of research after the PhD, and he has no Swiss link (Swiss nationality, a Swiss degree, or 12 months of postdoc research in Switzerland). He should watch for the new SNSF scheme in 2028, for example with Klinovaja (Basel) or Neupert (Zurich). The Swiss-link rule may not carry over to the new scheme.",
+   "eligibility": "2026 (final) call: applicants needed a PhD and had to apply within 4 years of the PhD defence (medical applicants: within 9 years, with at least 3 years of clinical work). They needed at least 12 months of research after the PhD, with no exceptions. They also needed a Swiss link: Swiss nationality, a Swiss degree (master's, PhD or medical), or at least 12 months of research in Switzerland between the PhD and the deadline. Extensions were possible for reasons listed in the SNSF regulations, such as family duties. People in non-professorial academic posts could apply. A rejected applicant could resubmit once. The new scheme from 2028 will target R2-level researchers without fixed time windows; its full rules are still to be announced.",
+   "duration": "Up to 4 years",
+   "salary": "Standard grant: the applicant's own salary plus project costs. An 'Ambizione project grant' variant covered project funds only. Part-time work (at least 80% FTE) was possible for family care.",
    "start_date": null,
    "call_opens": "2027-09-01",
    "deadline": "2027-11-30",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-11-30T17:12:29+00:00",
+   "dates_checked": "2026-12-14T23:01:10+00:00",
    "status": "upcoming",
    "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
    "sources": [
@@ -1910,7 +1913,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -2156,6 +2159,42 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
+   "id": "aa6fdc8931ab",
+   "kind": "position",
+   "title": "Postdoc in Control of Open Quantum Systems and Quantum Optimisation (QUANTA project)",
+   "institution": "Aalborg University, Department of Electronic Systems",
+   "country": "Denmark",
+   "location": "Aalborg, Denmark",
+   "pi": "Rafal Wisniewski",
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Non-Hermitian physics & open quantum systems"
+   ],
+   "relevance": 45,
+   "relevance_reason": "Uses Lindblad open-system dynamics directly, but it is a control-theory and mathematics role in an engineering department, far from hybrid superconducting devices, and the deadline may be close or already passed given the January 2027 start.",
+   "summary": "A 32-month postdoc in the QUANTA project, funded by the Independent Research Fund Denmark, starting 1 January 2027. The work covers stability theory for open quantum systems described by Lindblad master equations and Kraus maps, reach-avoidance problems, and convergence analysis of control-based quantum optimisation algorithms. Applications go through Aalborg University's recruitment system via the official job ad. The deadline was not visible: the aggregator page blocked access, and the official AAU listing was not reached.",
+   "eligibility": "PhD required; strong mathematical background in stability theory of nonlinear/stochastic systems, quantum control or open quantum systems, or optimisation.",
+   "duration": "32 months",
+   "salary": null,
+   "start_date": "2027-01-01",
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://jobbank.dk/en/job/3157869/aalborg-universitet-aau/postdoc-in-control-of-open-quantum-systems-and-quantum-optimisation",
+   "sources": [
+    "Web search (topic: Non-Hermitian physics & open quantum systems)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "cc3a1bb0840b",
    "kind": "position",
    "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors",
@@ -2327,7 +2366,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -2361,7 +2400,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   },
@@ -2897,38 +2936,38 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
-   "id": "aa6fdc8931ab",
+   "id": "505a845824f4",
    "kind": "position",
-   "title": "Postdoc in Control of Open Quantum Systems and Quantum Optimisation (QUANTA project)",
-   "institution": "Aalborg University, Department of Electronic Systems",
-   "country": "Denmark",
-   "location": "Aalborg, Denmark",
-   "pi": "Rafal Wisniewski",
+   "title": "Postdoctoral Researcher in the Field of Computational Materials Science",
+   "institution": "Aalto University",
+   "country": "Finland",
+   "location": "Espoo, Finland",
+   "pi": null,
    "matched_pis": [],
    "pi_notes": {},
    "topics": [
-    "Non-Hermitian physics & open quantum systems"
+    "Theoretical & computational condensed matter (broad)"
    ],
    "relevance": 45,
-   "relevance_reason": "Uses Lindblad open-system dynamics directly, but it is a control-theory and mathematics role in an engineering department, far from hybrid superconducting devices, and the deadline may be close or already passed given the January 2027 start.",
-   "summary": "A 32-month postdoc in the QUANTA project, funded by the Independent Research Fund Denmark, starting 1 January 2027. The work covers stability theory for open quantum systems described by Lindblad master equations and Kraus maps, reach-avoidance problems, and convergence analysis of control-based quantum optimisation algorithms. Applications go through Aalborg University's recruitment system via the official job ad. The deadline was not visible: the aggregator page blocked access, and the official AAU listing was not reached.",
-   "eligibility": "PhD required; strong mathematical background in stability theory of nonlinear/stochastic systems, quantum control or open quantum systems, or optimisation.",
-   "duration": "32 months",
-   "salary": null,
-   "start_date": "2027-01-01",
+   "relevance_reason": "Computational materials science postdoc in Finland, a preferred country; it's only loosely related to your mesoscopic and topological superconductivity theory, but your numerical simulation skills could carry over.",
+   "summary": "Postdoctoral researcher post in computational materials science at Aalto University, paying 4246.40–4667.85 €/month. Applicants need a PhD in physics, materials science, electrical engineering or a related field and a strong background in the area. The excerpt doesn't give the duration, start date or deadline.",
+   "eligibility": null,
+   "duration": null,
+   "salary": "4246,40 - 4667,85 €/month",
+   "start_date": null,
    "call_opens": null,
    "deadline": null,
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
    "status": "unknown",
-   "url": "https://jobbank.dk/en/job/3157869/aalborg-universitet-aau/postdoc-in-control-of-open-quantum-systems-and-quantum-optimisation",
+   "url": "https://www.timeshighereducation.com/unijobs/listing/418616/postdoctoral-researcher-in-the-field-of-computational-materials-science/?TrackID=8&utm_source=rss&utm_medium=feed&utm_campaign=general",
    "sources": [
-    "Web search (topic: Non-Hermitian physics & open quantum systems)"
+    "Times Higher Education Jobs"
    ],
    "fellowship_id": null,
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
    "notified_status": null,
    "notified_on": null
   }
@@ -2940,7 +2979,7 @@ window.POSTDOC_DATA = {
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "high",
-   "last_searched": "2026-12-11T22:11:08+00:00"
+   "last_searched": "2026-12-14T23:00:39+00:00"
   },
   {
    "name": "Fabian Hassler",
@@ -2964,7 +3003,7 @@ window.POSTDOC_DATA = {
    "country": "Germany",
    "website": "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/",
    "priority": "normal",
-   "last_searched": "2026-12-03T05:20:39+00:00"
+   "last_searched": "2026-12-14T22:59:42+00:00"
   },
   {
    "name": "Bernard van Heck",
@@ -2980,7 +3019,7 @@ window.POSTDOC_DATA = {
    "country": "Netherlands",
    "website": "https://www.tudelft.nl/staff/m.t.wimmer",
    "priority": "high",
-   "last_searched": "2026-12-10T21:05:30+00:00"
+   "last_searched": "2026-12-14T22:58:53+00:00"
   },
   {
    "name": "Anton Akhmerov",
@@ -5290,6 +5329,60 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 34
+  },
+  {
+   "date": "2026-12-14T22:56:27+00:00",
+   "ai_enabled": true,
+   "raw_items": 232,
+   "candidates": 2,
+   "triaged": 2,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 1,
+     "notes": "Michael Wimmer's group (shared with Anton Akhmerov) has no funded postdoc opening right now. Its join page (https://quantumtinkerer.tudelft.nl/join/) says \"We do not have open positions at the moment\", but it invites people applying for their own fellowship to get in touch by email.\n\n- **QuTech job…"
+    },
+    {
+     "task": "pi:Felix von Oppen",
+     "found": 1,
+     "notes": "I found no open or upcoming postdoc posting in Felix von Oppen's group. I checked the group website (which has no jobs or openings page), the FU Berlin and Berlin University Alliance job boards (stellenticket / jobs.berlin-university-alliance.de) and Nature Careers, and searched for openings tied t…"
+    },
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "As of 2026-12-14 I found no open postdoc posting in Karsten Flensberg's group. The University of Copenhagen job portal, filtered to the Niels Bohr Institute, lists only one vacancy, an assistant professorship in experimental nanophotonics with a 2027-01-05 deadline.\n\nRecent related postings that ar…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "snsf-ambizione",
+     "status": "closed",
+     "deadline": "2026-11-03"
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 48,
+    "output_tokens": 10774,
+    "cache_read_tokens": 190593,
+    "cache_write_tokens": 46721,
+    "web_searches": 12,
+    "web_fetches": 0,
+    "cost_usd": 0.7781,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
   }
  ]
 };
