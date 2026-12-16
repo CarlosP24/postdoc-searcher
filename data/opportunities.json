@@ -258,6 +258,42 @@
   "notified_on": null
  },
  {
+  "id": "4096e0438d38",
+  "kind": "position",
+  "title": "Research Associate in Quantum Many-Body Physics, Tensor Networks and Quantum Computation (Fixed Term)",
+  "institution": "University of Cambridge",
+  "country": "United Kingdom",
+  "location": "Cambridge",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theoretical & computational condensed matter (broad)"
+  ],
+  "relevance": 50,
+  "relevance_reason": "This is a broad condensed-matter theory postdoc in quantum many-body physics and tensor networks at Cambridge, which sits next to your hybrid-superconductor work without matching it directly.",
+  "summary": "A fixed-term Research Associate post in the Department of Physics (West Cambridge) on quantum many-body physics, tensor networks and quantum computation. The salary is £33,662 to £46,970. The ad does not give the duration, the start date or the PI. Applications close on 2027-01-04.",
+  "eligibility": null,
+  "duration": null,
+  "salary": "£33,662 to £46,970",
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2027-01-04",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "open",
+  "url": "https://www.jobs.ac.uk/job/DTZ572/research-associate-in-quantum-many-body-physics-tensor-networks-and-quantum-computation-fixed-term",
+  "sources": [
+   "jobs.ac.uk"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
   "id": "4ca39c3d0fae",
   "kind": "fellowship",
   "title": "UZH Postdoc Grant 2027 call (University of Zurich internal postdoc funding, can be hosted in the Neupert group)",
@@ -1087,7 +1123,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1778,16 +1814,16 @@
   "topics": [],
   "relevance": 20,
   "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-  "summary": "Ambizione is closed and there will be no more calls. The 2026 call opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET. SNSF says this was the last Ambizione deadline. There is no Ambizione call in 2027. A new SNSF postdoctoral scheme will replace both Ambizione and Postdoc.Mobility, starting in early 2028. It will drop fixed time-since-PhD windows and target R2-level researchers (postdoc or equivalent). SNSF has not announced a first-call date; it promised details on duration, funding and the transition by the end of 2026. The 2026 call gave up to 4 years of funding for the applicant's own salary plus project costs, at a Swiss higher education institution. Carlos was not eligible: he has no PhD yet (expected March 2027), Ambizione needed at least 12 months of research after the PhD, and he has no Swiss link (Swiss nationality, a Swiss degree, or 12 months of postdoc research in Switzerland). He should watch for the new SNSF scheme in 2028, for example with Klinovaja (Basel) or Neupert (Zurich). The Swiss-link rule may not carry over to the new scheme.",
-  "eligibility": "2026 (final) call: applicants needed a PhD and had to apply within 4 years of the PhD defence (medical applicants: within 9 years, with at least 3 years of clinical work). They needed at least 12 months of research after the PhD, with no exceptions. They also needed a Swiss link: Swiss nationality, a Swiss degree (master's, PhD or medical), or at least 12 months of research in Switzerland between the PhD and the deadline. Extensions were possible for reasons listed in the SNSF regulations, such as family duties. People in non-professorial academic posts could apply. A rejected applicant could resubmit once. The new scheme from 2028 will target R2-level researchers without fixed time windows; its full rules are still to be announced.",
-  "duration": "Up to 4 years",
-  "salary": "Standard grant: the applicant's own salary plus project costs. An 'Ambizione project grant' variant covered project funds only. Part-time work (at least 80% FTE) was possible for family care.",
+  "summary": "The SNSF Ambizione call is closed. The 2026 call opened on 2026-08-03 and closed on 2026-11-03 at 17:00 CET. SNSF has said this was the final Ambizione call: there will be no call in 2027, and a new postdoctoral scheme will launch in 2028. SNSF has not yet named that scheme or given its dates or rules, so call_opens and deadline are null. For the 2026 call, decisions come in May–August 2027 and projects start between 2027-09-01 and 2028-09-01.\n\nCarlos does not appear eligible, and the scheme no longer exists in any case. Applicants had to submit within 4 years of their PhD defence and needed at least 12 months of postdoctoral research by the deadline. His PhD is expected in 2027-03. He also lacks the Swiss link that was newly required: Swiss nationality, a Swiss degree, or at least 12 months of research in Switzerland after the PhD. He should watch for the 2028 successor scheme. Its Swiss-link rule may apply, so he would probably need to work in Switzerland first.",
+  "eligibility": "These are the rules for the 2026 call, the last one. You need a PhD (or completed medical studies). You must apply no later than 4 years after your PhD defence (9 years after the medical exam for clinicians with at least 3 years of clinical work). You need at least 12 months of research after the PhD by the deadline, with no exceptions. You also need a Swiss link, meaning one of: Swiss nationality, a Swiss master's or doctorate (or equivalent), or at least 12 months of research or clinical work at a Swiss institution between the PhD and the deadline. Non-professorial academic staff can apply. Anyone who applies to Ambizione 2026 cannot apply to SNSF Starting Grants 2027.",
+  "duration": "Up to 4 years (minimum 0.8 FTE, so part-time is possible)",
+  "salary": "A full Ambizione grant covers your own salary plus project funds. A project-only grant covers project funds without salary.",
   "start_date": null,
   "call_opens": "2027-09-01",
   "deadline": "2027-11-30",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-12-14T23:01:10+00:00",
+  "dates_checked": "2026-12-16T16:11:48+00:00",
   "status": "upcoming",
   "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
   "sources": [
@@ -2501,8 +2537,12 @@
   "country": "Germany",
   "location": "Garching (Munich), Germany",
   "pi": "Laura Classen, Michael Knap, Johannes Knolle, Barbara Kraus, Sanjay Moudgalya, Marko Ljubotina, Frank Pollmann, Peter Rabl",
-  "matched_pis": [],
-  "pi_notes": {},
+  "matched_pis": [
+   "Fabian Hassler"
+  ],
+  "pi_notes": {
+   "Fabian Hassler": "same institution — ask whether you could join / collaborate"
+  },
   "topics": [
    "Non-Hermitian physics & open quantum systems",
    "Theoretical & computational condensed matter (broad)",
@@ -2511,7 +2551,7 @@
   ],
   "relevance": 62,
   "relevance_reason": "This is a top theory group covering superconductivity and topological phases, though not hybrid nanowires specifically; the official deadline has passed, but late applications are still being considered.",
-  "summary": "TUM is hiring for several theory postdocs shared across the groups of Classen, Knap, Knolle, Kraus, Moudgalya, Ljubotina, Pollmann and Rabl. Listed topics include nonequilibrium quantum dynamics, topological phases, superconductivity, quantum optics and quantum devices. The start date is flexible, from Fall 2027, and pay follows TV-L. The official deadline was 2026-11-22, but the ad says later applications may also be considered. Apply on AcademicJobsOnline with a CV, research statement, publication list and two letters of recommendation.",
+  "summary": "This is a joint call from TUM's condensed-matter and quantum-information theory groups (Classen, Knap, Knolle, Kraus, Moudgalya, Ljubotina, Pollmann, Rabl). They plan to appoint one or more postdocs from Fall 2027, with a flexible start date. Topics include many-body systems, topological phases, superconductivity, nonequilibrium dynamics, quantum computing and the verification of quantum devices, and the groups encourage collaboration with experimentalists. Pay follows the TV-L scale. Apply through AcademicJobsOnline with a CV, research statement, publication list and two reference letters. The official deadline was 2026-11-22, but the posting says later applications may also be considered.",
   "eligibility": "PhD in physics or a related field",
   "duration": null,
   "salary": "TV-L (German public-sector pay scale)",
@@ -2533,7 +2573,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
