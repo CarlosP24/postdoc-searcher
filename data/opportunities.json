@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -104,49 +104,6 @@
   "last_seen": "2026-11-09",
   "notified_status": "open",
   "notified_on": "2026-11-09"
- },
- {
-  "id": "0815f6e0d81f",
-  "kind": "fellowship",
-  "title": "ML4Q Postdoctoral Fellowship (Cluster of Excellence Matter and Light for Quantum Computing) – host: Hassler group, RWTH Aachen",
-  "institution": "Cluster of Excellence ML4Q (Universities of Cologne, Bonn, RWTH Aachen, HHU Düsseldorf, FZ Jülich); host: Institute for Quantum Information, RWTH Aachen",
-  "country": "Germany",
-  "location": "Aachen, Germany",
-  "pi": "Fabian Hassler",
-  "matched_pis": [
-   "Fabian Hassler"
-  ],
-  "pi_notes": {
-   "Fabian Hassler": "found while searching this PI's institution"
-  },
-  "topics": [
-   "Hybrid semiconductor–superconductor nanostructures",
-   "Quantum transport in mesoscopic systems",
-   "Theory of quantum devices & qubits",
-   "Topological superconductivity & Majorana modes"
-  ],
-  "relevance": 85,
-  "relevance_reason": "This prestigious independent fellowship could be held in Hassler's Majorana/mesoscopics theory group, and the autumn-2027 start fits your expected March 2027 PhD. Ask ML4Q whether you can apply before defending, since that is still unclear.",
-  "summary": "This is an independent 2-year postdoctoral fellowship hosted by an ML4Q group of your choice; it covers the position plus consumables and travel. Up to two fellowships are funded centrally, with more possible if extra funding becomes available. The earliest start is autumn 2027. Apply by 14 December 2026 with a single PDF sent to ml4q-office@uni-koeln.de. The PDF should contain a research statement (up to 3 pages), a statement on connections to the cluster (up to 0.5 page), a CV, a publication list, two referees and the name of the host group. You must discuss the application with the host group beforehand.",
-  "eligibility": "Usually no more than 4 years since your PhD, with allowance for career breaks. You must agree on a host ML4Q group before applying. Not open to current or recent (within 3 years) ML4Q group members, or to anyone whose current or former (co-)supervisor is an ML4Q member.",
-  "duration": "2 years",
-  "salary": null,
-  "start_date": "2027-09",
-  "call_opens": "2026-10-15",
-  "deadline": "2026-12-14",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "open",
-  "url": "https://ml4q.de/ml4q-fellowships/",
-  "sources": [
-   "Web search (pi: Fabian Hassler)"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-07",
-  "last_seen": "2026-12-11",
-  "notified_status": "open",
-  "notified_on": "2026-11-07"
  },
  {
   "id": "b9cbd95ee71f",
@@ -416,76 +373,6 @@
   "notified_on": null
  },
  {
-  "id": "a56348ef3c0a",
-  "kind": "position",
-  "title": "Research Fellow in Theoretical Physics",
-  "institution": "University of Birmingham",
-  "country": "United Kingdom",
-  "location": "Birmingham",
-  "pi": null,
-  "matched_pis": [],
-  "pi_notes": {},
-  "topics": [
-   "Theoretical & computational condensed matter (broad)"
-  ],
-  "relevance": 45,
-  "relevance_reason": "This is a theoretical physics postdoc at a UK university with a condensed matter theory group, but the ad doesn't say what the research covers, and you won't have your PhD until 2027-03.",
-  "summary": "Research Fellow in Theoretical Physics in the School of Physics & Astronomy, College of Engineering and Physical Sciences, paid on Grade 7. The ad was placed on 3 December and closes on 2026-12-15. It doesn't give the research topic, contract length, start date or requirements, so check the full posting for these.",
-  "eligibility": null,
-  "duration": null,
-  "salary": "Grade 7",
-  "start_date": null,
-  "call_opens": null,
-  "deadline": "2026-12-15",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "open",
-  "url": "https://www.jobs.ac.uk/job/DTV622/research-fellow-in-theoretical-physics",
-  "sources": [
-   "jobs.ac.uk"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04",
-  "notified_status": null,
-  "notified_on": null
- },
- {
-  "id": "a62b525976a5",
-  "kind": "position",
-  "title": "Postdoctoral Research Associate in Mathematical Physics (Senior Research Associate)",
-  "institution": "Lancaster University",
-  "country": "United Kingdom",
-  "location": "Bailrigg, Lancaster",
-  "pi": null,
-  "matched_pis": [],
-  "pi_notes": {},
-  "topics": [],
-  "relevance": 45,
-  "relevance_reason": "This is a postdoc in the UK, but the ad says only 'mathematical physics', so the research topic is unclear and the fit is weak but possible.",
-  "summary": "Postdoctoral Research Associate (Senior Research Associate grade) in Mathematical Physics at Lancaster University. Full-time, fixed-term post paying £40,704–£46,970. The listing does not give the research project, PI or requirements, so check the full ad on jobs.ac.uk before applying.",
-  "eligibility": null,
-  "duration": null,
-  "salary": "£40,704 to £46,970\n                                    (Full time, indefinite with end date)",
-  "start_date": null,
-  "call_opens": null,
-  "deadline": "2026-12-15",
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "open",
-  "url": "https://www.jobs.ac.uk/job/DTT998/postdoctoral-research-associate-in-mathematical-physics-senior-research-associate",
-  "sources": [
-   "jobs.ac.uk"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
-  "notified_status": null,
-  "notified_on": null
- },
- {
   "id": "9344b2c2ff0e",
   "kind": "position",
   "title": "Postdoctoral position in theoretical physics at ENS (ANR GTB project)",
@@ -564,7 +451,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -720,9 +607,9 @@
    "Annica Black-Schaffer": "★ PI of this offer"
   },
   "topics": [
-   "Topological superconductivity & Majorana modes",
    "Non-Hermitian physics & open quantum systems",
-   "Theoretical & computational condensed matter (broad)"
+   "Theoretical & computational condensed matter (broad)",
+   "Topological superconductivity & Majorana modes"
   ],
   "relevance": 78,
   "relevance_reason": "This is a listed PI working on topological superconductivity and non-Hermitian ordering, which matches the candidate's interests, but it is a fellowship co-application route rather than a funded opening.",
@@ -743,7 +630,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04",
+  "last_seen": "2026-12-16",
   "notified_status": "rolling",
   "notified_on": "2026-12-04"
  },
@@ -816,7 +703,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -893,7 +780,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -958,7 +845,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1005,16 +892,16 @@
   "topics": [],
   "relevance": 95,
   "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-  "summary": "The 2026 call (HORIZON-MSCA-2026-PF-01) is closed. It opened on 9 April 2026 and closed on 9 September 2026, and results are due around 9 February 2027. The next call, HORIZON-MSCA-2027-PF-01, has planned dates in the 2026-27 work programme: it opens on 7 April 2027 and closes on 8 September 2027. The call budget is about €330M. These dates are marked as indicative until the call is published on the Funding & Tenders Portal. The European fellowship lasts 1–2 years at a host in an EU Member State or a Horizon Europe Associated Country. It can include an optional placement of up to 6 months in a non-academic organisation. The host supervisor (PI) and the candidate write the proposal together, and the host signs the grant and employs the fellow. Carlos appears eligible for the 2027 call. His PhD is expected in March 2027, which is before the September 2027 deadline, and a defended thesis counts even before the degree is formally awarded. He would have far fewer than 8 years of experience after the PhD. Because he has lived in Spain the whole time, he cannot use a Spanish host under the mobility rule. Hosts in Denmark (e.g. Flensberg or Burrello at NBI), Germany, the Netherlands, Sweden, Switzerland (Associated Country status should be checked in the 2027 call) or the UK would satisfy it, as long as his time spent in that country stays at or under 12 months in the 36 months before the deadline. His 2025 research visit to Copenhagen counts toward that limit, so if it lasted long, he should check it before choosing a Danish host.",
-  "eligibility": "Any nationality. You must hold a PhD by the call deadline; a successfully defended thesis counts even if the degree is not yet formally awarded. You may have at most 8 years of full-time research experience after the PhD. Career breaks, time outside research and some research time in third countries (for returning EU nationals) do not count. Mobility rule: in the 36 months before the deadline you must not have lived or worked for more than 12 months in the country of the host organisation. From 2026, applicants who scored below 80% the previous year face resubmission restrictions.",
-  "duration": "12–24 months (European Fellowships). An optional non-academic placement of up to 6 months can be added at the end.",
-  "salary": "Unit costs are paid to the host: a living allowance (country-corrected), a mobility allowance, and family, long-term leave and special-needs allowances where applicable. Research, training and networking costs and management/indirect costs are also covered. No co-funding is required from the host. Exact monthly amounts are in the MSCA work programme and guide for applicants; I did not find or check them in this search.",
+  "summary": "No call is open right now. The 2026 call (HORIZON-MSCA-2026-PF-01) opened on 9 April 2026 and closed on 9 September 2026. Its results are due around February 2027. The next call is HORIZON-MSCA-2027-PF-01-01, listed as forthcoming. Third-party listings give a planned opening of 7 April 2027 and a deadline of 8 September 2027 at 17:00 Brussels time, but these are not yet confirmed on the EC Funding & Tenders Portal. They do match the usual April–September pattern, and results would come around February 2028. Carlos appears eligible for the 2027 call. His PhD is expected in March 2027, before the September 2027 deadline, and a successful defence counts even before the formal award. He would be at 0 years past the PhD, well under the 8-year cap. Because he has lived in Spain only, every preferred host country except Spain passes the mobility rule (no more than 12 months of residence or main activity in the host country in the 36 months before the deadline). The 2025 research visit to Copenhagen should be checked against this rule if Denmark is the host, but a short visit is very unlikely to reach 12 months. The European Fellowship must be held in an EU Member State or a Horizon Europe Associated Country. Under the 2026–27 rules, the UK and Switzerland should qualify as associated countries. Hosts such as Flensberg or Burrello (Copenhagen), the FU Berlin groups, TU Delft, Basel, Uppsala and Lund are all possible. He should agree a host PI by spring 2027. If a previous proposal scored below 80%, new resubmission restrictions apply from 2026.",
+  "eligibility": "Applicants must hold a PhD by the call deadline; a successfully defended thesis counts even without the formal award. They may have at most 8 years of full-time research experience after the PhD. Career breaks, time outside research and, for EU nationals or long-term residents returning to Europe, research years in third countries are not counted. Any nationality may apply. Mobility rule for European Fellowships: no more than 12 months of residence or main activity in the host's country during the 36 months before the deadline. From 2026, resubmission restrictions apply to proposals that previously scored below 80%.",
+  "duration": "European Fellowships last 12–24 months at a host in an EU Member State or Horizon Europe Associated Country. Short secondments are allowed, plus an optional non-academic placement of up to 6 months at the end.",
+  "salary": "Under the 2026–27 Work Programme, the fellow receives a living allowance of €6,350 per month multiplied by the host country's correction coefficient (the 2024–25 calls used €5,990). On top of that come a mobility allowance of €710 per month and a family allowance of €660 per month where applicable. Long-term leave and special-needs allowances are optional. The host institution receives unit contributions for research, training and networking costs (about €1,000 per person-month) and for management and indirect costs (about €650 per person-month).",
   "start_date": null,
   "call_opens": "2027-04-07",
   "deadline": "2027-09-08",
   "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": "2026-12-02T00:05:27+00:00",
+  "dates_estimated": true,
+  "dates_checked": "2026-12-16T01:26:57+00:00",
   "status": "upcoming",
   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
   "sources": [
@@ -1023,7 +910,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1088,7 +975,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1257,7 +1144,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": "upcoming",
   "notified_on": "2026-12-03"
  },
@@ -1344,7 +1231,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1589,7 +1476,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -1624,7 +1511,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -1659,7 +1546,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -1693,7 +1580,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -1728,7 +1615,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -1763,7 +1650,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -1797,7 +1684,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -1834,7 +1721,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -1871,7 +1758,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -1909,7 +1796,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -2398,7 +2285,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -2432,7 +2319,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "notified_status": null,
   "notified_on": null
  },
@@ -2522,6 +2409,49 @@
   "fellowship_id": null,
   "first_seen": "2026-11-07",
   "last_seen": "2026-11-14",
+  "notified_status": "open",
+  "notified_on": "2026-11-07"
+ },
+ {
+  "id": "0815f6e0d81f",
+  "kind": "fellowship",
+  "title": "ML4Q Postdoctoral Fellowship (Cluster of Excellence Matter and Light for Quantum Computing) – host: Hassler group, RWTH Aachen",
+  "institution": "Cluster of Excellence ML4Q (Universities of Cologne, Bonn, RWTH Aachen, HHU Düsseldorf, FZ Jülich); host: Institute for Quantum Information, RWTH Aachen",
+  "country": "Germany",
+  "location": "Aachen, Germany",
+  "pi": "Fabian Hassler",
+  "matched_pis": [
+   "Fabian Hassler"
+  ],
+  "pi_notes": {
+   "Fabian Hassler": "found while searching this PI's institution"
+  },
+  "topics": [
+   "Hybrid semiconductor–superconductor nanostructures",
+   "Quantum transport in mesoscopic systems",
+   "Theory of quantum devices & qubits",
+   "Topological superconductivity & Majorana modes"
+  ],
+  "relevance": 85,
+  "relevance_reason": "This prestigious independent fellowship could be held in Hassler's Majorana/mesoscopics theory group, and the autumn-2027 start fits your expected March 2027 PhD. Ask ML4Q whether you can apply before defending, since that is still unclear.",
+  "summary": "This is an independent 2-year postdoctoral fellowship hosted by an ML4Q group of your choice; it covers the position plus consumables and travel. Up to two fellowships are funded centrally, with more possible if extra funding becomes available. The earliest start is autumn 2027. Apply by 14 December 2026 with a single PDF sent to ml4q-office@uni-koeln.de. The PDF should contain a research statement (up to 3 pages), a statement on connections to the cluster (up to 0.5 page), a CV, a publication list, two referees and the name of the host group. You must discuss the application with the host group beforehand.",
+  "eligibility": "Usually no more than 4 years since your PhD, with allowance for career breaks. You must agree on a host ML4Q group before applying. Not open to current or recent (within 3 years) ML4Q group members, or to anyone whose current or former (co-)supervisor is an ML4Q member.",
+  "duration": "2 years",
+  "salary": null,
+  "start_date": "2027-09",
+  "call_opens": "2026-10-15",
+  "deadline": "2026-12-14",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://ml4q.de/ml4q-fellowships/",
+  "sources": [
+   "Web search (pi: Fabian Hassler)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-12-11",
   "notified_status": "open",
   "notified_on": "2026-11-07"
  },
@@ -2713,6 +2643,76 @@
   "fellowship_id": null,
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-18",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "a56348ef3c0a",
+  "kind": "position",
+  "title": "Research Fellow in Theoretical Physics",
+  "institution": "University of Birmingham",
+  "country": "United Kingdom",
+  "location": "Birmingham",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theoretical & computational condensed matter (broad)"
+  ],
+  "relevance": 45,
+  "relevance_reason": "This is a theoretical physics postdoc at a UK university with a condensed matter theory group, but the ad doesn't say what the research covers, and you won't have your PhD until 2027-03.",
+  "summary": "Research Fellow in Theoretical Physics in the School of Physics & Astronomy, College of Engineering and Physical Sciences, paid on Grade 7. The ad was placed on 3 December and closes on 2026-12-15. It doesn't give the research topic, contract length, start date or requirements, so check the full posting for these.",
+  "eligibility": null,
+  "duration": null,
+  "salary": "Grade 7",
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2026-12-15",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://www.jobs.ac.uk/job/DTV622/research-fellow-in-theoretical-physics",
+  "sources": [
+   "jobs.ac.uk"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "a62b525976a5",
+  "kind": "position",
+  "title": "Postdoctoral Research Associate in Mathematical Physics (Senior Research Associate)",
+  "institution": "Lancaster University",
+  "country": "United Kingdom",
+  "location": "Bailrigg, Lancaster",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [],
+  "relevance": 45,
+  "relevance_reason": "This is a postdoc in the UK, but the ad says only 'mathematical physics', so the research topic is unclear and the fit is weak but possible.",
+  "summary": "Postdoctoral Research Associate (Senior Research Associate grade) in Mathematical Physics at Lancaster University. Full-time, fixed-term post paying £40,704–£46,970. The listing does not give the research project, PI or requirements, so check the full ad on jobs.ac.uk before applying.",
+  "eligibility": null,
+  "duration": null,
+  "salary": "£40,704 to £46,970\n                                    (Full time, indefinite with end date)",
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2026-12-15",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "closed",
+  "url": "https://www.jobs.ac.uk/job/DTT998/postdoctoral-research-associate-in-mathematical-physics-senior-research-associate",
+  "sources": [
+   "jobs.ac.uk"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
   "notified_status": null,
   "notified_on": null
  },
