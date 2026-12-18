@@ -982,18 +982,37 @@
   "e21454712246": "2026-12-17",
   "3113b01c4843": "2026-12-17",
   "355d06317c1a": "2026-12-17",
-  "33bff913e37f": "2026-12-17"
+  "33bff913e37f": "2026-12-17",
+  "27ddf1b45513": "2026-12-18",
+  "7524a4bfa942": "2026-12-18",
+  "47cfa5990ae5": "2026-12-18",
+  "0c69d5d34849": "2026-12-18",
+  "613416fb6553": "2026-12-18",
+  "205d1ee69fa8": "2026-12-18",
+  "2362898d6b6e": "2026-12-18",
+  "38d7a6b0ffd2": "2026-12-18",
+  "997094234ceb": "2026-12-18",
+  "663370c1a02e": "2026-12-18",
+  "7b02316578c4": "2026-12-18",
+  "a276c5c8e394": "2026-12-18",
+  "2a6baec551d9": "2026-12-18",
+  "07565f4a12f2": "2026-12-18",
+  "15dc90aa3625": "2026-12-18",
+  "5f432577ae3e": "2026-12-18",
+  "81d2505b2c7f": "2026-12-18",
+  "f532b1e48024": "2026-12-18",
+  "bef9b064175b": "2026-12-18"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-17T11:48:37+00:00",
+   "checked": "2026-12-18T11:29:30+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-17T11:48:38+00:00",
+   "checked": "2026-12-18T11:29:32+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1008,17 +1027,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-17T11:48:47+00:00",
+   "checked": "2026-12-18T11:29:39+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-12-17T11:48:51+00:00",
+   "checked": "2026-12-18T11:29:44+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-17T11:48:55+00:00",
+   "checked": "2026-12-18T11:29:48+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1028,35 +1047,35 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-17T11:48:58+00:00",
+   "checked": "2026-12-18T11:29:50+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-17T11:48:39+00:00",
+   "checked": "2026-12-18T11:29:32+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-17T11:48:48+00:00",
+   "checked": "2026-12-18T11:29:41+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-12-17T11:49:00+00:00",
+   "checked": "2026-12-18T11:29:52+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-17T11:48:50+00:00",
+   "checked": "2026-12-18T11:29:43+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
-  "pi:Karsten Flensberg": "2026-12-14T23:00:39+00:00",
+  "pi:Karsten Flensberg": "2026-12-18T11:30:36+00:00",
   "pi:Piet Brouwer": "2026-12-17T11:49:46+00:00",
   "pi:Bernard van Heck": "2026-12-17T11:50:52+00:00",
-  "pi:Michael Wimmer": "2026-12-14T22:58:53+00:00",
+  "pi:Michael Wimmer": "2026-12-18T11:31:23+00:00",
   "pi:Anton Akhmerov": "2026-12-16T01:24:34+00:00",
   "pi:Martin Leijnse": "2026-12-16T01:25:17+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-12T20:56:26+00:00",
@@ -1070,7 +1089,7 @@
   "pi:Annica Black-Schaffer": "2026-12-16T01:25:57+00:00",
   "pi:Michele Burrello": "2026-12-16T16:09:22+00:00",
   "pi:Titus Neupert": "2026-12-17T11:51:52+00:00",
-  "pi:Pascal Simon": "2026-12-06T14:34:54+00:00",
+  "pi:Pascal Simon": "2026-12-18T11:32:00+00:00",
   "pi:Bruno Amorim": "2026-12-08T16:58:07+00:00",
   "pi:Jelena Klinovaja": "2026-12-09T19:11:07+00:00"
  },
@@ -1113,19 +1132,21 @@
    ]
   },
   "dfg-walter-benjamin": {
-   "checked": "2026-12-04T06:11:23+00:00",
+   "checked": "2026-12-18T11:32:53+00:00",
    "status": "rolling",
    "call_opens": null,
    "deadline": null,
    "dates_estimated": false,
-   "summary": "The DFG Walter Benjamin Programme has no deadline. You can submit a proposal at any time, the DFG takes about six months on average to decide, and funding must start within one year of approval. It funds your own research project for up to two years. In Germany it is paid as a position at the host in the \"postdoctoral researcher and comparable\" staff category; abroad it is paid as a fellowship. You also get money for project costs, travel and publications. Carlos can apply for the position in Germany: the DFG FAQ says no nationality or prior-German-work restrictions apply to it. He can submit once his dissertation has gone to the examinations office (expected around early 2027), but funding can only start after he completes the PhD. He is not eligible for the abroad fellowship, which requires schooling or at least three years of research work in Germany. A good fit would be a German host such as Brouwer or von Oppen (FU Berlin) or Hassler (RWTH Aachen).",
-   "eligibility": "For postdocs early in their career, measured against the EU \"recognised researcher\" (R2) level. No fixed number of years since the PhD is stated. You can submit once your dissertation has gone to the examinations office, but funding starts only after the doctorate is completed. Position in Germany: no nationality or residence restrictions. You need a host institution other than your PhD or current institution (exceptions must be justified). Fellowship abroad: you must have done most of your schooling and university education in Germany, or have worked at least three continuous years in the German research system right before applying. You must also have spent no more than three years abroad for research after the PhD, and no more than one year at the chosen host. The project cannot be at a for-profit entity.",
-   "duration": "Generally up to 24 months. Fellowships in France are limited to 12 months, or up to 24 months if you move to a second French institution.",
-   "funding": "In Germany: a salaried position at the host in the \"postdoctoral researcher and comparable\" staff category. Abroad: a fellowship with a monthly basic amount plus foreign, cost-of-living, travel and child allowances. Both routes include an allowance for direct project costs, travel and publications. The host institution must provide an employer's declaration, and a local host researcher must give a statement committing to support your project and career development. The host institution also confirms that the project can be administered under DFG rules (form 2.00).",
+   "summary": "The DFG Walter Benjamin Programme has no call cycle. It is permanently open and proposals can be submitted at any time through the DFG's elan portal. You write your own research proposal and choose a host institution. It funds the early postdoctoral phase for generally up to 2 years, either as a \"postdoctoral researcher\" position at a German host or as a fellowship abroad. Both options also include an allowance for direct project costs, travel and publications. Carlos looks eligible for the Germany position option once his PhD is finished (expected March 2027). The programme requires a completed doctorate and gives no fixed limit on years since the PhD, and moving from ICMM-CSIC to a German host meets the rule that you change institution. He is not eligible for the abroad fellowship option, which needs three years of continuous research in Germany or schooling and university mainly in Germany. Natural hosts would be Fabian Hassler (RWTH Aachen) or Piet Brouwer and Felix von Oppen (FU Berlin). He would need to agree the project and host commitment before submitting. Because review takes several months, he would have to submit soon after his defence for a start in late 2027 or 2028.",
+   "eligibility": "This is for researchers in the early postdoctoral phase, and the doctorate must be completed. DFG documents say there is no fixed cutoff of a certain number of years after the PhD. Nationality is not restricted. The programme generally requires moving to a different research institution. The host must be non-profit and must allow the results to be published openly. The Germany position option (the one relevant to Carlos) is open to researchers coming from abroad. The fellowship-abroad option has two routes. One requires at least 3 years of continuous research work in Germany immediately before submission. The other is for applicants who did most of their schooling and higher education in Germany, have spent no more than 3 years abroad on research since the doctorate, and have worked no more than 1 year at the host. Carlos would not meet the abroad requirements.",
+   "duration": "Generally up to 2 years. Fellowships at French institutions are generally limited to 12 months, or up to 24 months if the researcher moves to a second French institution.",
+   "funding": "In Germany, a position in the \"postdoctoral researcher and comparable\" staff category at the host, usually on the TV-L E13 public-sector pay scale (the exact grade is not on the page). Abroad, a fellowship made up of a monthly basic amount plus foreign, cost-of-living, travel and child-related allowances, which can be estimated with the DFG Award Calculator. Both options add an allowance for direct project costs, travel and publications.",
    "url": "https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/walter-benjamin",
    "sources": [
     "https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/walter-benjamin",
-    "https://www.dfg.de/en/research_funding/faq/faq_walter_benjamin/index.html"
+    "https://www.dfg.de/en/research_funding/faq/faq_walter_benjamin/index.html",
+    "https://www.dfg.de/formulare/50_10/50_10_en.pdf",
+    "https://dfg.de/resource/blob/333460/391075a20ce2e7344eafe691c9662e81/prospects-vortrag-wbp-en-data.pdf"
    ]
   },
   "la-caixa-junior-leader-incoming": {
@@ -3823,6 +3844,60 @@
     "backend": "claude-code"
    },
    "open_total": 33
+  },
+  {
+   "date": "2026-12-18T11:28:04+00:00",
+   "ai_enabled": true,
+   "raw_items": 190,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "Searched within budget (5 searches and 3 fetches). Sources checked: the NBI jobs page, the UCPH job portal filtered to the Niels Bohr Institute, a general web search for Flensberg openings, and the Novo Nordisk Foundation and MSCA calls. Today (2026-12-18) there is no open postdoc in Flensberg's gr…"
+    },
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 0,
+     "notes": "I found no new postdoc openings in Michael Wimmer's group (QuTech / Kavli Institute of Nanoscience, TU Delft) as of 2026-12-18.\n\nThe only Wimmer-linked postdoc I found is the one you already have: \"Postdoc researcher in spin-based platforms (theory of solid-state quantum computing)\", https://qutech…"
+    },
+    {
+     "task": "pi:Pascal Simon",
+     "found": 0,
+     "notes": "I found no open or soon-to-open postdoc opportunities with Pascal Simon (LPS Orsay, Université Paris-Saclay) as of 2026-12-18.\n\n- **Simon's group:** The only advert I found from his group is a 2023 PDF (https://equipes2.lps.u-psud.fr/wp-content/uploads/2023/02/2023_postdoc_vff.pdf). It was for an A…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "dfg-walter-benjamin",
+     "status": "rolling",
+     "deadline": null
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 52,
+    "output_tokens": 10321,
+    "cache_read_tokens": 226899,
+    "cache_write_tokens": 53880,
+    "web_searches": 17,
+    "web_fetches": 0,
+    "cost_usd": 0.8932,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 34
   }
  ]
 }
