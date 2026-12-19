@@ -1001,18 +1001,60 @@
   "5f432577ae3e": "2026-12-18",
   "81d2505b2c7f": "2026-12-18",
   "f532b1e48024": "2026-12-18",
-  "bef9b064175b": "2026-12-18"
+  "bef9b064175b": "2026-12-18",
+  "acb59e0ad421": "2026-12-19",
+  "4cdd95f1a227": "2026-12-19",
+  "1ee73256fb1e": "2026-12-19",
+  "41e7d8f73f7a": "2026-12-19",
+  "739542279cd5": "2026-12-19",
+  "0a6b459d8508": "2026-12-19",
+  "47f5e611f05f": "2026-12-19",
+  "bd0f08efae62": "2026-12-19",
+  "28e24abd758c": "2026-12-19",
+  "8b65a622c02f": "2026-12-19",
+  "0f4c246f2240": "2026-12-19",
+  "5f1240d61a85": "2026-12-19",
+  "f855aad3e65a": "2026-12-19",
+  "887edc8149cd": "2026-12-19",
+  "e85266ba043f": "2026-12-19",
+  "2507cf57c467": "2026-12-19",
+  "b593a6f0feed": "2026-12-19",
+  "723ec3c67ed8": "2026-12-19",
+  "7a5ac2c07855": "2026-12-19",
+  "66938e4c351d": "2026-12-19",
+  "795acb240b7c": "2026-12-19",
+  "d9c00f605ff3": "2026-12-19",
+  "67e2dc95fead": "2026-12-19",
+  "3f3704ba8782": "2026-12-19",
+  "a5173f44ca5e": "2026-12-19",
+  "0ee9bf141471": "2026-12-19",
+  "9d2d76cd4ff6": "2026-12-19",
+  "9e7e50cd7329": "2026-12-19",
+  "145d8316c470": "2026-12-19",
+  "e3095b328e81": "2026-12-19",
+  "9d2d0bd26db7": "2026-12-19",
+  "b4f266fb29f6": "2026-12-19",
+  "c6e9b45cf34e": "2026-12-19",
+  "35a2c0aa458f": "2026-12-19",
+  "7e1b264027d9": "2026-12-19",
+  "ffa3a353b438": "2026-12-19",
+  "0a9b1cf6677c": "2026-12-19",
+  "30fe4d744bd3": "2026-12-19",
+  "364cbf94b2db": "2026-12-19",
+  "f2bfcef4dbe6": "2026-12-19",
+  "89fa735d6b6d": "2026-12-19",
+  "ab660be16589": "2026-12-19"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-18T11:29:30+00:00",
+   "checked": "2026-12-19T10:54:22+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-18T11:29:32+00:00",
+   "checked": "2026-12-19T10:54:23+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1027,17 +1069,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-18T11:29:39+00:00",
+   "checked": "2026-12-19T10:54:29+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-12-18T11:29:44+00:00",
+   "checked": "2026-12-19T10:54:34+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-18T11:29:48+00:00",
+   "checked": "2026-12-19T10:54:37+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1047,27 +1089,27 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-18T11:29:50+00:00",
+   "checked": "2026-12-19T10:54:40+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-18T11:29:32+00:00",
+   "checked": "2026-12-19T10:54:23+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-18T11:29:41+00:00",
+   "checked": "2026-12-19T10:54:31+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-12-18T11:29:52+00:00",
+   "checked": "2026-12-19T10:54:42+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-18T11:29:43+00:00",
+   "checked": "2026-12-19T10:54:32+00:00",
    "pi": "Michele Burrello"
   }
  },
@@ -1078,8 +1120,8 @@
   "pi:Michael Wimmer": "2026-12-18T11:31:23+00:00",
   "pi:Anton Akhmerov": "2026-12-16T01:24:34+00:00",
   "pi:Martin Leijnse": "2026-12-16T01:25:17+00:00",
-  "topic:Topological superconductivity & Majorana modes": "2026-12-12T20:56:26+00:00",
-  "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-12T20:57:42+00:00",
+  "topic:Topological superconductivity & Majorana modes": "2026-12-19T10:55:40+00:00",
+  "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-19T10:56:54+00:00",
   "topic:Quantum transport in mesoscopic systems": "2026-12-16T16:10:16+00:00",
   "topic:Non-Hermitian physics & open quantum systems": "2026-12-13T20:08:01+00:00",
   "topic:Theory of quantum devices & qubits": "2026-12-16T16:11:16+00:00",
@@ -1090,7 +1132,7 @@
   "pi:Michele Burrello": "2026-12-16T16:09:22+00:00",
   "pi:Titus Neupert": "2026-12-17T11:51:52+00:00",
   "pi:Pascal Simon": "2026-12-18T11:32:00+00:00",
-  "pi:Bruno Amorim": "2026-12-08T16:58:07+00:00",
+  "pi:Bruno Amorim": "2026-12-19T10:57:35+00:00",
   "pi:Jelena Klinovaja": "2026-12-09T19:11:07+00:00"
  },
  "fellowships": {
@@ -1150,22 +1192,22 @@
    ]
   },
   "la-caixa-junior-leader-incoming": {
-   "checked": "2026-12-05T14:35:30+00:00",
+   "checked": "2026-12-19T10:58:20+00:00",
    "status": "closed",
    "call_opens": "2027-07",
    "deadline": "2027-09",
    "dates_estimated": true,
-   "summary": "The \"Junior Leader 2027\" call is closed. It opened on about 20 July 2026, its deadline was 23 September 2026 at 14:00 Spanish time, and fellowships start between May and December 2027. The next call (\"Junior Leader 2028\") has not been announced. Based on earlier cycles, it should open around mid-July 2027 with a deadline in late September 2027; both dates are estimates. Carlos does not appear eligible for the next call or the one after. First, he expects his PhD in March 2027, but the PhD must be at least 2 years old at the deadline, so the earliest call he could enter is the one closing around September 2029. Second, he has lived in Spain all along, which rules out a host in Spain under the Incoming scheme (no more than 12 months in Spain in the last 3 years). A host in Portugal could still work, because the residence rule applies to the host country. Third, he needs at least 6 months of combined research stays abroad, and his Copenhagen visit may be shorter than that. He could become eligible later, either by doing a postdoc abroad and then applying to a host in Spain, or by applying to a host in Portugal.",
-   "eligibility": "Researchers of any nationality, in STEM fields. The PhD (thesis defence) must have been completed 2 to 7 years before the call deadline; the 2027 call needed a PhD between 23 Sep 2019 and 23 Sep 2024, with extensions for parental leave, long illness and similar breaks. Incoming residence rule: no more than 12 months living or working mainly in the host country (Spain or Portugal) in the 3 years before the deadline. Candidates also need at least 6 months of combined research stays abroad during the PhD or postdoc. The host must be accredited: a Severo Ochoa or María de Maeztu centre or unit, a health research institute accredited by ISCIII, or a Portuguese research unit rated excellent by FCT. The host institution signs a Letter of Expression of Interest.",
-   "duration": "3 years, as an employment contract, with an optional secondment of up to 6 months. For the 2027 call, start dates were between May and December 2027.",
-   "funding": "Up to €320,100 per fellowship. This covers salary, social security, research and mobility costs, and training. A research budget of up to €115,500 (€38,500 per year) is mentioned in a UPC listing for the Retaining scheme. There is also €1,200 gross per year per dependent child and a one-time relocation allowance of €5,400 gross where applicable. Teaching of up to 100 hours per year is optional. 20 of the 40 fellowships are Incoming.",
+   "summary": "The 2027 Incoming call closed on 23 September 2026 at 2 pm CEST. It funds 20 three-year STEM fellowships at accredited centres in Spain or Portugal. Shortlists are due 12 January 2027, interviews on 16–17 February 2027 and final results on 10 March 2027. The next call (2028) has not been announced. Based on past cycles (deadlines 25 September 2025 and 23 September 2026), it should open around July 2027 and close in late September 2027. Carlos is NOT eligible for that call or the one after: his PhD (expected March 2027) must be awarded at least 2 years before the deadline, so the September 2029 call is his first realistic chance. The mobility rule is also an obstacle: he has lived in Spain all his life, so a Spanish host would need him to have spent no more than 12 months in Spain in the 3 years before that deadline, which means moving abroad from about autumn 2026–2027. With a Portuguese host (e.g. Bruno Amorim, Minho) the rule is assessed for Portugal, so he would meet it. If he stays in Spain, the sister \"Junior Leader – Retaining\" call, which has the same PhD 2–7-year window, is the better fit.",
+   "eligibility": "Any nationality. PhD awarded 2–7 years before the call deadline (the thesis defence date counts; extensions for documented leave). Mobility: for a host in Spain, the applicant must not have lived or had their main activity in Spain for more than 12 months in the 3 years before the deadline. The same rule applies separately to Portugal for Portuguese hosts. Short holidays don't count, and there are exceptions for 2+ years of research inactivity and for refugees or holders of EU temporary protection. STEM fields, at eligible accredited Spanish or Portuguese centres.",
+   "duration": "3 years",
+   "funding": "Up to €320,100 in total: an employment contract with a minimum gross salary of €47,000/year (up to €64,000/year labour cost covered; the host pays any excess), plus up to €38,500/year in research costs managed by the host. Some hosts mention a family allowance of €1,200 per child per year.",
    "url": "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-incoming-call",
    "sources": [
-    "https://lacaixafoundation.org/en/junior-leader",
-    "https://cimcyc.ugr.es/en/information/news/posdoctoral-caixa-2027",
-    "https://talenthub.upc.edu/en/jobs/r2/la-caixa-junior-leader",
-    "https://trabajarporelmundo.org/becas-junior-leader-la-caixa/",
-    "https://boe.es/boe/dias/2026/07/31/pdfs/BOE-B-2026-25830.pdf"
+    "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-incoming-call",
+    "https://fundacionlacaixa.org/documents/d/guest/junior-leader-incoming-programme-rules-2026-pdf",
+    "https://www.findmymoney.app/opportunities/la-caixa-junior-leader-incoming-fellowship-2027/",
+    "https://icmab.es/join-icmab-with-a-2026-postdoctoral-junior-leader-fellowships-la-caixa-foundation",
+    "https://wherescholarsbegin.com/la-caixa-postdoctoral-fellowships-in-spain-and-portugal-call-2027/"
    ]
   },
   "la-caixa-junior-leader-retaining": {
@@ -3898,6 +3940,60 @@
     "backend": "claude-code"
    },
    "open_total": 34
+  },
+  {
+   "date": "2026-12-19T10:52:57+00:00",
+   "ai_enabled": true,
+   "raw_items": 222,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "topic:Topological superconductivity & Majorana modes",
+     "found": 2,
+     "notes": "I found only two new leads that are still open or coming up. This search did not turn up any newly posted, funded theory postdocs on Majoranas or topological superconductivity in Europe.\n\n**Akhmerov MSCA host offer (Delft):** I took this from Carlos's postdoc-searcher GitHub aggregator (issue #3) a…"
+    },
+    {
+     "task": "topic:Hybrid semiconductor–superconductor nanostructures",
+     "found": 3,
+     "notes": "I found nothing new that is squarely on hybrid semiconductor–superconductor nanostructures and still open; the 3 listings are only adjacent fits. I used all 5 searches and 4 fetches.\n\n**The 3 opportunities**\n- **Leeds, Research Fellows in Quantum Many-Body Physics (relevance 50):** numerical topolo…"
+    },
+    {
+     "task": "pi:Bruno Amorim",
+     "found": 0,
+     "notes": "No open or soon-to-open postdoc opportunities were found in Bruno Amorim's group at the Centre of Physics of the Universities of Minho and Porto (CF-UM-UP), Universidade do Minho, Portugal.\n\nSources checked:\n- **Group website** (https://amorimbruno.weebly.com/): He describes himself as a junior res…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "la-caixa-junior-leader-incoming",
+     "status": "closed",
+     "deadline": "2027-09"
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 48,
+    "output_tokens": 12456,
+    "cache_read_tokens": 209621,
+    "cache_write_tokens": 49950,
+    "web_searches": 17,
+    "web_fetches": 0,
+    "cost_usd": 0.9151,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
   }
  ]
 }

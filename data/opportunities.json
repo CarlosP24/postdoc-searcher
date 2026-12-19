@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -217,7 +217,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -487,7 +487,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -579,7 +579,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-19",
   "notified_status": "rolling",
   "notified_on": "2026-11-10"
  },
@@ -709,6 +709,47 @@
   "notified_on": null
  },
  {
+  "id": "ef320db72168",
+  "kind": "position",
+  "title": "Postdoc in theoretical condensed matter physics / quantum dynamics",
+  "institution": "Laboratoire de Physique de l'École Normale Supérieure (ENS Paris)",
+  "country": "France",
+  "location": "Paris, France",
+  "pi": "Adam Nahum",
+  "matched_pis": [
+   "Pascal Simon"
+  ],
+  "pi_notes": {
+   "Pascal Simon": "same institution — ask whether you could join / collaborate"
+  },
+  "topics": [
+   "Theoretical & computational condensed matter (broad)",
+   "Non-Hermitian physics & open quantum systems"
+  ],
+  "relevance": 45,
+  "relevance_reason": "It is a prestigious theory group and the measurement-dynamics work touches on open systems, but it is far from hybrid nanowire and mesoscopic superconductivity.",
+  "summary": "ERC-funded postdoc (grant on statistical mechanics of quantum measurement and entanglement) in Adam Nahum's group. It lasts 2+1 years with travel support and starts around Sept/Oct 2027, with a flexible start. Review begins in late December, and applications are accepted until the post is filled. Apply on AJO with a cover letter, a research statement of up to 4 pages, a CV and 3 reference letters.",
+  "eligibility": "Background in theoretical quantum condensed matter, quantum dynamics or statistical mechanics of phase transitions.",
+  "duration": "2+1 years",
+  "salary": null,
+  "start_date": "2027-09",
+  "call_opens": "2026-12-17",
+  "deadline": null,
+  "rolling": true,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "rolling",
+  "url": "https://academicjobsonline.org/ajo/jobs/33696",
+  "sources": [
+   "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
   "id": "fellowship-fwf-esprit",
   "kind": "fellowship",
   "title": "FWF ESPRIT Programme",
@@ -739,7 +780,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -816,7 +857,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -881,7 +922,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -946,7 +987,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1011,7 +1052,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1059,7 +1100,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-19",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1270,7 +1311,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1515,7 +1556,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -1550,7 +1591,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -1585,7 +1626,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -1619,7 +1660,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -1654,7 +1695,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -1689,7 +1730,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -1723,7 +1764,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -1742,16 +1783,16 @@
   "topics": [],
   "relevance": 20,
   "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-  "summary": "The \"Junior Leader 2027\" call is closed. It opened on about 20 July 2026, its deadline was 23 September 2026 at 14:00 Spanish time, and fellowships start between May and December 2027. The next call (\"Junior Leader 2028\") has not been announced. Based on earlier cycles, it should open around mid-July 2027 with a deadline in late September 2027; both dates are estimates. Carlos does not appear eligible for the next call or the one after. First, he expects his PhD in March 2027, but the PhD must be at least 2 years old at the deadline, so the earliest call he could enter is the one closing around September 2029. Second, he has lived in Spain all along, which rules out a host in Spain under the Incoming scheme (no more than 12 months in Spain in the last 3 years). A host in Portugal could still work, because the residence rule applies to the host country. Third, he needs at least 6 months of combined research stays abroad, and his Copenhagen visit may be shorter than that. He could become eligible later, either by doing a postdoc abroad and then applying to a host in Spain, or by applying to a host in Portugal.",
-  "eligibility": "Researchers of any nationality, in STEM fields. The PhD (thesis defence) must have been completed 2 to 7 years before the call deadline; the 2027 call needed a PhD between 23 Sep 2019 and 23 Sep 2024, with extensions for parental leave, long illness and similar breaks. Incoming residence rule: no more than 12 months living or working mainly in the host country (Spain or Portugal) in the 3 years before the deadline. Candidates also need at least 6 months of combined research stays abroad during the PhD or postdoc. The host must be accredited: a Severo Ochoa or María de Maeztu centre or unit, a health research institute accredited by ISCIII, or a Portuguese research unit rated excellent by FCT. The host institution signs a Letter of Expression of Interest.",
-  "duration": "3 years, as an employment contract, with an optional secondment of up to 6 months. For the 2027 call, start dates were between May and December 2027.",
-  "salary": "Up to €320,100 per fellowship. This covers salary, social security, research and mobility costs, and training. A research budget of up to €115,500 (€38,500 per year) is mentioned in a UPC listing for the Retaining scheme. There is also €1,200 gross per year per dependent child and a one-time relocation allowance of €5,400 gross where applicable. Teaching of up to 100 hours per year is optional. 20 of the 40 fellowships are Incoming.",
+  "summary": "The 2027 Incoming call closed on 23 September 2026 at 2 pm CEST. It funds 20 three-year STEM fellowships at accredited centres in Spain or Portugal. Shortlists are due 12 January 2027, interviews on 16–17 February 2027 and final results on 10 March 2027. The next call (2028) has not been announced. Based on past cycles (deadlines 25 September 2025 and 23 September 2026), it should open around July 2027 and close in late September 2027. Carlos is NOT eligible for that call or the one after: his PhD (expected March 2027) must be awarded at least 2 years before the deadline, so the September 2029 call is his first realistic chance. The mobility rule is also an obstacle: he has lived in Spain all his life, so a Spanish host would need him to have spent no more than 12 months in Spain in the 3 years before that deadline, which means moving abroad from about autumn 2026–2027. With a Portuguese host (e.g. Bruno Amorim, Minho) the rule is assessed for Portugal, so he would meet it. If he stays in Spain, the sister \"Junior Leader – Retaining\" call, which has the same PhD 2–7-year window, is the better fit.",
+  "eligibility": "Any nationality. PhD awarded 2–7 years before the call deadline (the thesis defence date counts; extensions for documented leave). Mobility: for a host in Spain, the applicant must not have lived or had their main activity in Spain for more than 12 months in the 3 years before the deadline. The same rule applies separately to Portugal for Portuguese hosts. Short holidays don't count, and there are exceptions for 2+ years of research inactivity and for refugees or holders of EU temporary protection. STEM fields, at eligible accredited Spanish or Portuguese centres.",
+  "duration": "3 years",
+  "salary": "Up to €320,100 in total: an employment contract with a minimum gross salary of €47,000/year (up to €64,000/year labour cost covered; the host pays any excess), plus up to €38,500/year in research costs managed by the host. Some hosts mention a family allowance of €1,200 per child per year.",
   "start_date": null,
   "call_opens": "2027-07",
   "deadline": "2027-09",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-12-05T14:35:30+00:00",
+  "dates_checked": "2026-12-19T10:58:20+00:00",
   "status": "upcoming",
   "url": "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-incoming-call",
   "sources": [
@@ -1760,7 +1801,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -1797,7 +1838,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -1835,7 +1876,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -2364,7 +2405,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -2398,7 +2439,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
@@ -2616,7 +2657,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-19",
   "notified_status": null,
   "notified_on": null
  },
