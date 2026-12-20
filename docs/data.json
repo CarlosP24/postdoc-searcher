@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:58:20+00:00",
+ "generated_at": "2026-12-20T11:00:19+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -491,7 +491,7 @@
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -583,7 +583,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": "rolling",
    "notified_on": "2026-11-10"
   },
@@ -713,6 +713,47 @@
    "notified_on": null
   },
   {
+   "id": "ef320db72168",
+   "kind": "position",
+   "title": "Postdoc in theoretical condensed matter physics / quantum dynamics",
+   "institution": "Laboratoire de Physique de l'École Normale Supérieure (ENS Paris)",
+   "country": "France",
+   "location": "Paris, France",
+   "pi": "Adam Nahum",
+   "matched_pis": [
+    "Pascal Simon"
+   ],
+   "pi_notes": {
+    "Pascal Simon": "same institution — ask whether you could join / collaborate"
+   },
+   "topics": [
+    "Theoretical & computational condensed matter (broad)",
+    "Non-Hermitian physics & open quantum systems"
+   ],
+   "relevance": 45,
+   "relevance_reason": "It is a prestigious theory group and the measurement-dynamics work touches on open systems, but it is far from hybrid nanowire and mesoscopic superconductivity.",
+   "summary": "ERC-funded postdoc (grant on statistical mechanics of quantum measurement and entanglement) in Adam Nahum's group. It lasts 2+1 years with travel support and starts around Sept/Oct 2027, with a flexible start. Review begins in late December, and applications are accepted until the post is filled. Apply on AJO with a cover letter, a research statement of up to 4 pages, a CV and 3 reference letters.",
+   "eligibility": "Background in theoretical quantum condensed matter, quantum dynamics or statistical mechanics of phase transitions.",
+   "duration": "2+1 years",
+   "salary": null,
+   "start_date": "2027-09",
+   "call_opens": "2026-12-17",
+   "deadline": null,
+   "rolling": true,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "rolling",
+   "url": "https://academicjobsonline.org/ajo/jobs/33696",
+   "sources": [
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "fellowship-fwf-esprit",
    "kind": "fellowship",
    "title": "FWF ESPRIT Programme",
@@ -743,7 +784,7 @@
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -820,7 +861,7 @@
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -885,7 +926,7 @@
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -950,7 +991,7 @@
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1015,7 +1056,7 @@
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1187,7 +1228,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1274,7 +1315,7 @@
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1519,7 +1560,7 @@
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1554,7 +1595,7 @@
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1589,7 +1630,7 @@
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1623,7 +1664,7 @@
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1658,7 +1699,7 @@
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1693,7 +1734,7 @@
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1727,7 +1768,7 @@
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1764,7 +1805,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1783,16 +1824,16 @@
    "topics": [],
    "relevance": 20,
    "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-   "summary": "The Retaining call for 2027 closed on 23 September 2026 at 14:00 Spanish peninsular time. Pre-selection results come out on 12 January 2027, interviews are on 24–25 February 2027 and final results on 10 March 2027. The 2028 call has not been announced; based on the previous cycle (announced around early August, deadline late September), I estimate it will open around July–August 2027 and close in late September 2027. Carlos does not appear eligible for that call, or for the 2029 call. His PhD is expected in March 2027, and the doctorate must be awarded 2–7 years before the deadline, which would give him only about 6 months (2028 call) or about 1.5 years (2029 call). The first call he could realistically apply to is the 2030 call (deadline around September 2029, about 2.5 years after his PhD). For the Retaining track he would also need to have lived or worked in Spain or Portugal for more than 12 months in the previous 3 years. If he takes a postdoc abroad until then, the Incoming track for Spain would probably fit instead. He also needs at least 6 months of research stays abroad; whether his 2025 Copenhagen visit counts depends on how long it was.",
-   "eligibility": "Open to any nationality in STEM fields, including physics. The PhD must have been awarded 2–7 years before the call deadline. Retaining track: the applicant must have lived or worked in the destination country (Spain or Portugal) for more than 12 months in the 3 years before the deadline. At least 6 months of research stays abroad during the doctorate or postdoc, completed before the deadline. The host can be any university or research centre in Spain or Portugal.",
-   "duration": "3 years",
-   "salary": "Up to €320,100 per fellowship over 3 years, covering salary, a research project budget and any additional mobility or family support. There are 40 fellowships per call (20 Incoming, 20 Retaining).",
+   "summary": "The 2027 Retaining call (20 fellowships in STEM, held in Spain or Portugal) opened on 20 July 2026 and closed on 23 September 2026 at 14:00 Spanish time. Pre-selection results are due 12 January 2027, interviews are on 24–25 February 2027, final results come out 10 March 2027, and fellowships start between May and December 2027. The 2028 call has not been announced. Based on past cycles, it should open around mid/late July 2027 and close in late September 2027 (estimated). Carlos is NOT eligible for the next call or the one after: his PhD is expected in March 2027, and the PhD must be awarded 2–7 years before the deadline. His first eligible Retaining call is probably the one closing around September 2029 (opening around July 2029). For Retaining he would also need more than 12 months of residence or main activity in Spain or Portugal in the 3 years before the deadline. If he does a postdoc abroad first, the Incoming call may suit him better. He also needs at least 6 months of international research stays in total; his 2025 Copenhagen visit counts toward this.",
+   "eligibility": "PhD awarded 2–7 years before the deadline. For the 2027 call that meant between 23 Sep 2019 and 23 Sep 2024, with extensions for parental leave, long sick leave or military service. Applicants must have lived or had their main activity in Spain or Portugal for more than 12 months in the 3 years before the deadline. They need at least 6 months in total of research stays outside the host country during the PhD or postdoc. Open to any nationality. Research must be in STEM.",
+   "duration": "3 years. For the 2027 call, the fellowship starts between 1 May and 31 December 2027. It includes a mandatory secondment of up to 6 months, and optional teaching of up to 100 h/year.",
+   "salary": "The fellow gets a salary as an employment contract (the exact amount was not confirmed on the pages I could read), plus a research budget of up to €115,500 (€38,500/year). Extra allowances: €1,200 gross per year per dependent child, and a one-off €5,400 gross relocation allowance if applicable.",
    "start_date": null,
    "call_opens": "2027-07",
    "deadline": "2027-09",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-12-06T14:37:15+00:00",
+   "dates_checked": "2026-12-20T11:00:19+00:00",
    "status": "upcoming",
    "url": "https://lacaixafoundation.org/en/postdoctoral-junior-leader-fellowships-retaining-call",
    "sources": [
@@ -1801,7 +1842,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1839,7 +1880,7 @@
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -1966,7 +2007,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-20",
    "notified_status": "unknown",
    "notified_on": "2026-12-09"
   },
@@ -2368,7 +2409,7 @@
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -2402,7 +2443,7 @@
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "notified_status": null,
    "notified_on": null
   },
@@ -2448,7 +2489,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-20",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -3053,47 +3094,6 @@
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
-  },
-  {
-   "id": "ef320db72168",
-   "kind": "position",
-   "title": "Postdoc in theoretical condensed matter physics / quantum dynamics",
-   "institution": "Laboratoire de Physique de l'École Normale Supérieure (ENS Paris)",
-   "country": "France",
-   "location": "Paris, France",
-   "pi": "Adam Nahum",
-   "matched_pis": [
-    "Pascal Simon"
-   ],
-   "pi_notes": {
-    "Pascal Simon": "same institution — ask whether you could join / collaborate"
-   },
-   "topics": [
-    "Theoretical & computational condensed matter (broad)",
-    "Non-Hermitian physics & open quantum systems"
-   ],
-   "relevance": 45,
-   "relevance_reason": "It is a prestigious theory group and the measurement-dynamics work touches on open systems, but it is far from hybrid nanowire and mesoscopic superconductivity.",
-   "summary": "ERC-funded postdoc (grant on statistical mechanics of quantum measurement and entanglement) in Adam Nahum's group. It lasts 2+1 years with travel support and starts around Sept/Oct 2027, with a flexible start. Review begins in late December, and applications are accepted until the post is filled. Apply on AJO with a cover letter, a research statement of up to 4 pages, a CV and 3 reference letters.",
-   "eligibility": "Background in theoretical quantum condensed matter, quantum dynamics or statistical mechanics of phase transitions.",
-   "duration": "2+1 years",
-   "salary": null,
-   "start_date": "2027-09",
-   "call_opens": "2026-12-17",
-   "deadline": null,
-   "rolling": true,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "rolling",
-   "url": "https://academicjobsonline.org/ajo/jobs/33696",
-   "sources": [
-    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "notified_status": null,
-   "notified_on": null
   }
  ],
  "pis": [
@@ -3151,7 +3151,7 @@
    "country": "Netherlands",
    "website": "https://quantumtinkerer.tudelft.nl/",
    "priority": "high",
-   "last_searched": "2026-12-16T01:24:34+00:00"
+   "last_searched": "2026-12-20T10:58:09+00:00"
   },
   {
    "name": "Annica Black-Schaffer",
@@ -3191,7 +3191,7 @@
    "country": "Sweden",
    "website": "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/",
    "priority": "high",
-   "last_searched": "2026-12-16T01:25:17+00:00"
+   "last_searched": "2026-12-20T10:59:01+00:00"
   },
   {
    "name": "Bruno Amorim",
@@ -3207,7 +3207,7 @@
    "country": "Switzerland",
    "website": "https://www.quantumtheory.unibas.ch/people/klinovaja/#",
    "priority": "normal",
-   "last_searched": "2026-12-09T19:11:07+00:00"
+   "last_searched": "2026-12-20T10:59:43+00:00"
   }
  ],
  "topics": [
@@ -5773,6 +5773,60 @@
     "web_searches": 17,
     "web_fetches": 0,
     "cost_usd": 0.9151,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
+  },
+  {
+   "date": "2026-12-20T10:55:57+00:00",
+   "ai_enabled": true,
+   "raw_items": 218,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 1,
+     "notes": "I found no funded postdoc vacancy in Anton Akhmerov's group. The group's join page (https://quantumtinkerer.tudelft.nl/join/) says \"No open positions at the moment\" for PhDs and postdocs, but it welcomes researchers who bring their own fellowship and asks them to send a CV and a description of thei…"
+    },
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "No postdoc position in Martin Leijnse's group is advertised right now (checked 2026-12-20).\n- **Lund University vacancies:** the only physics postdoc is on X-ray ferroelectrics (PA2026/3013), which doesn't fit.\n- **NanoLund careers page:** only biology and battery-imaging postdocs.\n- **Solid State…"
+    },
+    {
+     "task": "pi:Jelena Klinovaja",
+     "found": 3,
+     "notes": "The Klinovaja group page says the group is 'constantly looking' for postdocs and sends applicants to AJO #21540. That listing shows a nominal deadline of 2026-12-01 but rolling review until filled, and it stays listed until 2027-01-01. The NCCR SPIN fellowship (AJO #27103) closes 2026-12-31. The En…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "la-caixa-junior-leader-retaining",
+     "status": "closed",
+     "deadline": "2027-09"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 42,
+    "output_tokens": 10334,
+    "cache_read_tokens": 155765,
+    "cache_write_tokens": 39109,
+    "web_searches": 10,
+    "web_fetches": 0,
+    "cost_usd": 0.6827,
     "refusals": 0,
     "backend": "claude-code"
    },
