@@ -1058,18 +1058,28 @@
   "787c87ffbdcb": "2026-12-20",
   "3fe0c7e3996f": "2026-12-20",
   "fcb81772762b": "2026-12-20",
-  "61d702160760": "2026-12-20"
+  "61d702160760": "2026-12-20",
+  "85c266279783": "2026-12-21",
+  "5ebb67604375": "2026-12-21",
+  "3d7c8d1c4f31": "2026-12-21",
+  "8f2894ac3b57": "2026-12-21",
+  "315ddd211e81": "2026-12-21",
+  "cf416c5a7b05": "2026-12-21",
+  "eabac4abd663": "2026-12-21",
+  "1cf82b6500be": "2026-12-21",
+  "560c54e03349": "2026-12-21",
+  "bbc5a8c94de7": "2026-12-21"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-20T10:57:14+00:00",
+   "checked": "2026-12-21T13:15:18+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-20T10:57:15+00:00",
+   "checked": "2026-12-21T13:15:19+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1084,17 +1094,17 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-20T10:57:22+00:00",
+   "checked": "2026-12-21T13:15:24+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
    "hash": "d0dc2d01637d875997dd",
-   "checked": "2026-12-20T10:57:25+00:00",
+   "checked": "2026-12-21T13:15:43+00:00",
    "pi": "Titus Neupert"
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-20T10:57:30+00:00",
+   "checked": "2026-12-21T13:15:44+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1104,12 +1114,12 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-20T10:57:31+00:00",
+   "checked": "2026-12-21T13:15:46+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-20T10:57:15+00:00",
+   "checked": "2026-12-21T13:15:19+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
@@ -1119,19 +1129,19 @@
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
    "hash": "2a16de46318ce192a156",
-   "checked": "2026-12-20T10:57:33+00:00",
+   "checked": "2026-12-21T13:15:47+00:00",
    "pi": "Jelena Klinovaja"
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-20T10:57:24+00:00",
+   "checked": "2026-12-21T13:15:42+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
   "pi:Karsten Flensberg": "2026-12-18T11:30:36+00:00",
-  "pi:Piet Brouwer": "2026-12-17T11:49:46+00:00",
-  "pi:Bernard van Heck": "2026-12-17T11:50:52+00:00",
+  "pi:Piet Brouwer": "2026-12-21T13:16:33+00:00",
+  "pi:Bernard van Heck": "2026-12-21T13:17:16+00:00",
   "pi:Michael Wimmer": "2026-12-18T11:31:23+00:00",
   "pi:Anton Akhmerov": "2026-12-20T10:58:09+00:00",
   "pi:Martin Leijnse": "2026-12-20T10:59:01+00:00",
@@ -1140,7 +1150,7 @@
   "topic:Quantum transport in mesoscopic systems": "2026-12-16T16:10:16+00:00",
   "topic:Non-Hermitian physics & open quantum systems": "2026-12-13T20:08:01+00:00",
   "topic:Theory of quantum devices & qubits": "2026-12-16T16:11:16+00:00",
-  "topic:Theoretical & computational condensed matter (broad)": "2026-12-10T21:04:26+00:00",
+  "topic:Theoretical & computational condensed matter (broad)": "2026-12-21T13:18:11+00:00",
   "pi:Fabian Hassler": "2026-12-11T22:10:07+00:00",
   "pi:Felix von Oppen": "2026-12-14T22:59:42+00:00",
   "pi:Annica Black-Schaffer": "2026-12-16T01:25:57+00:00",
@@ -1244,22 +1254,23 @@
    ]
   },
   "nwo-veni": {
-   "checked": "2026-12-07T17:20:33+00:00",
+   "checked": "2026-12-21T13:18:49+00:00",
    "status": "upcoming",
    "call_opens": "2027-07",
    "deadline": "2027-09",
    "dates_estimated": true,
-   "summary": "The Veni 2026 round is closed. The official call was published on 6 July 2026, and two secondary sources (a funding listing and a Leiden staff page) put the pre-proposal deadline at 1 September 2026, with full proposals due in January 2027. Veni 2027 has not been announced. Based on past rounds, the call should open around July 2027, with a pre-proposal deadline in early September 2027 and full proposals in about January 2028. These 2027 dates are estimates. Veni is a two-stage personal grant of up to €320,000, usually covering 3 years of full-time research at a Dutch host institution. The pre-proposal is judged on a narrative CV and key outputs, and the full proposal on the research plan and its impact. Carlos looks eligible from the 2027 round onward: the 2026 rules accepted PhDs awarded within 3 years before 1 January of the call year, or between that date and the pre-proposal deadline. His expected PhD date of March 2027 falls before an early-September 2027 deadline, and he would stay eligible in 2028 and 2029 too. There is no known mobility rule, so being Spanish and having lived only in Spain is not a problem. Good host options are Wimmer or Akhmerov at TU Delft/QuTech, or other Dutch hybrid-device theory groups, all with strong experimental links.",
-   "eligibility": "Based on the 2026 rules: you must hold a PhD awarded no more than 3 years before the reference date (1 January of the call year), or awarded between that date and the pre-proposal deadline. Extensions of up to 5 years are possible for parenthood, care leave or illness. No mobility or nationality requirement is known. You need an embedding guarantee from a Dutch research institution confirming that it will host you and provide the necessary facilities.",
-   "duration": "Usually 3 years full-time; NWO's programme page does not state the duration.",
-   "funding": "Up to €320,000 per grant, covering the grantee's salary at the host institution plus research costs.",
+   "summary": "The Veni 2026 round is closed for new applicants. It was published around 6 July 2026, the pre-proposal deadline was 1 September 2026 at 14:00 CEST, and only invited applicants can submit full proposals, due about 26 January 2027. The next round (Veni 2027) has not been announced. Based on earlier rounds (pre-proposals due 2 September 2025 and 1 September 2026), it should open around July 2027, with pre-proposals due in early September 2027 and full proposals in late January 2028. Veni is a personal grant of up to €320,000 for 3 years of research at a recognised Dutch knowledge institution, using a two-step process (pre-proposal with narrative CV, then full proposal). Carlos expects to finish his PhD in March 2027, so he could not apply in 2026 but appears eligible for the 2027 round. He would be well inside the 3-year window and should have his PhD before the September 2027 pre-proposal deadline. Veni has no nationality rule and no mobility rule was found, so his Spanish nationality and residence history are not an issue. Relevant Dutch hosts would be Wimmer or Akhmerov at TU Delft/QuTech.",
+   "eligibility": "Recent PhD holders. The PhD must have been obtained within 3 years before the call's reference date (1 January of the call year), or between that date and the pre-proposal deadline. For 2026 this meant a PhD between about 1 January 2023 and 1 September 2026. The window can be extended for parental leave, illness or care duties. The PhD must be in hand by the pre-proposal deadline. Any nationality can apply. The research must take place at a recognised Dutch knowledge institution. No specific mobility requirement was found in the sources checked.",
+   "duration": "3 years full-time (part-time work can extend this by up to 1 year)",
+   "funding": "Up to €320,000 personal grant, covering the applicant's salary and research costs",
    "url": "https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme",
    "sources": [
     "https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme",
-    "https://zoek.officielebekendmakingen.nl/stcrt-2026-23945.pdf",
+    "https://grantsby.eu/grants/nwo-veni-2026",
     "https://www2.fundsforngos.org/innovation/nwo-talent-programme-veni-2026-for-early-career-researchers-netherlands/",
-    "https://www.staff.universiteitleiden.nl/events/2026/07/nwo-veni-pre-proposal-webinar?cf=gast",
-    "https://www.utwente.nl/en/ctd/courses/769880/veni-info-session/"
+    "https://www.illc.uva.nl/NewsandEvents/News/Funding/newsitem/15726/NWO-Veni-pre-proposals",
+    "https://www.staff.universiteitleiden.nl/announcements/2026/04/call-for-applications-msca-postdoctoral-fellowship-and-nwo-veni-2026?cf=science",
+    "https://zoek.officielebekendmakingen.nl/stcrt-2026-23945.pdf"
    ]
   },
   "snsf-ambizione": {
@@ -4063,6 +4074,65 @@
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2026-12-21T13:13:59+00:00",
+   "ai_enabled": true,
+   "raw_items": 209,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Piet Brouwer",
+     "found": 2,
+     "notes": "Group openings page (physik.fu-berlin.de/.../ag-brouwer/opening/) currently lists only a praedoc (DM-PHY-912), which isn't postdoc-level. Older postdoc ads (Brouwer-Postdoc-2026, closed 2026-01-26; TRR227 praedoc) have expired. New detail on the known listing: ref DM-PHY-989, joint with Maxim Breit…"
+    },
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "I found no open postdoc position in Bernard van Heck's group at Sapienza as of 2026-12-21.\n\n**What I checked**\n- **Group website:** both the HTTPS and HTTP versions of https://www.roma1.infn.it/~vanheckb/ failed with a certificate error, so I couldn't see whether it has a jobs page.\n- **Web searche…"
+    },
+    {
+     "task": "topic:Theoretical & computational condensed matter (broad)",
+     "found": 1,
+     "notes": "I ran out of searches and page reads, so this search was not complete. I found one new opening, and its main deadline has already passed.\n\n**The one result: TU Munich postdoc in condensed matter and quantum information theory** (https://academicjobsonline.org/ajo/jobs/32594)\n- The official deadline…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "nwo-veni",
+     "status": "upcoming",
+     "deadline": "2027-09"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 2,
+   "errors": [
+    "https://jobrxiv.org/?feed=job_feed: HTTP 403",
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://materials-theory.physics.uu.se/black-schaffer/: HTTPSConnectionPool(host='materials-theory.physics.uu.se', port=443): Max retries exceeded with url: /black-schaffer/ (Caused by ConnectTimeout…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "notified_via": [
+    "github"
+   ],
+   "ai": {
+    "requests": 4,
+    "input_tokens": 44,
+    "output_tokens": 10924,
+    "cache_read_tokens": 188915,
+    "cache_write_tokens": 46581,
+    "web_searches": 14,
+    "web_fetches": 0,
+    "cost_usd": 0.803,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 34
   }
  ]
 }
