@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -149,6 +149,42 @@
   "last_seen": "2026-12-21",
   "notified_status": "open",
   "notified_on": "2026-12-21"
+ },
+ {
+  "id": "63aedbd71514",
+  "kind": "position",
+  "title": "Research Fellow in Theoretical Condensed Matter Physics",
+  "institution": "UCL (London Centre for Nanotechnology)",
+  "country": "United Kingdom",
+  "location": "London",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theoretical & computational condensed matter (broad)"
+  ],
+  "relevance": 60,
+  "relevance_reason": "This is a theory postdoc in condensed matter at UCL's London Centre for Nanotechnology, which is a strong environment, but the ad gives no topic, so the match to Majorana or hybrid-device work is unconfirmed.",
+  "summary": "Research Fellow post in theoretical condensed matter physics at the London Centre for Nanotechnology, UCL. The salary is £44,861 to £55,099. The listing does not give the duration, start date, PI or specific research topic. Apply through the jobs.ac.uk posting by 2027-01-15.",
+  "eligibility": null,
+  "duration": null,
+  "salary": "£44,861 to £55,099",
+  "start_date": null,
+  "call_opens": null,
+  "deadline": "2027-01-15",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "open",
+  "url": "https://www.jobs.ac.uk/job/DUA962/research-fellow-in-theoretical-condensed-matter-physics",
+  "sources": [
+   "jobs.ac.uk"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "notified_status": null,
+  "notified_on": null
  },
  {
   "id": "b9cbd95ee71f",
@@ -456,7 +492,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -749,7 +785,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -826,7 +862,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -891,7 +927,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -956,7 +992,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1021,7 +1057,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1174,12 +1210,12 @@
   ],
   "relevance": 88,
   "relevance_reason": "This is a prestigious independent fellowship hosted by a listed PI whose group works on Majoranas, hybrid devices and quantum transport, Carlos's core topics, and he appears eligible.",
-  "summary": "This is the EU's MSCA Postdoctoral Fellowships call for 2027. You would write a joint proposal with a host supervisor, here Karsten Flensberg at NBI/QDev. The EU page gives 7 April 2027 as the indicative opening date (still to be confirmed). The deadline is not announced yet; the 2026 call closed on 9 September 2026, so expect something similar. European Fellowships usually last 12–24 months and pay the standard MSCA living, mobility and family allowances. Contact Flensberg early to agree on a project, for example extending the non-Hermitian transport work started during your 2025 visit.",
+  "summary": "This is an independent fellowship under Horizon Europe: the candidate writes a proposal together with a host supervisor (here Flensberg at the NBI condensed matter theory group). The 2027 call is scheduled to open on 7 April 2027 and close on 8 September 2027; the Commission still marks these dates as to be confirmed. European Fellowships last 12-24 months and pay EU allowances. This is the last PF call under the current EU funding framework (Horizon Europe). The proposal should be prepared with the host from spring 2027, and the KU Faculty of Science research support office usually helps applicants.",
   "eligibility": "Must hold a PhD by the call deadline and have at most 8 years of research experience since the PhD. Must also meet the MSCA mobility rule, which requires an international move to the host country. Applicants of any nationality may apply.",
   "duration": "12-24 months (European Fellowship)",
   "salary": "MSCA living, mobility and family allowances under EU rules",
   "start_date": null,
-  "call_opens": "2027-04",
+  "call_opens": "2027-04-07",
   "deadline": "2027-09-08",
   "rolling": false,
   "dates_estimated": false,
@@ -1196,7 +1232,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": "upcoming",
   "notified_on": "2026-12-03"
  },
@@ -1283,7 +1319,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1511,24 +1547,25 @@
   "topics": [],
   "relevance": 30,
   "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-  "summary": "PhD within ~3 years; requires institutional endorsement from the Canadian host. Duration: 2 years. Funding: CAD 70,000 per year (taxable). Call: Deadline ~mid-September; internal institutional deadlines ~August.",
-  "eligibility": "PhD within ~3 years; requires institutional endorsement from the Canadian host.",
-  "duration": "2 years",
-  "salary": "CAD 70,000 per year (taxable).",
+  "summary": "The Banting Postdoctoral Fellowships program is discontinued. The official page says \"We are no longer accepting applications\" and sends applicants to the new Canada Postdoctoral Research Award (CPRA), which is shared by CIHR, NSERC and SSHRC. The CPRA pays CAD 70,000 a year for 24 months. In the current cycle the deadlines were CIHR September 16, NSERC October 17 and SSHRC September 10. If the pattern holds, the next round would close around September–October 2027, but no dates have been announced. Carlos does NOT appear eligible: under the CPRA, foreign citizens can apply only if they are enrolled in, have finished, or are doing a postdoc after a doctorate at a Canadian institution, and he is Spanish with a PhD from Madrid and no Canadian affiliation. His expected PhD date (March 2027) would otherwise fit the rule that the PhD must be finished no more than 3 years before September 1 of the application year.",
+  "eligibility": "Banting is no longer accepting applications. CPRA (its replacement): the PhD must be finished no more than 3 years before September 1 of the application year, with extensions for leave of up to 3 years in total. Foreign citizens are eligible only if they are enrolled in, have finished, or are doing a postdoc after a doctoral or health-professional program at a Canadian institution. At most 20% of awards go to international applicants. Anyone who already holds a CIHR, NSERC or SSHRC postdoctoral award, including Banting, cannot apply. The award can be held abroad only by Canadian citizens, permanent residents or protected persons with a Canadian doctorate. Carlos is ineligible because he has no Canadian affiliation.",
+  "duration": "24 months (CPRA); Banting was 2 years, non-renewable",
+  "salary": "CAD 70,000 per year (taxable)",
   "start_date": null,
   "call_opens": "2027-06-01",
   "deadline": "2027-09-30",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": null,
+  "dates_checked": "2026-12-22T12:55:06+00:00",
   "status": "upcoming",
-  "url": "https://banting.fellowships-bourses.gc.ca/en/home-accueil.html",
+  "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program",
   "sources": [
-   "fellowship catalog"
+   "fellowship catalog",
+   "web check"
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -1563,7 +1600,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -1598,7 +1635,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -1632,7 +1669,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -1667,7 +1704,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -1702,7 +1739,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -1736,7 +1773,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -1773,7 +1810,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -1810,7 +1847,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -1848,7 +1885,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -2380,7 +2417,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -2414,7 +2451,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
@@ -2632,7 +2669,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "notified_status": null,
   "notified_on": null
  },
