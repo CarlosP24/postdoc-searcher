@@ -42,25 +42,25 @@
   "topics": [],
   "relevance": 95,
   "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-  "summary": "The 2027 call is open now. Registration and applications go through the online portal, and the deadline is 15 January 2027 at 5 p.m. CET. Shortlisted candidates hear in May 2027, interviews by Zoom are on 7–9 June 2027, and fellows start between 1 October and 31 December 2027. The fellowship lasts up to 5 years with up to CHF 600,000 for salary and research costs. It is designed for high-risk projects outside the mainstream of a field, combined with engagement with society. Carlos does NOT appear eligible this round: you must officially hold your PhD (defence passed) by 15 January 2027, and his PhD is expected in March 2027. The next realistic cycle is the 2028 intake. By analogy with this cycle, its deadline would be around mid-January 2028 (estimated, not announced). He would then be well within the 5-year post-PhD limit. A further caveat: the Branco Weiss explicitly does not fund mainstream projects that other funders would support, so a standard Majorana/hybrid-nanowire theory proposal would probably not fit. He would need an unconventional, interdisciplinary angle.",
-  "eligibility": "You must hold your PhD (defence passed) by the application deadline (15 Jan 2027 for this round), and obtained it no more than 5 years earlier. Only parental leave or illness/accident can extend this, by up to 1 year in total. You must not hold or have held a faculty-equivalent or permanent academic post. You need an outstanding track record, a project that departs from the mainstream of your discipline, and willingness to engage with social, cultural, political or economic issues. The fellowship is open to any field and any nationality. There is no mobility rule beyond being able to travel to the Zurich area for the annual symposium. Your chosen mentor/host may support only one candidate per round.",
-  "duration": "Up to 5 years: a 2.5-year pioneer phase, a review/site visit before the end of year 2, then a 2.5-year exploitation phase. The fellowship continues if you take up a faculty post after year 1.",
-  "salary": "Up to CHF 600,000 over up to 5 years. It can cover your salary and research costs (equipment, travel, consumables, personnel).",
+  "summary": "The call for the 2027 intake is open now. Applications go through the ETH Zurich eResearch portal and close on 15 January 2027 at 5 p.m. CET. Shortlisted candidates are told in May 2027, interviews run 7–9 June 2027 (Zoom, with the panel in Zurich), and fellowships start between 1 October and 31 December 2027. The site does not say when the portal opened. Carlos does not appear eligible for this round: he must officially hold his PhD (defence passed) by 15 January 2027, and his PhD is expected in March 2027. He should aim for the 2028 intake instead. Those dates are not announced, but based on this cycle the deadline would likely be around mid-January 2028 (estimate). He would also need a project that clearly departs from the mainstream of his field, since mainstream Majorana or nanowire theory that other funders would cover is typically not funded. His proposal would also have to show engagement with wider social issues.",
+  "eligibility": "You must officially hold a PhD (defence passed) by the deadline, 15 January 2027 for this round. The PhD can be no more than 5 years old at that date. The only extensions allowed are full-time parental leave or illness/accident, documented in advance and capped at 1 year in total. You must never have held a faculty-equivalent or permanent academic position. You need an outstanding scientific record and a project that departs from the mainstream of your discipline. The proposal must show willingness to engage with social, cultural, political or economic issues beyond your field. Any discipline is accepted, and there is no nationality or mobility restriction on the host, which can be anywhere in the world. You must be able to travel to the Greater Zurich Area for the annual symposium. You must be the only candidate your mentor supports in that round, and you may reapply if unsuccessful.",
+  "duration": "Up to 5 years, in two phases: a 2.5-year pioneer phase with a site visit and review before the end of year 2, then a 2.5-year exploitation phase. The fellowship continues if you take up a faculty position after year 1.",
+  "salary": "Up to CHF 600,000 in total over up to 5 years. It covers legitimate research costs, including your own salary, equipment, travel, consumables and staff.",
   "start_date": null,
   "call_opens": null,
   "deadline": "2027-01-15",
   "rolling": false,
   "dates_estimated": false,
-  "dates_checked": "2026-12-09T19:11:39+00:00",
+  "dates_checked": "2026-12-23T12:34:53+00:00",
   "status": "open",
-  "url": "https://brancoweissfellowship.org/eligibility-duration-and-funding/",
+  "url": "https://brancoweissfellowship.org/eligibility",
   "sources": [
    "fellowship catalog",
    "web check"
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -492,7 +492,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -785,7 +785,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -862,7 +862,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -927,7 +927,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -992,7 +992,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1057,7 +1057,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1168,11 +1168,12 @@
    "Web search (pi: Michele Burrello)",
    "Web search (pi: Piet Brouwer)",
    "Web search (pi: Titus Neupert)",
+   "Web search (topic: Quantum transport in mesoscopic systems)",
    "Web search (topic: Topological superconductivity & Majorana modes)"
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-23",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1232,7 +1233,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": "upcoming",
   "notified_on": "2026-12-03"
  },
@@ -1319,7 +1320,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1565,7 +1566,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1600,7 +1601,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1635,7 +1636,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1669,7 +1670,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1704,7 +1705,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1739,7 +1740,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1773,7 +1774,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1810,7 +1811,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1847,7 +1848,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -1885,7 +1886,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -2417,7 +2418,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
@@ -2451,7 +2452,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-23",
   "notified_status": null,
   "notified_on": null
  },
