@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-23T12:34:53+00:00",
+ "generated_at": "2026-12-24T12:43:19+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -130,9 +130,9 @@ window.POSTDOC_DATA = {
     "Theoretical & computational condensed matter (broad)",
     "Topological superconductivity & Majorana modes"
    ],
-   "relevance": 72,
-   "relevance_reason": "This is jointly in the Brouwer group, on topological metals and mesoscopic theory. But the doctorate is required, and your PhD is only expected in March 2027, two months after the 5 January 2027 deadline, so you probably can't apply in time without asking first.",
-   "summary": "Full-time, 3-year postdoc. For the first 12 months it sits in Maxim Breitkreiz's Emmy Noether group 'Microscale and Nanoscale Physics of Topological Metals', then becomes a joint position with Maxim Breitkreiz and Piet Brouwer. Pay is E 13 TV-L FU. Apply through the FU career portal only, with CV, cover letter and degree certificate; three reference letters go directly to Brouwer and Breitkreiz. The deadline is 5 January 2027.",
+   "relevance": 80,
+   "relevance_reason": "This is a postdoc jointly in a listed PI's group, working on mesoscopic and topological theory, but the first-year focus is topological metals rather than superconducting hybrids, and your PhD (expected 2027-03) may not be finished by the time the post starts.",
+   "summary": "Full-time, 3-year fixed-term postdoc in theoretical condensed matter physics, paid at E 13 TV-L FU. For the first 12 months the post sits in Maxim Breitkreiz's Emmy Noether group 'Microscale and Nanoscale Physics of Topological Metals', with an initial focus on the electronic properties of topological metals. After that it becomes joint with Piet Brouwer's group and adds teaching duties. Research areas are mesoscopic physics, topological states of matter and spintronics. Reference DM-PHY-989.",
    "eligibility": "Master's/diploma and doctorate in theoretical physics required; excellent research in theoretical solid-state physics desirable.",
    "duration": "3 years",
    "salary": "E 13 TV-L FU",
@@ -150,7 +150,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "notified_status": "open",
    "notified_on": "2026-12-21"
   },
@@ -496,7 +496,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -789,7 +789,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -866,7 +866,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -931,7 +931,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -996,7 +996,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1043,25 +1043,25 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-   "summary": "The call is closed now. The last edition (XXXVIII, academic year 2026-27; Biomedicine, Physics & Mathematics, Chemistry, Preservation of the Biosphere) was published in the BOE on 2026-01-21 and accepted applications until 2026-02-23. Awards were made in May 2026 for grants running 1 Oct 2026–30 Sep 2027. No XXXIX call (2027-28) has been announced. Earlier editions were published in January or March (BOE 2025-01-24, 2026-01-21; university notices in March 2023 and March 2024), so the next call is estimated to open around late January 2027 with a deadline in late February or March 2027. Each grant lasts 1 year and can be extended by a second year. It pays €2,800 net per month plus one round-trip economy flight per year and travel/medical insurance. The host must provide an acceptance letter that also confirms no bench fees. Carlos meets the Spanish-nationality and first-postdoc mobility rules, since he has had only a short research visit abroad. But the call requires the PhD to be held when applying, and his defence is expected in March 2027, probably after the estimated deadline. So he is likely ineligible for the 2027 call unless he defends earlier, and would be a strong fit for the 2028 call (for example, with Flensberg in Copenhagen as host).",
-   "eligibility": "Spanish nationality. PhD held at the time of application, with preference for PhDs from the previous ~4 years (2022–2026 in the last call, counted from the defence date). No more than 1 year spent abroad before 30 June of the call year (intended for a first postdoctoral stay). Excellent English or host-country language. The grant cannot be combined with other grants, funding or loans. Selection is by CV, quality of the host centre and supervisor, and an online interview.",
-   "duration": "1 year (October–September), extendable to a 2nd year on request and with a favourable report from the Scientific Council",
-   "salary": "€2,800 net/month plus one round-trip economy flight per year (via the Foundation's travel agency) and travel/medical insurance. No bench fees may be charged by the host.",
+   "summary": "Status: closed now, next call expected soon. The latest round I found was the XXXVIII call for 2026-27, published in the BOE on 2026-01-21 with applications open until 2026-02-23. It is now finished. I found no announcement yet for a XXXIX call for 2027-28. Based on the 2025 and 2026 rounds (BOE notices in late January, deadlines in late February), I estimate it will open around late January 2027 and close around late February 2027. These dates are estimates.\n\nThe grant pays €2,800 net per month for 1 year, renewable for a second year if the Scientific Council approves. It also covers one economy round-trip flight per year, booked through the Foundation's travel agency, plus travel and medical insurance. The grant runs from 1 October to 30 September. Physics & Mathematics is one of the eligible areas. Shortlisted candidates have an online interview, and awards are announced in May.\n\nEligibility for Carlos: he meets the nationality rule because he is Spanish. However, applicants must already hold the PhD when they apply, and his defence is expected in March 2027, after the estimated deadline. So he probably can't apply in the 2027 round unless he defends earlier. The 2028 round (expected Jan–Feb 2028, for a start in October 2028) looks realistic. In that round he would also be within the preferred window of a PhD from the last ~4 years.\n\nHe must not have completed a stay abroad of one year or more before the cut-off date. His 2025 visit to Copenhagen should be fine if it was shorter than a year. Hosts such as Flensberg in Copenhagen or Wimmer and Akhmerov at TU Delft would work.",
+   "eligibility": "Spanish nationality required. Applicants must hold a PhD from a Spanish or foreign university at the time of applying, dated by thesis defence. Recent doctors get priority; the 2026 call favoured PhDs from 2022–2026. This must be a first long postdoc stay abroad: anyone who completed a stay abroad of 1 year or more by the cut-off (30 June of the call year) is excluded. Applicants need excellent English or the host country's language, and cannot hold another grant for the same studies. Eligible areas include Physics & Mathematics, Biomedicine, Chemistry and Biosphere Preservation.",
+   "duration": "1 year (1 October – 30 September), extendable by a second year on request with a favourable report from the Foundation's Scientific Council.",
+   "salary": "€2,800 net per month, the same amount for all destinations. Also covers one round-trip economy flight per academic year booked through the Foundation's travel agency, plus travel and medical insurance. The host must not charge bench fees.",
    "start_date": null,
    "call_opens": "2027-01",
    "deadline": "2027-02",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-12-10T21:06:18+00:00",
+   "dates_checked": "2026-12-24T12:43:19+00:00",
    "status": "upcoming",
-   "url": "https://www.becas.com/fundacion-ramon-areces/becas-ramon-areces-estudios-postdoctorales-ampliacion-extranjero-ciencias-de-vida-y-materia",
+   "url": "https://www.fundacionareces.es/",
    "sources": [
     "fellowship catalog",
     "web check"
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1237,7 +1237,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1324,7 +1324,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1405,12 +1405,12 @@ window.POSTDOC_DATA = {
     "Theory of quantum devices & qubits",
     "Topological superconductivity & Majorana modes"
    ],
-   "relevance": 85,
-   "relevance_reason": "You'd write a prestigious independent fellowship with a listed PI whose work on Majoranas and Andreev qubits is close to your full-shell nanowire research, and the 2027 call timing fits your expected PhD date.",
-   "summary": "This is an individual Marie Skłodowska-Curie Postdoctoral Fellowship (European Fellowship, 1–2 years), applied for jointly with a host supervisor. Here the host would be Bernard van Heck at Sapienza Physics. Sapienza's Grant Office runs support for applicants who choose Sapienza as host: an MSCA-PF workshop in April and a Grant Writing Lab in May (2026 edition). Sapienza has not yet published dates for the next call. The candidate should contact van Heck (bernard.vanheck@uniroma1.it) to agree on a project, and Sapienza's international research office (ricercainternazionale@uniroma1.it) for help with the application.",
+   "relevance": 88,
+   "relevance_reason": "Van Heck is on your list of PIs and his group works on your core topics (Majoranas, Andreev spin qubits, hybrid devices), but this is a fellowship you must win yourself, not a funded position, and the 2027 call dates are not yet confirmed.",
+   "summary": "This is an individual MSCA Postdoctoral Fellowship that you write yourself, with Bernard van Heck as supervisor and Sapienza's Physics Department as host. The 2027 call is not yet published: the 2026 call closed on 9 September 2026, so expect the next to open around spring 2027 and close around September 2027. Sapienza's International Research Office (ricercainternazionale@uniroma1.it) checks proposals before submission and helps with writing; you send it a self-declaration of eligibility, a pre-acceptance letter from the supervisor and your CV. I found no advertised postdoc position in the group, so this fellowship is the main route.",
    "eligibility": "PhD awarded by the call deadline; at most 8 years since PhD; MSCA mobility rule: no residence or main activity in Italy for more than 12 months in the 36 months before the deadline. Carlos (PhD expected 2027-03, has lived in Spain) should meet these.",
    "duration": "12-24 months (European Fellowship, standard MSCA-PF rules)",
-   "salary": null,
+   "salary": "EU-funded MSCA living, mobility and family allowances (the EU covers 100% of eligible costs)",
    "start_date": null,
    "call_opens": "2027-04",
    "deadline": "2027-09-08",
@@ -1425,7 +1425,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-24",
    "notified_status": "upcoming",
    "notified_on": "2026-11-11"
   },
@@ -1570,7 +1570,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1605,7 +1605,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1640,7 +1640,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1674,7 +1674,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1709,7 +1709,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1744,7 +1744,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1778,7 +1778,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1815,7 +1815,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1852,7 +1852,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -1890,7 +1890,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -2422,7 +2422,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -2456,7 +2456,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "notified_status": null,
    "notified_on": null
   },
@@ -3208,7 +3208,7 @@ window.POSTDOC_DATA = {
    "country": "Germany",
    "website": "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/",
    "priority": "high",
-   "last_searched": "2026-12-21T13:16:33+00:00"
+   "last_searched": "2026-12-24T12:41:24+00:00"
   },
   {
    "name": "Felix von Oppen",
@@ -3224,7 +3224,7 @@ window.POSTDOC_DATA = {
    "country": "Italy",
    "website": "https://www.roma1.infn.it/~vanheckb/",
    "priority": "high",
-   "last_searched": "2026-12-21T13:17:16+00:00"
+   "last_searched": "2026-12-24T12:42:34+00:00"
   },
   {
    "name": "Michael Wimmer",
@@ -3280,7 +3280,7 @@ window.POSTDOC_DATA = {
    "country": "Sweden",
    "website": "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/",
    "priority": "high",
-   "last_searched": "2026-12-20T10:59:01+00:00"
+   "last_searched": "2026-12-24T12:40:46+00:00"
   },
   {
    "name": "Bruno Amorim",
@@ -6084,6 +6084,62 @@ window.POSTDOC_DATA = {
     "web_searches": 12,
     "web_fetches": 0,
     "cost_usd": 0.7065,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
+  },
+  {
+   "date": "2026-12-24T12:37:22+00:00",
+   "ai_enabled": true,
+   "raw_items": 229,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "No funded postdoc vacancy in Leijnse's group was found as of 2026-12-24. Sources checked: lu.varbi.com (the only physics postdoc is an experimental X-ray/ferroelectrics post at Synchrotron Radiation Research, deadline 2027-01-31, not relevant) and the division's postdoctoral-opportunities page (sol…"
+    },
+    {
+     "task": "pi:Piet Brouwer",
+     "found": 1,
+     "notes": "I found one live opening in Piet Brouwer's group. It is the postdoc you already knew about, but it now has a confirmed deadline of 5 January 2027, less than two weeks away.\n\n- **The opening (reference DM-PHY-989):** a 3-year postdoc paid at E 13 TV-L FU. For the first 12 months it is in Maxim Breit…"
+    },
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "Searched 5 times and fetched 4 pages; the group website (roma1.infn.it/~vanheckb) failed both times with a TLS certificate error, so its content is unchecked. No advertised postdoc position or grant-funded post (no ERC grant linked to him) turned up for van Heck's group in 2026, and nothing in Sapi…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "ramon-areces-abroad",
+     "status": "upcoming",
+     "deadline": "2027-02"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 46,
+    "output_tokens": 11983,
+    "cache_read_tokens": 182728,
+    "cache_write_tokens": 50611,
+    "web_searches": 15,
+    "web_fetches": 0,
+    "cost_usd": 0.8754,
     "refusals": 0,
     "backend": "claude-code"
    },
