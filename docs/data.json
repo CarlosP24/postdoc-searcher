@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T12:43:19+00:00",
+ "generated_at": "2026-12-25T12:29:21+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -496,7 +496,7 @@
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -789,7 +789,7 @@
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -866,7 +866,7 @@
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -913,16 +913,16 @@
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-   "summary": "The FUNDAME call for research grants at universities and centres abroad is closed. fundame.org marks the 2026 call \"CONVOCATORIA CERRADA\". That call opened on 2026-03-02 and originally closed on 2026-04-17, later extended to 2026-05-03. The 2025 call closed on 2025-04-30. The next call has not been announced. Based on past cycles, it will probably open in early March 2027 with a deadline in April or early May 2027 (estimated). The 2026 call offered 30 grants of 12 to 24 months, with a monthly allowance of €2,000–3,600 depending on the destination country, a one-off €3,100 travel and setup allowance, and travel insurance. The call is restricted to four areas: agriculture and livestock, marine sciences, health sciences, and food technology. Carlos does not appear eligible because theoretical condensed-matter physics is outside these areas, even though he is a Spanish national. He also won't hold a PhD until March 2027, around the time the next call would open. This is a poor fit (relevance well below 40) unless a future call adds physics.",
-   "eligibility": "The 2026 call was limited to these areas: agriculture and livestock, marine sciences, health sciences, and food technology. The grants support research at foreign universities or research centres, and Spanish nationality is required according to prior knowledge. I could not confirm the PhD-date and nationality rules because the full bases PDF could not be read. The foreign host centre must accept the applicant, and the call requires any insurance the host demands.",
-   "duration": "12–24 months",
-   "salary": "€2,000–3,600 per month depending on the destination country, plus a one-off €3,100 travel and setup allowance and travel insurance (2026 call).",
+   "summary": "The 2026 FUNDAME call for research grants abroad is closed, and the official page marks it \"CONVOCATORIA CERRADA\". It funded 30 grants, opened on 2 March 2026 and had a deadline of 17 April 2026, which was extended to 3 May 2026. Recent calls opened in early March with April deadlines, so the 2027 call will probably open around March 2027 with a deadline around April. This is an estimate: no 2027 dates have been announced. The bigger problem is the subject areas. The 2026 call covered only agriculture and livestock, marine sciences, health sciences and food technology. Carlos is a theoretical condensed-matter physicist, so he appears ineligible on subject grounds, even though his Spanish nationality and early-career status would otherwise fit. Unless a future call adds physical sciences, this grant does not suit him.",
+   "eligibility": "Applicants must be researchers, and in practice Spanish nationality and a doctorate are expected. I could not read the PhD-date window, residence or mobility rules from the 2026 rules document (the PDF did not convert to text), so check the official rules. The project must be carried out at a university or research centre abroad, and the host centre must accept the applicant. Eligible areas in 2026 were agriculture and livestock, marine sciences, health sciences and food technology. Physics is not included.",
+   "duration": "12 to 24 months, set according to the applicant's evaluation and the interest of the project.",
+   "salary": "A monthly stipend of €2,000–3,600 depending on the destination country, a one-off €3,100 allowance for travel and settling in, and travel assistance insurance provided by the Foundation. The host centre may require its own insurance as well.",
    "start_date": null,
    "call_opens": "2027-03",
    "deadline": "2027-04",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-12-11T22:12:03+00:00",
+   "dates_checked": "2026-12-25T12:29:20+00:00",
    "status": "upcoming",
    "url": "https://fundame.org/convocatoria-de-becas-de-investigacion-en-universidades-y-centros-en-el-extranjero-2026/",
    "sources": [
@@ -931,7 +931,7 @@
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -996,7 +996,7 @@
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1061,7 +1061,7 @@
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1112,6 +1112,50 @@
    "last_seen": "2026-12-19",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
+  },
+  {
+   "id": "9428e54328cc",
+   "kind": "fellowship",
+   "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by Bernard van Heck at Sapienza",
+   "institution": "Dipartimento di Fisica, Sapienza Università di Roma",
+   "country": "Italy",
+   "location": "Rome, Italy",
+   "pi": "Bernard van Heck",
+   "matched_pis": [
+    "Bernard van Heck"
+   ],
+   "pi_notes": {
+    "Bernard van Heck": "★ PI of this offer"
+   },
+   "topics": [
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Quantum transport in mesoscopic systems",
+    "Theory of quantum devices & qubits",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 88,
+   "relevance_reason": "Van Heck is on your list of PIs and his group works on your core topics (Majoranas, Andreev spin qubits, hybrid devices), but this is a fellowship you must win yourself, not a funded position, and the 2027 call dates are not yet confirmed.",
+   "summary": "This is an individual MSCA Postdoctoral Fellowship that you write yourself, with Bernard van Heck as supervisor and Sapienza's Physics Department as host. The 2027 call is not yet published: the 2026 call closed on 9 September 2026, so expect the next to open around spring 2027 and close around September 2027. Sapienza's International Research Office (ricercainternazionale@uniroma1.it) checks proposals before submission and helps with writing; you send it a self-declaration of eligibility, a pre-acceptance letter from the supervisor and your CV. I found no advertised postdoc position in the group, so this fellowship is the main route.",
+   "eligibility": "PhD awarded by the call deadline; at most 8 years since PhD; MSCA mobility rule: no residence or main activity in Italy for more than 12 months in the 36 months before the deadline. Carlos (PhD expected 2027-03, has lived in Spain) should meet these.",
+   "duration": "12-24 months (European Fellowship, standard MSCA-PF rules)",
+   "salary": "EU-funded MSCA living, mobility and family allowances (the EU covers 100% of eligible costs)",
+   "start_date": null,
+   "call_opens": "2027-04",
+   "deadline": "2027-09-08",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "upcoming",
+   "url": "https://www.uniroma1.it/en/pagina/mscasapienza-2026",
+   "sources": [
+    "Web search (pi: Bernard van Heck)",
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-24",
+   "notified_status": "upcoming",
+   "notified_on": "2026-11-11"
   },
   {
    "id": "b8abc27be911",
@@ -1237,7 +1281,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1324,7 +1368,7 @@
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1386,50 +1430,6 @@
    "notified_on": "2026-11-05"
   },
   {
-   "id": "9428e54328cc",
-   "kind": "fellowship",
-   "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) hosted by Bernard van Heck at Sapienza",
-   "institution": "Dipartimento di Fisica, Sapienza Università di Roma",
-   "country": "Italy",
-   "location": "Rome, Italy",
-   "pi": "Bernard van Heck",
-   "matched_pis": [
-    "Bernard van Heck"
-   ],
-   "pi_notes": {
-    "Bernard van Heck": "★ PI of this offer"
-   },
-   "topics": [
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Quantum transport in mesoscopic systems",
-    "Theory of quantum devices & qubits",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 88,
-   "relevance_reason": "Van Heck is on your list of PIs and his group works on your core topics (Majoranas, Andreev spin qubits, hybrid devices), but this is a fellowship you must win yourself, not a funded position, and the 2027 call dates are not yet confirmed.",
-   "summary": "This is an individual MSCA Postdoctoral Fellowship that you write yourself, with Bernard van Heck as supervisor and Sapienza's Physics Department as host. The 2027 call is not yet published: the 2026 call closed on 9 September 2026, so expect the next to open around spring 2027 and close around September 2027. Sapienza's International Research Office (ricercainternazionale@uniroma1.it) checks proposals before submission and helps with writing; you send it a self-declaration of eligibility, a pre-acceptance letter from the supervisor and your CV. I found no advertised postdoc position in the group, so this fellowship is the main route.",
-   "eligibility": "PhD awarded by the call deadline; at most 8 years since PhD; MSCA mobility rule: no residence or main activity in Italy for more than 12 months in the 36 months before the deadline. Carlos (PhD expected 2027-03, has lived in Spain) should meet these.",
-   "duration": "12-24 months (European Fellowship, standard MSCA-PF rules)",
-   "salary": "EU-funded MSCA living, mobility and family allowances (the EU covers 100% of eligible costs)",
-   "start_date": null,
-   "call_opens": "2027-04",
-   "deadline": "2027-09-08",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "upcoming",
-   "url": "https://www.uniroma1.it/en/pagina/mscasapienza-2026",
-   "sources": [
-    "Web search (pi: Bernard van Heck)",
-    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-24",
-   "notified_status": "upcoming",
-   "notified_on": "2026-11-11"
-  },
-  {
    "id": "b92aafeee7ae",
    "kind": "fellowship",
    "title": "MSCA Postdoctoral Fellowship 2027 (European Fellowship) – hosted by the von Oppen group, FU Berlin",
@@ -1488,7 +1488,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-25",
    "notified_status": "upcoming",
    "notified_on": "2026-11-08"
   },
@@ -1535,7 +1535,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-25",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -1570,7 +1570,7 @@
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1605,7 +1605,7 @@
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1640,7 +1640,7 @@
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1674,7 +1674,7 @@
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1709,7 +1709,7 @@
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1744,7 +1744,7 @@
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1778,7 +1778,7 @@
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1815,7 +1815,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1852,7 +1852,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -1890,7 +1890,7 @@
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -2422,7 +2422,7 @@
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -2456,7 +2456,7 @@
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "notified_status": null,
    "notified_on": null
   },
@@ -3183,6 +3183,44 @@
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
+  },
+  {
+   "id": "d01647e5819a",
+   "kind": "position",
+   "title": "Postdoctoral Researcher in cQED Theory and Open Quantum Systems",
+   "institution": "Aalto University",
+   "country": "Finland",
+   "location": "Espoo, Finland",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theory of quantum devices & qubits",
+    "Non-Hermitian physics & open quantum systems",
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 65,
+   "relevance_reason": "Theory of superconducting quantum devices combined with open quantum systems fits your device-theory and non-Hermitian interests, but it lies outside your core hybrid-nanowire and Majorana work.",
+   "summary": "Theory postdoc at Aalto University building models of superconducting circuits, especially circuit-QED devices for control, readout, reset, filtering, tunable coupling and low-temperature feedback, with an open-quantum-systems angle. Aalto's page blocked access (HTTP 403), so the deadline, salary, duration, start date and requirements could not be checked. A related Aalto superconducting-circuits posting closes 2026-12-31, so check this one soon.",
+   "eligibility": null,
+   "duration": null,
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-cqed-theory-and-open-quantum-systems",
+   "sources": [
+    "Web search (topic: Theory of quantum devices & qubits)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "notified_status": "unknown",
+   "notified_on": "2026-12-25"
   }
  ],
  "pis": [
@@ -3192,7 +3230,7 @@
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "high",
-   "last_searched": "2026-12-22T12:52:38+00:00"
+   "last_searched": "2026-12-25T12:28:20+00:00"
   },
   {
    "name": "Fabian Hassler",
@@ -3216,7 +3254,7 @@
    "country": "Germany",
    "website": "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/",
    "priority": "normal",
-   "last_searched": "2026-12-14T22:59:42+00:00"
+   "last_searched": "2026-12-25T12:27:20+00:00"
   },
   {
    "name": "Bernard van Heck",
@@ -3322,7 +3360,7 @@
   },
   {
    "name": "Theory of quantum devices & qubits",
-   "last_searched": "2026-12-16T16:11:16+00:00"
+   "last_searched": "2026-12-25T12:26:23+00:00"
   }
  ],
  "runs": [
@@ -6144,6 +6182,65 @@
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2026-12-25T12:23:11+00:00",
+   "ai_enabled": true,
+   "raw_items": 231,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "topic:Theory of quantum devices & qubits",
+     "found": 1,
+     "notes": "Searches and fetches gave thin results; the budget was used up (5 searches, 4 fetches). Aalto's cQED theory page could not be fetched (403), so its details and whether it is still open are unconfirmed. Left out: experimental posts (Aalto superconducting circuit QED, deadline 2026-12-31; Institut Né…"
+    },
+    {
+     "task": "pi:Felix von Oppen",
+     "found": 2,
+     "notes": "I found no open postdoc ad from Felix von Oppen's group itself. The group website has no jobs section and lists no openings. Searches of the FU Berlin careers portal, the Berlin University Alliance job portal and Nature Careers turned up no posting that names von Oppen.\n\nThe already-known ad (DM-PH…"
+    },
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "I found no postdoc position currently advertised in Karsten Flensberg's group. The one realistic opportunity is the MSCA 2027 Postdoctoral Fellowship (call opens 2027-04-07, deadline 2027-09-08) with Flensberg as host.\n\n**What I checked:**\n- **NBI jobs page:** it now just redirects to the Universit…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "martin-escudero-abroad",
+     "status": "upcoming",
+     "deadline": "2027-04"
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 1,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "notified_via": [
+    "github"
+   ],
+   "ai": {
+    "requests": 4,
+    "input_tokens": 54,
+    "output_tokens": 12052,
+    "cache_read_tokens": 244827,
+    "cache_write_tokens": 50646,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.9097,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 36
   }
  ]
 }

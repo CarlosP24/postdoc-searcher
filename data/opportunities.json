@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -492,7 +492,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -785,7 +785,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -862,7 +862,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -909,16 +909,16 @@
   "topics": [],
   "relevance": 95,
   "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-  "summary": "The FUNDAME call for research grants at universities and centres abroad is closed. fundame.org marks the 2026 call \"CONVOCATORIA CERRADA\". That call opened on 2026-03-02 and originally closed on 2026-04-17, later extended to 2026-05-03. The 2025 call closed on 2025-04-30. The next call has not been announced. Based on past cycles, it will probably open in early March 2027 with a deadline in April or early May 2027 (estimated). The 2026 call offered 30 grants of 12 to 24 months, with a monthly allowance of €2,000–3,600 depending on the destination country, a one-off €3,100 travel and setup allowance, and travel insurance. The call is restricted to four areas: agriculture and livestock, marine sciences, health sciences, and food technology. Carlos does not appear eligible because theoretical condensed-matter physics is outside these areas, even though he is a Spanish national. He also won't hold a PhD until March 2027, around the time the next call would open. This is a poor fit (relevance well below 40) unless a future call adds physics.",
-  "eligibility": "The 2026 call was limited to these areas: agriculture and livestock, marine sciences, health sciences, and food technology. The grants support research at foreign universities or research centres, and Spanish nationality is required according to prior knowledge. I could not confirm the PhD-date and nationality rules because the full bases PDF could not be read. The foreign host centre must accept the applicant, and the call requires any insurance the host demands.",
-  "duration": "12–24 months",
-  "salary": "€2,000–3,600 per month depending on the destination country, plus a one-off €3,100 travel and setup allowance and travel insurance (2026 call).",
+  "summary": "The 2026 FUNDAME call for research grants abroad is closed, and the official page marks it \"CONVOCATORIA CERRADA\". It funded 30 grants, opened on 2 March 2026 and had a deadline of 17 April 2026, which was extended to 3 May 2026. Recent calls opened in early March with April deadlines, so the 2027 call will probably open around March 2027 with a deadline around April. This is an estimate: no 2027 dates have been announced. The bigger problem is the subject areas. The 2026 call covered only agriculture and livestock, marine sciences, health sciences and food technology. Carlos is a theoretical condensed-matter physicist, so he appears ineligible on subject grounds, even though his Spanish nationality and early-career status would otherwise fit. Unless a future call adds physical sciences, this grant does not suit him.",
+  "eligibility": "Applicants must be researchers, and in practice Spanish nationality and a doctorate are expected. I could not read the PhD-date window, residence or mobility rules from the 2026 rules document (the PDF did not convert to text), so check the official rules. The project must be carried out at a university or research centre abroad, and the host centre must accept the applicant. Eligible areas in 2026 were agriculture and livestock, marine sciences, health sciences and food technology. Physics is not included.",
+  "duration": "12 to 24 months, set according to the applicant's evaluation and the interest of the project.",
+  "salary": "A monthly stipend of €2,000–3,600 depending on the destination country, a one-off €3,100 allowance for travel and settling in, and travel assistance insurance provided by the Foundation. The host centre may require its own insurance as well.",
   "start_date": null,
   "call_opens": "2027-03",
   "deadline": "2027-04",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-12-11T22:12:03+00:00",
+  "dates_checked": "2026-12-25T12:29:20+00:00",
   "status": "upcoming",
   "url": "https://fundame.org/convocatoria-de-becas-de-investigacion-en-universidades-y-centros-en-el-extranjero-2026/",
   "sources": [
@@ -927,7 +927,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -992,7 +992,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1057,7 +1057,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1277,7 +1277,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": "upcoming",
   "notified_on": "2026-12-03"
  },
@@ -1364,7 +1364,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1484,7 +1484,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-25",
   "notified_status": "upcoming",
   "notified_on": "2026-11-08"
  },
@@ -1531,7 +1531,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-25",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -1566,7 +1566,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -1601,7 +1601,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -1636,7 +1636,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -1670,7 +1670,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -1705,7 +1705,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -1740,7 +1740,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -1774,7 +1774,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -1811,7 +1811,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -1848,7 +1848,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -1886,7 +1886,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -2059,6 +2059,44 @@
   "last_seen": "2026-12-20",
   "notified_status": "unknown",
   "notified_on": "2026-12-09"
+ },
+ {
+  "id": "d01647e5819a",
+  "kind": "position",
+  "title": "Postdoctoral Researcher in cQED Theory and Open Quantum Systems",
+  "institution": "Aalto University",
+  "country": "Finland",
+  "location": "Espoo, Finland",
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [
+   "Theory of quantum devices & qubits",
+   "Non-Hermitian physics & open quantum systems",
+   "Theoretical & computational condensed matter (broad)"
+  ],
+  "relevance": 65,
+  "relevance_reason": "Theory of superconducting quantum devices combined with open quantum systems fits your device-theory and non-Hermitian interests, but it lies outside your core hybrid-nanowire and Majorana work.",
+  "summary": "Theory postdoc at Aalto University building models of superconducting circuits, especially circuit-QED devices for control, readout, reset, filtering, tunable coupling and low-temperature feedback, with an open-quantum-systems angle. Aalto's page blocked access (HTTP 403), so the deadline, salary, duration, start date and requirements could not be checked. A related Aalto superconducting-circuits posting closes 2026-12-31, so check this one soon.",
+  "eligibility": null,
+  "duration": null,
+  "salary": null,
+  "start_date": null,
+  "call_opens": null,
+  "deadline": null,
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "unknown",
+  "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-cqed-theory-and-open-quantum-systems",
+  "sources": [
+   "Web search (topic: Theory of quantum devices & qubits)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "notified_status": "unknown",
+  "notified_on": "2026-12-25"
  },
  {
   "id": "06b1198f8ede",
@@ -2418,7 +2456,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
@@ -2452,7 +2490,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "notified_status": null,
   "notified_on": null
  },
