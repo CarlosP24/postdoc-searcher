@@ -1145,18 +1145,33 @@
   "b775620f128d": "2026-12-25",
   "394c99aaa849": "2026-12-25",
   "26dce94b432a": "2026-12-25",
-  "01eeabfda5bc": "2026-12-25"
+  "01eeabfda5bc": "2026-12-25",
+  "fac58728971c": "2026-12-26",
+  "04678d6ebd01": "2026-12-26",
+  "db70aeb3048b": "2026-12-26",
+  "5c873593e086": "2026-12-26",
+  "b62c1077f806": "2026-12-26",
+  "7d280354fbed": "2026-12-26",
+  "850b8b7c7fd1": "2026-12-26",
+  "8fe573499464": "2026-12-26",
+  "a158b481adbb": "2026-12-26",
+  "ac959e4e00f2": "2026-12-26",
+  "c5a10d46bfdc": "2026-12-26",
+  "d193aa119cec": "2026-12-26",
+  "56d74a81a690": "2026-12-26",
+  "32bc5a6f588d": "2026-12-26",
+  "e167ebb75fea": "2026-12-26"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-25T12:24:33+00:00",
+   "checked": "2026-12-26T11:49:01+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-25T12:24:34+00:00",
+   "checked": "2026-12-26T11:49:02+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1171,7 +1186,7 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-25T12:24:41+00:00",
+   "checked": "2026-12-26T11:49:08+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
@@ -1181,7 +1196,7 @@
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-25T12:25:04+00:00",
+   "checked": "2026-12-26T11:49:32+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1191,17 +1206,17 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-25T12:25:07+00:00",
+   "checked": "2026-12-26T11:49:35+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-25T12:24:34+00:00",
+   "checked": "2026-12-26T11:49:02+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-25T12:24:41+00:00",
+   "checked": "2026-12-26T11:49:09+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
@@ -1211,7 +1226,7 @@
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-25T12:24:43+00:00",
+   "checked": "2026-12-26T11:49:11+00:00",
    "pi": "Michele Burrello"
   }
  },
@@ -1219,11 +1234,11 @@
   "pi:Karsten Flensberg": "2026-12-25T12:28:20+00:00",
   "pi:Piet Brouwer": "2026-12-24T12:41:24+00:00",
   "pi:Bernard van Heck": "2026-12-24T12:42:34+00:00",
-  "pi:Michael Wimmer": "2026-12-22T12:53:35+00:00",
+  "pi:Michael Wimmer": "2026-12-26T11:50:44+00:00",
   "pi:Anton Akhmerov": "2026-12-23T12:34:12+00:00",
   "pi:Martin Leijnse": "2026-12-24T12:40:46+00:00",
-  "topic:Topological superconductivity & Majorana modes": "2026-12-19T10:55:40+00:00",
-  "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-19T10:56:54+00:00",
+  "topic:Topological superconductivity & Majorana modes": "2026-12-26T11:52:37+00:00",
+  "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-26T11:53:29+00:00",
   "topic:Quantum transport in mesoscopic systems": "2026-12-23T12:33:34+00:00",
   "topic:Non-Hermitian physics & open quantum systems": "2026-12-22T12:54:27+00:00",
   "topic:Theory of quantum devices & qubits": "2026-12-25T12:26:23+00:00",
@@ -1570,6 +1585,21 @@
     "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program",
     "https://sshrc-crsh.canada.ca/en/funding/opportunities/canada-postdoctoral-research-award-program/2026/competition/instructions/applicant.aspx",
     "https://research.ucalgary.ca/opportunity/2026-2026-canada-postdoctoral-research-award-cpra-nserc"
+   ]
+  },
+  "miller-berkeley": {
+   "checked": "2026-12-26T11:53:50+00:00",
+   "status": "upcoming",
+   "call_opens": "2027-05",
+   "deadline": "2027-09-10",
+   "dates_estimated": true,
+   "summary": "The 2027–2030 Miller Research Fellowship cycle is closed. Nominations were due 2026-09-10, invited applications were due 2026-10-09, and offers come out between mid-December 2026 and February 2027. Based on that cycle, the next one (2028–2031) should open for nominations in May 2027, with nominations due around 10 September 2027 and applications around early October 2027 (estimated dates). Carlos looks eligible for that cycle: his PhD is due in March 2027, inside the likely PhD window of 1 January 2026 to 31 August 2028 (the current window shifted by one year), he would have far less than 2 years of postdoc experience, and he holds no Berkeley post. The fellowship is in the US, which is only an exceptional destination for him. It is a very prestigious independent fellowship, but it covers basic science broadly and Berkeley has no listed PI working on hybrid nanowire or Majorana physics. So it is worth applying to only if he has a strong Berkeley condensed-matter theory host and a nominator such as his ICMM advisor or Flensberg.",
+   "eligibility": "You cannot apply directly or nominate yourself: a faculty member, department chair or research scientist must nominate you, and they can be at any institution worldwide, not just Berkeley. The nominator submits your details online plus a recommendation letter written for this program, and invited nominees then submit the full application. For the 2027 cycle, the PhD had to be awarded on or after 1 January 2025 and by 31 August 2027 (expect a one-year shift for 2028). Other rules: no more than 2 years of postdoc experience at other institutions by the start date, never an assistant/associate/full professor, and no paid or unpaid UC Berkeley position during nomination or the award. There is no nationality restriction.",
+   "duration": "3 years, usually 1 August to 31 July. The start must be between 1 July and 1 September of the award year, and deferrals are not allowed.",
+   "funding": "For 2027–2030: a stipend of $95,000 rising 3% a year (to about $106,000), plus a $10,000 research fund each year. The page puts the total value at about $378,000 including benefits, relocation and travel.",
+   "url": "https://miller.berkeley.edu/nominate-apply/miller-research-fellowship",
+   "sources": [
+    "https://miller.berkeley.edu/nominate-apply/miller-research-fellowship"
    ]
   }
  },
@@ -4451,6 +4481,62 @@
     "backend": "claude-code"
    },
    "open_total": 36
+  },
+  {
+   "date": "2026-12-26T11:47:39+00:00",
+   "ai_enabled": true,
+   "raw_items": 225,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 1,
+     "notes": "I found no open postdoc ad in Michael Wimmer's group as of 2026-12-26. Here is what I checked:\n\n- **QuTech job listings page:** it shows only experimental and cryo-CMOS postdocs.\n- **QuTech's Wimmer group page:** it lists no vacancies.\n- **Web searches (TU Delft careers / AcademicTransfer results):…"
+    },
+    {
+     "task": "topic:Topological superconductivity & Majorana modes",
+     "found": 2,
+     "notes": "I found only two leads that aren't already on your list, and I couldn't confirm either one on an official page.\n\n1. **NCCR SPIN fellowship (Basel, Klinovaja as host, relevance 72).** The 31 December 2026 deadline comes from a GitHub aggregator, not the official listing. The AcademicJobsOnline page…"
+    },
+    {
+     "task": "topic:Hybrid semiconductor–superconductor nanostructures",
+     "found": 0,
+     "notes": "No new open postdoc or fellowship on hybrid semiconductor–superconductor systems turned up. All 5 searches and 4 page fetches were used, so coverage is partial.\n\nLeads found and rejected:\n- Jyväskylä (Finland), Tero Heikkilä and Stefan Ilić's condensed-matter theory group: best topical fit (superco…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "miller-berkeley",
+     "status": "upcoming",
+     "deadline": "2027-09-10"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 42,
+    "output_tokens": 10323,
+    "cache_read_tokens": 192084,
+    "cache_write_tokens": 41970,
+    "web_searches": 14,
+    "web_fetches": 0,
+    "cost_usd": 0.7579,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
   }
  ]
 }

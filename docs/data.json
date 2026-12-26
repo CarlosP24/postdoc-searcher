@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T12:29:21+00:00",
+ "generated_at": "2026-12-26T11:53:50+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -496,7 +496,7 @@
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -588,7 +588,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-26",
    "notified_status": "rolling",
    "notified_on": "2026-11-10"
   },
@@ -789,7 +789,7 @@
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -866,7 +866,7 @@
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -931,7 +931,7 @@
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -996,7 +996,7 @@
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1061,7 +1061,7 @@
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1221,7 +1221,7 @@
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1368,7 +1368,7 @@
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1570,7 +1570,7 @@
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1605,7 +1605,7 @@
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1640,7 +1640,7 @@
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1657,24 +1657,25 @@
    "topics": [],
    "relevance": 30,
    "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-   "summary": "Candidates are NOMINATED by Berkeley faculty; recent PhDs in basic science. Duration: 3 years. Funding: Independent salary plus research fund. Call: Nominations due ~September.",
-   "eligibility": "Candidates are NOMINATED by Berkeley faculty; recent PhDs in basic science.",
-   "duration": "3 years",
-   "salary": "Independent salary plus research fund.",
+   "summary": "The 2027–2030 Miller Research Fellowship cycle is closed. Nominations were due 2026-09-10, invited applications were due 2026-10-09, and offers come out between mid-December 2026 and February 2027. Based on that cycle, the next one (2028–2031) should open for nominations in May 2027, with nominations due around 10 September 2027 and applications around early October 2027 (estimated dates). Carlos looks eligible for that cycle: his PhD is due in March 2027, inside the likely PhD window of 1 January 2026 to 31 August 2028 (the current window shifted by one year), he would have far less than 2 years of postdoc experience, and he holds no Berkeley post. The fellowship is in the US, which is only an exceptional destination for him. It is a very prestigious independent fellowship, but it covers basic science broadly and Berkeley has no listed PI working on hybrid nanowire or Majorana physics. So it is worth applying to only if he has a strong Berkeley condensed-matter theory host and a nominator such as his ICMM advisor or Flensberg.",
+   "eligibility": "You cannot apply directly or nominate yourself: a faculty member, department chair or research scientist must nominate you, and they can be at any institution worldwide, not just Berkeley. The nominator submits your details online plus a recommendation letter written for this program, and invited nominees then submit the full application. For the 2027 cycle, the PhD had to be awarded on or after 1 January 2025 and by 31 August 2027 (expect a one-year shift for 2028). Other rules: no more than 2 years of postdoc experience at other institutions by the start date, never an assistant/associate/full professor, and no paid or unpaid UC Berkeley position during nomination or the award. There is no nationality restriction.",
+   "duration": "3 years, usually 1 August to 31 July. The start must be between 1 July and 1 September of the award year, and deferrals are not allowed.",
+   "salary": "For 2027–2030: a stipend of $95,000 rising 3% a year (to about $106,000), plus a $10,000 research fund each year. The page puts the total value at about $378,000 including benefits, relocation and travel.",
    "start_date": null,
-   "call_opens": "2027-07-01",
-   "deadline": "2027-09-30",
+   "call_opens": "2027-05",
+   "deadline": "2027-09-10",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": null,
+   "dates_checked": "2026-12-26T11:53:50+00:00",
    "status": "upcoming",
    "url": "https://miller.berkeley.edu/nominate-apply/miller-research-fellowship",
    "sources": [
-    "fellowship catalog"
+    "fellowship catalog",
+    "web check"
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1709,7 +1710,7 @@
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1744,7 +1745,7 @@
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1778,7 +1779,7 @@
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1815,7 +1816,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1852,7 +1853,7 @@
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1890,7 +1891,7 @@
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -1952,31 +1953,32 @@
     "Bernard van Heck": "★ PI of this offer"
    },
    "topics": [
-    "Topological superconductivity & Majorana modes",
     "Hybrid semiconductor–superconductor nanostructures",
     "Quantum transport in mesoscopic systems",
-    "Theory of quantum devices & qubits"
+    "Theory of quantum devices & qubits",
+    "Topological superconductivity & Majorana modes"
    ],
-   "relevance": 82,
-   "relevance_reason": "A prestigious independent fellowship with a listed PI whose work on hybrid nanowires, Andreev qubits and Majoranas closely matches Carlos's, and he meets the eligibility and mobility rules; the score is not higher only because the 2027 call is not open yet.",
+   "relevance": 85,
+   "relevance_reason": "This is a prestigious independent fellowship with a listed PI whose work is centred on Majoranas and hybrid devices, and you meet both the timing and the mobility rules.",
    "summary": "Marie Skłodowska-Curie Postdoctoral Fellowship, an individual fellowship that you write together with a host supervisor, held at Sapienza in Bernard van Heck's theory group (Andreev spin qubits, Majorana zero modes, mesoscopic superconductivity). Sapienza supports applicants who use it as host with an infoday, a proposal-planning workshop and a grant-writing lab; in 2026 these ran in April–May. Sapienza's SapiExcellence scheme gives extra funding to proposals that receive a Seal of Excellence. The 2027 call has not been published yet. Based on past cycles, it would open around spring 2027 with a deadline around September 2027 (not confirmed). Contact van Heck directly to agree on hosting.",
    "eligibility": "You must hold a PhD by the call deadline and be no more than 8 years past it. Mobility rule: you cannot have lived or worked in Italy for more than 12 months in the 36 months before the deadline. Carlos (Spanish, resident in Spain, PhD expected March 2027) meets both.",
    "duration": "12-24 months (European Postdoctoral Fellowship)",
    "salary": null,
    "start_date": null,
-   "call_opens": null,
-   "deadline": null,
+   "call_opens": "2027-04",
+   "deadline": "2027-09",
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "unknown",
+   "status": "upcoming",
    "url": "https://www.uniroma1.it/en/node/24642",
    "sources": [
-    "Web search (pi: Bernard van Heck)"
+    "Web search (pi: Bernard van Heck)",
+    "Web search (topic: Topological superconductivity & Majorana modes)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-26",
    "notified_status": "unknown",
    "notified_on": "2026-12-21"
   },
@@ -2063,6 +2065,44 @@
    "last_seen": "2026-12-20",
    "notified_status": "unknown",
    "notified_on": "2026-12-09"
+  },
+  {
+   "id": "d01647e5819a",
+   "kind": "position",
+   "title": "Postdoctoral Researcher in cQED Theory and Open Quantum Systems",
+   "institution": "Aalto University",
+   "country": "Finland",
+   "location": "Espoo, Finland",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theory of quantum devices & qubits",
+    "Non-Hermitian physics & open quantum systems",
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 65,
+   "relevance_reason": "Theory of superconducting quantum devices combined with open quantum systems fits your device-theory and non-Hermitian interests, but it lies outside your core hybrid-nanowire and Majorana work.",
+   "summary": "Theory postdoc at Aalto University building models of superconducting circuits, especially circuit-QED devices for control, readout, reset, filtering, tunable coupling and low-temperature feedback, with an open-quantum-systems angle. Aalto's page blocked access (HTTP 403), so the deadline, salary, duration, start date and requirements could not be checked. A related Aalto superconducting-circuits posting closes 2026-12-31, so check this one soon.",
+   "eligibility": null,
+   "duration": null,
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-cqed-theory-and-open-quantum-systems",
+   "sources": [
+    "Web search (topic: Theory of quantum devices & qubits)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "notified_status": "unknown",
+   "notified_on": "2026-12-25"
   },
   {
    "id": "06b1198f8ede",
@@ -2422,7 +2462,7 @@
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -2456,7 +2496,7 @@
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "notified_status": null,
    "notified_on": null
   },
@@ -3183,44 +3223,6 @@
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
-  },
-  {
-   "id": "d01647e5819a",
-   "kind": "position",
-   "title": "Postdoctoral Researcher in cQED Theory and Open Quantum Systems",
-   "institution": "Aalto University",
-   "country": "Finland",
-   "location": "Espoo, Finland",
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Theory of quantum devices & qubits",
-    "Non-Hermitian physics & open quantum systems",
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 65,
-   "relevance_reason": "Theory of superconducting quantum devices combined with open quantum systems fits your device-theory and non-Hermitian interests, but it lies outside your core hybrid-nanowire and Majorana work.",
-   "summary": "Theory postdoc at Aalto University building models of superconducting circuits, especially circuit-QED devices for control, readout, reset, filtering, tunable coupling and low-temperature feedback, with an open-quantum-systems angle. Aalto's page blocked access (HTTP 403), so the deadline, salary, duration, start date and requirements could not be checked. A related Aalto superconducting-circuits posting closes 2026-12-31, so check this one soon.",
-   "eligibility": null,
-   "duration": null,
-   "salary": null,
-   "start_date": null,
-   "call_opens": null,
-   "deadline": null,
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "unknown",
-   "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-cqed-theory-and-open-quantum-systems",
-   "sources": [
-    "Web search (topic: Theory of quantum devices & qubits)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "notified_status": "unknown",
-   "notified_on": "2026-12-25"
   }
  ],
  "pis": [
@@ -3270,7 +3272,7 @@
    "country": "Netherlands",
    "website": "https://www.tudelft.nl/staff/m.t.wimmer",
    "priority": "high",
-   "last_searched": "2026-12-22T12:53:35+00:00"
+   "last_searched": "2026-12-26T11:50:44+00:00"
   },
   {
    "name": "Anton Akhmerov",
@@ -3340,11 +3342,11 @@
  "topics": [
   {
    "name": "Topological superconductivity & Majorana modes",
-   "last_searched": "2026-12-19T10:55:40+00:00"
+   "last_searched": "2026-12-26T11:52:37+00:00"
   },
   {
    "name": "Hybrid semiconductor–superconductor nanostructures",
-   "last_searched": "2026-12-19T10:56:54+00:00"
+   "last_searched": "2026-12-26T11:53:29+00:00"
   },
   {
    "name": "Quantum transport in mesoscopic systems",
@@ -6241,6 +6243,62 @@
     "backend": "claude-code"
    },
    "open_total": 36
+  },
+  {
+   "date": "2026-12-26T11:47:39+00:00",
+   "ai_enabled": true,
+   "raw_items": 225,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 1,
+     "notes": "I found no open postdoc ad in Michael Wimmer's group as of 2026-12-26. Here is what I checked:\n\n- **QuTech job listings page:** it shows only experimental and cryo-CMOS postdocs.\n- **QuTech's Wimmer group page:** it lists no vacancies.\n- **Web searches (TU Delft careers / AcademicTransfer results):…"
+    },
+    {
+     "task": "topic:Topological superconductivity & Majorana modes",
+     "found": 2,
+     "notes": "I found only two leads that aren't already on your list, and I couldn't confirm either one on an official page.\n\n1. **NCCR SPIN fellowship (Basel, Klinovaja as host, relevance 72).** The 31 December 2026 deadline comes from a GitHub aggregator, not the official listing. The AcademicJobsOnline page…"
+    },
+    {
+     "task": "topic:Hybrid semiconductor–superconductor nanostructures",
+     "found": 0,
+     "notes": "No new open postdoc or fellowship on hybrid semiconductor–superconductor systems turned up. All 5 searches and 4 page fetches were used, so coverage is partial.\n\nLeads found and rejected:\n- Jyväskylä (Finland), Tero Heikkilä and Stefan Ilić's condensed-matter theory group: best topical fit (superco…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "miller-berkeley",
+     "status": "upcoming",
+     "deadline": "2027-09-10"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 42,
+    "output_tokens": 10323,
+    "cache_read_tokens": 192084,
+    "cache_write_tokens": 41970,
+    "web_searches": 14,
+    "web_fetches": 0,
+    "cost_usd": 0.7579,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
   }
  ]
 }

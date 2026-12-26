@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -492,7 +492,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -584,7 +584,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-26",
   "notified_status": "rolling",
   "notified_on": "2026-11-10"
  },
@@ -785,7 +785,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -862,7 +862,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -927,7 +927,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -992,7 +992,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1057,7 +1057,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1217,7 +1217,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1364,9 +1364,53 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
+ },
+ {
+  "id": "054ab9782f79",
+  "kind": "fellowship",
+  "title": "MSCA Postdoctoral Fellowship (European) hosted at Sapienza University of Rome – van Heck group (expected 2027 call)",
+  "institution": "Dipartimento di Fisica, Sapienza Università di Roma",
+  "country": "Italy",
+  "location": "Rome, Italy",
+  "pi": "Bernard van Heck",
+  "matched_pis": [
+   "Bernard van Heck"
+  ],
+  "pi_notes": {
+   "Bernard van Heck": "★ PI of this offer"
+  },
+  "topics": [
+   "Hybrid semiconductor–superconductor nanostructures",
+   "Quantum transport in mesoscopic systems",
+   "Theory of quantum devices & qubits",
+   "Topological superconductivity & Majorana modes"
+  ],
+  "relevance": 85,
+  "relevance_reason": "This is a prestigious independent fellowship with a listed PI whose work is centred on Majoranas and hybrid devices, and you meet both the timing and the mobility rules.",
+  "summary": "Marie Skłodowska-Curie Postdoctoral Fellowship, an individual fellowship that you write together with a host supervisor, held at Sapienza in Bernard van Heck's theory group (Andreev spin qubits, Majorana zero modes, mesoscopic superconductivity). Sapienza supports applicants who use it as host with an infoday, a proposal-planning workshop and a grant-writing lab; in 2026 these ran in April–May. Sapienza's SapiExcellence scheme gives extra funding to proposals that receive a Seal of Excellence. The 2027 call has not been published yet. Based on past cycles, it would open around spring 2027 with a deadline around September 2027 (not confirmed). Contact van Heck directly to agree on hosting.",
+  "eligibility": "You must hold a PhD by the call deadline and be no more than 8 years past it. Mobility rule: you cannot have lived or worked in Italy for more than 12 months in the 36 months before the deadline. Carlos (Spanish, resident in Spain, PhD expected March 2027) meets both.",
+  "duration": "12-24 months (European Postdoctoral Fellowship)",
+  "salary": null,
+  "start_date": null,
+  "call_opens": "2027-04",
+  "deadline": "2027-09",
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "upcoming",
+  "url": "https://www.uniroma1.it/en/node/24642",
+  "sources": [
+   "Web search (pi: Bernard van Heck)",
+   "Web search (topic: Topological superconductivity & Majorana modes)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-26",
+  "notified_status": "unknown",
+  "notified_on": "2026-12-21"
  },
  {
   "id": "342c1f7f2c93",
@@ -1566,7 +1610,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1601,7 +1645,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1636,7 +1680,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1653,24 +1697,25 @@
   "topics": [],
   "relevance": 30,
   "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-  "summary": "Candidates are NOMINATED by Berkeley faculty; recent PhDs in basic science. Duration: 3 years. Funding: Independent salary plus research fund. Call: Nominations due ~September.",
-  "eligibility": "Candidates are NOMINATED by Berkeley faculty; recent PhDs in basic science.",
-  "duration": "3 years",
-  "salary": "Independent salary plus research fund.",
+  "summary": "The 2027–2030 Miller Research Fellowship cycle is closed. Nominations were due 2026-09-10, invited applications were due 2026-10-09, and offers come out between mid-December 2026 and February 2027. Based on that cycle, the next one (2028–2031) should open for nominations in May 2027, with nominations due around 10 September 2027 and applications around early October 2027 (estimated dates). Carlos looks eligible for that cycle: his PhD is due in March 2027, inside the likely PhD window of 1 January 2026 to 31 August 2028 (the current window shifted by one year), he would have far less than 2 years of postdoc experience, and he holds no Berkeley post. The fellowship is in the US, which is only an exceptional destination for him. It is a very prestigious independent fellowship, but it covers basic science broadly and Berkeley has no listed PI working on hybrid nanowire or Majorana physics. So it is worth applying to only if he has a strong Berkeley condensed-matter theory host and a nominator such as his ICMM advisor or Flensberg.",
+  "eligibility": "You cannot apply directly or nominate yourself: a faculty member, department chair or research scientist must nominate you, and they can be at any institution worldwide, not just Berkeley. The nominator submits your details online plus a recommendation letter written for this program, and invited nominees then submit the full application. For the 2027 cycle, the PhD had to be awarded on or after 1 January 2025 and by 31 August 2027 (expect a one-year shift for 2028). Other rules: no more than 2 years of postdoc experience at other institutions by the start date, never an assistant/associate/full professor, and no paid or unpaid UC Berkeley position during nomination or the award. There is no nationality restriction.",
+  "duration": "3 years, usually 1 August to 31 July. The start must be between 1 July and 1 September of the award year, and deferrals are not allowed.",
+  "salary": "For 2027–2030: a stipend of $95,000 rising 3% a year (to about $106,000), plus a $10,000 research fund each year. The page puts the total value at about $378,000 including benefits, relocation and travel.",
   "start_date": null,
-  "call_opens": "2027-07-01",
-  "deadline": "2027-09-30",
+  "call_opens": "2027-05",
+  "deadline": "2027-09-10",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": null,
+  "dates_checked": "2026-12-26T11:53:50+00:00",
   "status": "upcoming",
   "url": "https://miller.berkeley.edu/nominate-apply/miller-research-fellowship",
   "sources": [
-   "fellowship catalog"
+   "fellowship catalog",
+   "web check"
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1705,7 +1750,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1740,7 +1785,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1774,7 +1819,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1811,7 +1856,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1848,7 +1893,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1886,7 +1931,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -1932,49 +1977,6 @@
   "last_seen": "2026-12-17",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
- },
- {
-  "id": "054ab9782f79",
-  "kind": "fellowship",
-  "title": "MSCA Postdoctoral Fellowship (European) hosted at Sapienza University of Rome – van Heck group (expected 2027 call)",
-  "institution": "Dipartimento di Fisica, Sapienza Università di Roma",
-  "country": "Italy",
-  "location": "Rome, Italy",
-  "pi": "Bernard van Heck",
-  "matched_pis": [
-   "Bernard van Heck"
-  ],
-  "pi_notes": {
-   "Bernard van Heck": "★ PI of this offer"
-  },
-  "topics": [
-   "Topological superconductivity & Majorana modes",
-   "Hybrid semiconductor–superconductor nanostructures",
-   "Quantum transport in mesoscopic systems",
-   "Theory of quantum devices & qubits"
-  ],
-  "relevance": 82,
-  "relevance_reason": "A prestigious independent fellowship with a listed PI whose work on hybrid nanowires, Andreev qubits and Majoranas closely matches Carlos's, and he meets the eligibility and mobility rules; the score is not higher only because the 2027 call is not open yet.",
-  "summary": "Marie Skłodowska-Curie Postdoctoral Fellowship, an individual fellowship that you write together with a host supervisor, held at Sapienza in Bernard van Heck's theory group (Andreev spin qubits, Majorana zero modes, mesoscopic superconductivity). Sapienza supports applicants who use it as host with an infoday, a proposal-planning workshop and a grant-writing lab; in 2026 these ran in April–May. Sapienza's SapiExcellence scheme gives extra funding to proposals that receive a Seal of Excellence. The 2027 call has not been published yet. Based on past cycles, it would open around spring 2027 with a deadline around September 2027 (not confirmed). Contact van Heck directly to agree on hosting.",
-  "eligibility": "You must hold a PhD by the call deadline and be no more than 8 years past it. Mobility rule: you cannot have lived or worked in Italy for more than 12 months in the 36 months before the deadline. Carlos (Spanish, resident in Spain, PhD expected March 2027) meets both.",
-  "duration": "12-24 months (European Postdoctoral Fellowship)",
-  "salary": null,
-  "start_date": null,
-  "call_opens": null,
-  "deadline": null,
-  "rolling": false,
-  "dates_estimated": false,
-  "dates_checked": null,
-  "status": "unknown",
-  "url": "https://www.uniroma1.it/en/node/24642",
-  "sources": [
-   "Web search (pi: Bernard van Heck)"
-  ],
-  "fellowship_id": null,
-  "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21",
-  "notified_status": "unknown",
-  "notified_on": "2026-12-21"
  },
  {
   "id": "3cff846b0775",
@@ -2456,7 +2458,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
@@ -2490,7 +2492,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "notified_status": null,
   "notified_on": null
  },
