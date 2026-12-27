@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -492,7 +492,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -785,7 +785,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -862,7 +862,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -927,7 +927,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -992,7 +992,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1057,7 +1057,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1217,7 +1217,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1230,6 +1230,7 @@
   "location": "Lund, Sweden",
   "pi": "Martin Leijnse",
   "matched_pis": [
+   "Annica Black-Schaffer",
    "Anton Akhmerov",
    "Bernard van Heck",
    "Karsten Flensberg",
@@ -1243,7 +1244,8 @@
    "Karsten Flensberg": "★ PI of this offer",
    "Bernard van Heck": "★ PI of this offer",
    "Michael Wimmer": "★ PI of this offer",
-   "Piet Brouwer": "★ PI of this offer"
+   "Piet Brouwer": "★ PI of this offer",
+   "Annica Black-Schaffer": "★ PI of this offer"
   },
   "topics": [
    "Hybrid semiconductor–superconductor nanostructures",
@@ -1268,6 +1270,7 @@
   "status": "upcoming",
   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
   "sources": [
+   "Web search (pi: Annica Black-Schaffer)",
    "Web search (pi: Anton Akhmerov)",
    "Web search (pi: Bernard van Heck)",
    "Web search (pi: Karsten Flensberg)",
@@ -1277,7 +1280,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-27",
   "notified_status": "upcoming",
   "notified_on": "2026-12-03"
  },
@@ -1364,7 +1367,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1610,7 +1613,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1645,7 +1648,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1680,7 +1683,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1715,7 +1718,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1750,7 +1753,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1785,7 +1788,42 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
+  "notified_status": null,
+  "notified_on": null
+ },
+ {
+  "id": "fellowship-pappalardo-mit",
+  "kind": "fellowship",
+  "title": "Pappalardo Fellowships in Physics (MIT)",
+  "institution": "MIT Department of Physics",
+  "country": "United States (specific institutions)",
+  "location": null,
+  "pi": null,
+  "matched_pis": [],
+  "pi_notes": {},
+  "topics": [],
+  "relevance": 30,
+  "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
+  "summary": "The 2027–2030 competition is closed. Nominations opened in early August 2026 and were due 2026-09-11, applications were due 2026-10-09, finalists were interviewed on 10–11 December 2026 and offers went out on 14–18 December 2026. The next competition (2028–2031) has not been announced. Based on past cycles, nominations should open in early August 2027, with nominations due around Friday 2027-09-10 and application materials due around early October 2027 (about 2027-10-08). Interviews would be in December 2027 and the fellowship would start on 2028-09-01. You cannot apply yourself. A faculty member or senior researcher, normally your PhD supervisor, must nominate you. You then upload a CV, a publication list, a research proposal of up to 2 pages and exactly 3 reference letters through AcademicJobsOnline. Carlos appears eligible for the 2028 cycle. His expected PhD date (March 2027) is well before the 1 September 2028 cutoff. No limit on years since PhD or nationality/mobility rule is stated, and he is not currently at MIT. However, the US is only an exceptional destination for him. This is a very prestigious, highly competitive fellowship with free choice of research topic and strong condensed-matter theory at MIT, but it is not specific to Majorana or hybrid-device physics. It fits only if he wants a broad, top-tier independent fellowship in the US.",
+  "eligibility": "Young physicists of exceptional ability at the start of their careers. The doctorate in physics, astronomy or a related field must be completed, or expected, by the fellowship start date (1 September of the start year). No maximum number of years since the PhD and no nationality or mobility rule is stated. You must be nominated by a faculty member or senior researcher and cannot nominate yourself. Current MIT graduate students and postdocs, and anyone who already holds an offer for an MIT faculty-funded postdoc, are considered only in highly exceptional circumstances.",
+  "duration": "3 years (1 September to 31 August; other appointment dates are not available)",
+  "salary": "A competitive annual stipend with cost-of-living increases in years 2 and 3 (amount not stated), plus $15,000 per academic year in untaxed, discretionary research funds. Fellows can also join an MIT-sponsored health insurance plan.",
+  "start_date": null,
+  "call_opens": "2027-08",
+  "deadline": "2027-09-10",
+  "rolling": false,
+  "dates_estimated": true,
+  "dates_checked": "2026-12-27T11:59:48+00:00",
+  "status": "upcoming",
+  "url": "https://physics.mit.edu/research/pappalardo-fellowships-in-physics/competition/",
+  "sources": [
+   "fellowship catalog",
+   "web check"
+  ],
+  "fellowship_id": "pappalardo-mit",
+  "first_seen": "2026-11-04",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1819,7 +1857,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1856,7 +1894,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1893,7 +1931,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -1931,7 +1969,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },
@@ -2458,41 +2496,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
-  "notified_status": null,
-  "notified_on": null
- },
- {
-  "id": "fellowship-pappalardo-mit",
-  "kind": "fellowship",
-  "title": "Pappalardo Fellowships in Physics (MIT)",
-  "institution": "MIT Department of Physics",
-  "country": "United States (specific institutions)",
-  "location": null,
-  "pi": null,
-  "matched_pis": [],
-  "pi_notes": {},
-  "topics": [],
-  "relevance": 30,
-  "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-  "summary": "Recent physics PhDs; independent research with an MIT faculty mentor. Duration: 3 years. Funding: Independent salary plus research fund. Call: Annual call in autumn.",
-  "eligibility": "Recent physics PhDs; independent research with an MIT faculty mentor.",
-  "duration": "3 years",
-  "salary": "Independent salary plus research fund.",
-  "start_date": null,
-  "call_opens": null,
-  "deadline": null,
-  "rolling": false,
-  "dates_estimated": true,
-  "dates_checked": null,
-  "status": "unknown",
-  "url": "https://physics.mit.edu/research/pappalardo-fellowships-in-physics/",
-  "sources": [
-   "fellowship catalog"
-  ],
-  "fellowship_id": "pappalardo-mit",
-  "first_seen": "2026-11-04",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-27",
   "notified_status": null,
   "notified_on": null
  },

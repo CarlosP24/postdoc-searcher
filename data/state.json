@@ -1160,18 +1160,27 @@
   "d193aa119cec": "2026-12-26",
   "56d74a81a690": "2026-12-26",
   "32bc5a6f588d": "2026-12-26",
-  "e167ebb75fea": "2026-12-26"
+  "e167ebb75fea": "2026-12-26",
+  "5a867dc746d7": "2026-12-27",
+  "b4e102548a90": "2026-12-27",
+  "f7437e693153": "2026-12-27",
+  "907d48bc40ea": "2026-12-27",
+  "51a4f4c050cd": "2026-12-27",
+  "a4b041084dbe": "2026-12-27",
+  "4e311a67ca8f": "2026-12-27",
+  "974af7b04827": "2026-12-27",
+  "4a2a2c268377": "2026-12-27"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-26T11:49:01+00:00",
+   "checked": "2026-12-27T11:56:01+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-26T11:49:02+00:00",
+   "checked": "2026-12-27T11:56:02+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1186,7 +1195,7 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-26T11:49:08+00:00",
+   "checked": "2026-12-27T11:56:11+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
@@ -1196,7 +1205,7 @@
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-26T11:49:32+00:00",
+   "checked": "2026-12-27T11:56:33+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1206,17 +1215,17 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-26T11:49:35+00:00",
+   "checked": "2026-12-27T11:56:36+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-26T11:49:02+00:00",
+   "checked": "2026-12-27T11:56:03+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-26T11:49:09+00:00",
+   "checked": "2026-12-27T11:56:12+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
@@ -1226,7 +1235,7 @@
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-26T11:49:11+00:00",
+   "checked": "2026-12-27T11:56:14+00:00",
    "pi": "Michele Burrello"
   }
  },
@@ -1235,7 +1244,7 @@
   "pi:Piet Brouwer": "2026-12-24T12:41:24+00:00",
   "pi:Bernard van Heck": "2026-12-24T12:42:34+00:00",
   "pi:Michael Wimmer": "2026-12-26T11:50:44+00:00",
-  "pi:Anton Akhmerov": "2026-12-23T12:34:12+00:00",
+  "pi:Anton Akhmerov": "2026-12-27T11:57:28+00:00",
   "pi:Martin Leijnse": "2026-12-24T12:40:46+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-26T11:52:37+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-26T11:53:29+00:00",
@@ -1245,8 +1254,8 @@
   "topic:Theoretical & computational condensed matter (broad)": "2026-12-21T13:18:11+00:00",
   "pi:Fabian Hassler": "2026-12-23T12:32:05+00:00",
   "pi:Felix von Oppen": "2026-12-25T12:27:20+00:00",
-  "pi:Annica Black-Schaffer": "2026-12-16T01:25:57+00:00",
-  "pi:Michele Burrello": "2026-12-16T16:09:22+00:00",
+  "pi:Annica Black-Schaffer": "2026-12-27T11:58:14+00:00",
+  "pi:Michele Burrello": "2026-12-27T11:59:12+00:00",
   "pi:Titus Neupert": "2026-12-17T11:51:52+00:00",
   "pi:Pascal Simon": "2026-12-18T11:32:00+00:00",
   "pi:Bruno Amorim": "2026-12-19T10:57:35+00:00",
@@ -1600,6 +1609,23 @@
    "url": "https://miller.berkeley.edu/nominate-apply/miller-research-fellowship",
    "sources": [
     "https://miller.berkeley.edu/nominate-apply/miller-research-fellowship"
+   ]
+  },
+  "pappalardo-mit": {
+   "checked": "2026-12-27T11:59:48+00:00",
+   "status": "upcoming",
+   "call_opens": "2027-08",
+   "deadline": "2027-09-10",
+   "dates_estimated": true,
+   "summary": "The 2027–2030 competition is closed. Nominations opened in early August 2026 and were due 2026-09-11, applications were due 2026-10-09, finalists were interviewed on 10–11 December 2026 and offers went out on 14–18 December 2026. The next competition (2028–2031) has not been announced. Based on past cycles, nominations should open in early August 2027, with nominations due around Friday 2027-09-10 and application materials due around early October 2027 (about 2027-10-08). Interviews would be in December 2027 and the fellowship would start on 2028-09-01. You cannot apply yourself. A faculty member or senior researcher, normally your PhD supervisor, must nominate you. You then upload a CV, a publication list, a research proposal of up to 2 pages and exactly 3 reference letters through AcademicJobsOnline. Carlos appears eligible for the 2028 cycle. His expected PhD date (March 2027) is well before the 1 September 2028 cutoff. No limit on years since PhD or nationality/mobility rule is stated, and he is not currently at MIT. However, the US is only an exceptional destination for him. This is a very prestigious, highly competitive fellowship with free choice of research topic and strong condensed-matter theory at MIT, but it is not specific to Majorana or hybrid-device physics. It fits only if he wants a broad, top-tier independent fellowship in the US.",
+   "eligibility": "Young physicists of exceptional ability at the start of their careers. The doctorate in physics, astronomy or a related field must be completed, or expected, by the fellowship start date (1 September of the start year). No maximum number of years since the PhD and no nationality or mobility rule is stated. You must be nominated by a faculty member or senior researcher and cannot nominate yourself. Current MIT graduate students and postdocs, and anyone who already holds an offer for an MIT faculty-funded postdoc, are considered only in highly exceptional circumstances.",
+   "duration": "3 years (1 September to 31 August; other appointment dates are not available)",
+   "funding": "A competitive annual stipend with cost-of-living increases in years 2 and 3 (amount not stated), plus $15,000 per academic year in untaxed, discretionary research funds. Fellows can also join an MIT-sponsored health insurance plan.",
+   "url": "https://physics.mit.edu/research/pappalardo-fellowships-in-physics/competition/",
+   "sources": [
+    "https://physics.mit.edu/research/pappalardo-fellowships-in-physics/",
+    "https://physics.mit.edu/research/pappalardo-fellowships-in-physics/competition/",
+    "https://mailman.jlab.org/pipermail/cuga/2023-August/003006.html"
    ]
   }
  },
@@ -4537,6 +4563,62 @@
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2026-12-27T11:54:38+00:00",
+   "ai_enabled": true,
+   "raw_items": 228,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 1,
+     "notes": "I found no funded postdoc opening in Anton Akhmerov's group. The group's 'Work with us' page (https://quantumtinkerer.tudelft.nl/join/) says: \"We do not have open positions at the moment.\" It also asks fellowship applicants to get in touch early with a CV and a short research statement. Contacts: A…"
+    },
+    {
+     "task": "pi:Annica Black-Schaffer",
+     "found": 1,
+     "notes": "Annica Black-Schaffer's group in Uppsala has no postdoc job open right now. The only opportunity worth reporting is an MSCA fellowship you would apply for with her as host.\n\n**Current state of the group's openings**\n- **Group website:** the vacancies page lists no open positions. It does say the gr…"
+    },
+    {
+     "task": "pi:Michele Burrello",
+     "found": 1,
+     "notes": "No open or announced postdoc positions were found for Michele Burrello's group. Sources checked: a web search for his name plus postdoc, the NBI Jobs pages (the URLs tried returned 404), employment.ku.dk/faculty and /all-vacancies, and an extended search for NBI theory postdocs. LinkedIn, X/Twitter…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "pappalardo-mit",
+     "status": "upcoming",
+     "deadline": "2027-09-10"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 42,
+    "output_tokens": 10838,
+    "cache_read_tokens": 163977,
+    "cache_write_tokens": 41105,
+    "web_searches": 12,
+    "web_fetches": 0,
+    "cost_usd": 0.7271,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 34
   }
  ]
 }

@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-26T11:53:50+00:00",
+ "generated_at": "2026-12-27T11:59:48+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -496,7 +496,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -789,7 +789,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -866,7 +866,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -931,7 +931,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -996,7 +996,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1061,7 +1061,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1221,7 +1221,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1234,6 +1234,7 @@ window.POSTDOC_DATA = {
    "location": "Lund, Sweden",
    "pi": "Martin Leijnse",
    "matched_pis": [
+    "Annica Black-Schaffer",
     "Anton Akhmerov",
     "Bernard van Heck",
     "Karsten Flensberg",
@@ -1247,7 +1248,8 @@ window.POSTDOC_DATA = {
     "Karsten Flensberg": "★ PI of this offer",
     "Bernard van Heck": "★ PI of this offer",
     "Michael Wimmer": "★ PI of this offer",
-    "Piet Brouwer": "★ PI of this offer"
+    "Piet Brouwer": "★ PI of this offer",
+    "Annica Black-Schaffer": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1272,6 +1274,7 @@ window.POSTDOC_DATA = {
    "status": "upcoming",
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
    "sources": [
+    "Web search (pi: Annica Black-Schaffer)",
     "Web search (pi: Anton Akhmerov)",
     "Web search (pi: Bernard van Heck)",
     "Web search (pi: Karsten Flensberg)",
@@ -1281,7 +1284,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-27",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1368,9 +1371,53 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
+  },
+  {
+   "id": "054ab9782f79",
+   "kind": "fellowship",
+   "title": "MSCA Postdoctoral Fellowship (European) hosted at Sapienza University of Rome – van Heck group (expected 2027 call)",
+   "institution": "Dipartimento di Fisica, Sapienza Università di Roma",
+   "country": "Italy",
+   "location": "Rome, Italy",
+   "pi": "Bernard van Heck",
+   "matched_pis": [
+    "Bernard van Heck"
+   ],
+   "pi_notes": {
+    "Bernard van Heck": "★ PI of this offer"
+   },
+   "topics": [
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Quantum transport in mesoscopic systems",
+    "Theory of quantum devices & qubits",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 85,
+   "relevance_reason": "This is a prestigious independent fellowship with a listed PI whose work is centred on Majoranas and hybrid devices, and you meet both the timing and the mobility rules.",
+   "summary": "Marie Skłodowska-Curie Postdoctoral Fellowship, an individual fellowship that you write together with a host supervisor, held at Sapienza in Bernard van Heck's theory group (Andreev spin qubits, Majorana zero modes, mesoscopic superconductivity). Sapienza supports applicants who use it as host with an infoday, a proposal-planning workshop and a grant-writing lab; in 2026 these ran in April–May. Sapienza's SapiExcellence scheme gives extra funding to proposals that receive a Seal of Excellence. The 2027 call has not been published yet. Based on past cycles, it would open around spring 2027 with a deadline around September 2027 (not confirmed). Contact van Heck directly to agree on hosting.",
+   "eligibility": "You must hold a PhD by the call deadline and be no more than 8 years past it. Mobility rule: you cannot have lived or worked in Italy for more than 12 months in the 36 months before the deadline. Carlos (Spanish, resident in Spain, PhD expected March 2027) meets both.",
+   "duration": "12-24 months (European Postdoctoral Fellowship)",
+   "salary": null,
+   "start_date": null,
+   "call_opens": "2027-04",
+   "deadline": "2027-09",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "upcoming",
+   "url": "https://www.uniroma1.it/en/node/24642",
+   "sources": [
+    "Web search (pi: Bernard van Heck)",
+    "Web search (topic: Topological superconductivity & Majorana modes)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "notified_status": "unknown",
+   "notified_on": "2026-12-21"
   },
   {
    "id": "342c1f7f2c93",
@@ -1570,7 +1617,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1605,7 +1652,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1640,7 +1687,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1675,7 +1722,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1710,7 +1757,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1745,7 +1792,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1779,7 +1826,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1816,7 +1863,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1853,7 +1900,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1891,7 +1938,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -1937,50 +1984,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-12-17",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
-  },
-  {
-   "id": "054ab9782f79",
-   "kind": "fellowship",
-   "title": "MSCA Postdoctoral Fellowship (European) hosted at Sapienza University of Rome – van Heck group (expected 2027 call)",
-   "institution": "Dipartimento di Fisica, Sapienza Università di Roma",
-   "country": "Italy",
-   "location": "Rome, Italy",
-   "pi": "Bernard van Heck",
-   "matched_pis": [
-    "Bernard van Heck"
-   ],
-   "pi_notes": {
-    "Bernard van Heck": "★ PI of this offer"
-   },
-   "topics": [
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Quantum transport in mesoscopic systems",
-    "Theory of quantum devices & qubits",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 85,
-   "relevance_reason": "This is a prestigious independent fellowship with a listed PI whose work is centred on Majoranas and hybrid devices, and you meet both the timing and the mobility rules.",
-   "summary": "Marie Skłodowska-Curie Postdoctoral Fellowship, an individual fellowship that you write together with a host supervisor, held at Sapienza in Bernard van Heck's theory group (Andreev spin qubits, Majorana zero modes, mesoscopic superconductivity). Sapienza supports applicants who use it as host with an infoday, a proposal-planning workshop and a grant-writing lab; in 2026 these ran in April–May. Sapienza's SapiExcellence scheme gives extra funding to proposals that receive a Seal of Excellence. The 2027 call has not been published yet. Based on past cycles, it would open around spring 2027 with a deadline around September 2027 (not confirmed). Contact van Heck directly to agree on hosting.",
-   "eligibility": "You must hold a PhD by the call deadline and be no more than 8 years past it. Mobility rule: you cannot have lived or worked in Italy for more than 12 months in the 36 months before the deadline. Carlos (Spanish, resident in Spain, PhD expected March 2027) meets both.",
-   "duration": "12-24 months (European Postdoctoral Fellowship)",
-   "salary": null,
-   "start_date": null,
-   "call_opens": "2027-04",
-   "deadline": "2027-09",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "upcoming",
-   "url": "https://www.uniroma1.it/en/node/24642",
-   "sources": [
-    "Web search (pi: Bernard van Heck)",
-    "Web search (topic: Topological superconductivity & Majorana modes)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-26",
-   "notified_status": "unknown",
-   "notified_on": "2026-12-21"
   },
   {
    "id": "3cff846b0775",
@@ -2462,7 +2465,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -2479,24 +2482,25 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 30,
    "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-   "summary": "Recent physics PhDs; independent research with an MIT faculty mentor. Duration: 3 years. Funding: Independent salary plus research fund. Call: Annual call in autumn.",
-   "eligibility": "Recent physics PhDs; independent research with an MIT faculty mentor.",
-   "duration": "3 years",
-   "salary": "Independent salary plus research fund.",
+   "summary": "The 2027–2030 competition is closed. Nominations opened in early August 2026 and were due 2026-09-11, applications were due 2026-10-09, finalists were interviewed on 10–11 December 2026 and offers went out on 14–18 December 2026. The next competition (2028–2031) has not been announced. Based on past cycles, nominations should open in early August 2027, with nominations due around Friday 2027-09-10 and application materials due around early October 2027 (about 2027-10-08). Interviews would be in December 2027 and the fellowship would start on 2028-09-01. You cannot apply yourself. A faculty member or senior researcher, normally your PhD supervisor, must nominate you. You then upload a CV, a publication list, a research proposal of up to 2 pages and exactly 3 reference letters through AcademicJobsOnline. Carlos appears eligible for the 2028 cycle. His expected PhD date (March 2027) is well before the 1 September 2028 cutoff. No limit on years since PhD or nationality/mobility rule is stated, and he is not currently at MIT. However, the US is only an exceptional destination for him. This is a very prestigious, highly competitive fellowship with free choice of research topic and strong condensed-matter theory at MIT, but it is not specific to Majorana or hybrid-device physics. It fits only if he wants a broad, top-tier independent fellowship in the US.",
+   "eligibility": "Young physicists of exceptional ability at the start of their careers. The doctorate in physics, astronomy or a related field must be completed, or expected, by the fellowship start date (1 September of the start year). No maximum number of years since the PhD and no nationality or mobility rule is stated. You must be nominated by a faculty member or senior researcher and cannot nominate yourself. Current MIT graduate students and postdocs, and anyone who already holds an offer for an MIT faculty-funded postdoc, are considered only in highly exceptional circumstances.",
+   "duration": "3 years (1 September to 31 August; other appointment dates are not available)",
+   "salary": "A competitive annual stipend with cost-of-living increases in years 2 and 3 (amount not stated), plus $15,000 per academic year in untaxed, discretionary research funds. Fellows can also join an MIT-sponsored health insurance plan.",
    "start_date": null,
-   "call_opens": null,
-   "deadline": null,
+   "call_opens": "2027-08",
+   "deadline": "2027-09-10",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": null,
-   "status": "unknown",
-   "url": "https://physics.mit.edu/research/pappalardo-fellowships-in-physics/",
+   "dates_checked": "2026-12-27T11:59:48+00:00",
+   "status": "upcoming",
+   "url": "https://physics.mit.edu/research/pappalardo-fellowships-in-physics/competition/",
    "sources": [
-    "fellowship catalog"
+    "fellowship catalog",
+    "web check"
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "notified_status": null,
    "notified_on": null
   },
@@ -3280,7 +3284,7 @@ window.POSTDOC_DATA = {
    "country": "Netherlands",
    "website": "https://quantumtinkerer.tudelft.nl/",
    "priority": "high",
-   "last_searched": "2026-12-23T12:34:12+00:00"
+   "last_searched": "2026-12-27T11:57:28+00:00"
   },
   {
    "name": "Annica Black-Schaffer",
@@ -3288,7 +3292,7 @@ window.POSTDOC_DATA = {
    "country": "Sweden",
    "website": "https://materials-theory.physics.uu.se/black-schaffer/",
    "priority": "normal",
-   "last_searched": "2026-12-16T01:25:57+00:00"
+   "last_searched": "2026-12-27T11:58:14+00:00"
   },
   {
    "name": "Michele Burrello",
@@ -3296,7 +3300,7 @@ window.POSTDOC_DATA = {
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "normal",
-   "last_searched": "2026-12-16T16:09:22+00:00"
+   "last_searched": "2026-12-27T11:59:12+00:00"
   },
   {
    "name": "Titus Neupert",
@@ -6299,6 +6303,62 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2026-12-27T11:54:38+00:00",
+   "ai_enabled": true,
+   "raw_items": 228,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 1,
+     "notes": "I found no funded postdoc opening in Anton Akhmerov's group. The group's 'Work with us' page (https://quantumtinkerer.tudelft.nl/join/) says: \"We do not have open positions at the moment.\" It also asks fellowship applicants to get in touch early with a CV and a short research statement. Contacts: A…"
+    },
+    {
+     "task": "pi:Annica Black-Schaffer",
+     "found": 1,
+     "notes": "Annica Black-Schaffer's group in Uppsala has no postdoc job open right now. The only opportunity worth reporting is an MSCA fellowship you would apply for with her as host.\n\n**Current state of the group's openings**\n- **Group website:** the vacancies page lists no open positions. It does say the gr…"
+    },
+    {
+     "task": "pi:Michele Burrello",
+     "found": 1,
+     "notes": "No open or announced postdoc positions were found for Michele Burrello's group. Sources checked: a web search for his name plus postdoc, the NBI Jobs pages (the URLs tried returned 404), employment.ku.dk/faculty and /all-vacancies, and an extended search for NBI theory postdocs. LinkedIn, X/Twitter…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "pappalardo-mit",
+     "status": "upcoming",
+     "deadline": "2027-09-10"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 42,
+    "output_tokens": 10838,
+    "cache_read_tokens": 163977,
+    "cache_write_tokens": 41105,
+    "web_searches": 12,
+    "web_fetches": 0,
+    "cost_usd": 0.7271,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 34
   }
  ]
 };
