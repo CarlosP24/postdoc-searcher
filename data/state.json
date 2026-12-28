@@ -1169,18 +1169,23 @@
   "a4b041084dbe": "2026-12-27",
   "4e311a67ca8f": "2026-12-27",
   "974af7b04827": "2026-12-27",
-  "4a2a2c268377": "2026-12-27"
+  "4a2a2c268377": "2026-12-27",
+  "3f55a856b754": "2026-12-28",
+  "83556927f9b4": "2026-12-28",
+  "4349ab12a2c8": "2026-12-28",
+  "74a1079cc177": "2026-12-28",
+  "7f76ad6eec61": "2026-12-28"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-27T11:56:01+00:00",
+   "checked": "2026-12-28T14:34:45+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-27T11:56:02+00:00",
+   "checked": "2026-12-28T14:34:47+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1195,7 +1200,7 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-27T11:56:11+00:00",
+   "checked": "2026-12-28T14:34:55+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
@@ -1205,7 +1210,7 @@
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-27T11:56:33+00:00",
+   "checked": "2026-12-28T14:35:19+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1215,17 +1220,17 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-27T11:56:36+00:00",
+   "checked": "2026-12-28T14:35:22+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-27T11:56:03+00:00",
+   "checked": "2026-12-28T14:34:48+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-27T11:56:12+00:00",
+   "checked": "2026-12-28T14:34:56+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
@@ -1235,17 +1240,17 @@
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-27T11:56:14+00:00",
+   "checked": "2026-12-28T14:34:58+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
   "pi:Karsten Flensberg": "2026-12-25T12:28:20+00:00",
-  "pi:Piet Brouwer": "2026-12-24T12:41:24+00:00",
-  "pi:Bernard van Heck": "2026-12-24T12:42:34+00:00",
+  "pi:Piet Brouwer": "2026-12-28T14:36:11+00:00",
+  "pi:Bernard van Heck": "2026-12-28T14:36:58+00:00",
   "pi:Michael Wimmer": "2026-12-26T11:50:44+00:00",
   "pi:Anton Akhmerov": "2026-12-27T11:57:28+00:00",
-  "pi:Martin Leijnse": "2026-12-24T12:40:46+00:00",
+  "pi:Martin Leijnse": "2026-12-28T14:37:50+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-26T11:52:37+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-26T11:53:29+00:00",
   "topic:Quantum transport in mesoscopic systems": "2026-12-23T12:33:34+00:00",
@@ -1626,6 +1631,26 @@
     "https://physics.mit.edu/research/pappalardo-fellowships-in-physics/",
     "https://physics.mit.edu/research/pappalardo-fellowships-in-physics/competition/",
     "https://mailman.jlab.org/pipermail/cuga/2023-August/003006.html"
+   ]
+  },
+  "research-council-finland-postdoc": {
+   "checked": "2026-12-28T14:38:51+00:00",
+   "status": "closed",
+   "call_opens": "2027-10",
+   "deadline": "2027-11",
+   "dates_estimated": true,
+   "summary": "The Research Council of Finland no longer runs a separate \"Postdoctoral Researcher\" call. In 2022 it merged that scheme, the old Academy Research Fellow and the early-career Academy Project into one scheme, the Academy Research Fellowship (ARF), which opens once a year in autumn. RCF pages now treat the Postdoctoral Researcher scheme as a legacy scheme, for example in the 2026 Proof of Concept exclusion list. The latest ARF round (the \"2027\" call) was scheduled to open 2026-10-14 and close 2026-11-11 (marked TBC in the advance notice), so it is now closed. The RCF calls page lists the next ARF as \"in preparation, planned to open autumn 2027\", with no dates yet. Following past cycles, I estimate it opens in mid-October 2027 and closes in mid-November 2027. The candidate is NOT eligible for now: the ARF requires a first PhD completed 2–7 years before the start of the calendar year closest to the deadline. With a PhD expected in March 2027, he would first qualify around the autumn 2029 call (my estimate), so this is a mid-term option, not a current postdoc route.",
+   "eligibility": "Academy Research Fellowship (the successor scheme): first doctoral degree completed 2–7 years before the start of the calendar year closest to the call deadline. For the 2026 winter call this meant PhD dated 2019-01-01 to 2024-01-31. Exceptions are allowed for parental leave, service or illness. Applicants must not hold a permanent senior research post (career stage 3–4); a fixed-term tenure track is fine. The search turned up no nationality requirement and no rule requiring prior mobility into Finland. The fellow must keep a close connection with Finland, work mainly in Finland and be employed full-time by the host. Only one winter-call application per person (ARF or Academy Project). Candidate (PhD 2027-03) is currently ineligible: too early after the PhD.",
+   "duration": "4 years (e.g. 2026 call: 2026-09-01 to 2030-08-31)",
+   "funding": "Up to €700,000 over 4 years from the RCF, covering at most 70% of total costs; the host covers at least 30%. Can pay the fellow's salary, research team salaries, travel, collaboration, mobility and other research costs.",
+   "url": "https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/",
+   "sources": [
+    "https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/",
+    "https://www.aka.fi/en/about-the-rcf/whats-new/press-releases/2026/advance-information-on-rcf-call-schedules-for-autumn-2026/",
+    "https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/apply-now2/2026-academy-research-fellowships-all-research-fields/",
+    "https://www.aka.fi/en/about-the-rcf/whats-new/blog2/2022/three-funding-opportunities-combined-into-one/",
+    "https://converis.jyu.fi/converis/portal/detail/FundingProgram/4378041?lang=en_GB",
+    "https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/apply-now2/2026-rcf-proof-of-concept-funding/"
    ]
   }
  },
@@ -4619,6 +4644,65 @@
     "backend": "claude-code"
    },
    "open_total": 34
+  },
+  {
+   "date": "2026-12-28T14:33:20+00:00",
+   "ai_enabled": true,
+   "raw_items": 226,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Piet Brouwer",
+     "found": 0,
+     "notes": "I found no new open postdoc posts or fellowships in Piet Brouwer's group at FU Berlin as of 2026-12-28. I used 3 web searches and 2 page fetches.\n\n1. **Group's Open Positions page** (https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/opening/index.html): it lists one opening, a 75% part…"
+    },
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "I found no advertised postdoc position in Bernard van Heck's group (he has been an associate professor at Sapienza since 2025). Sources checked: his group website at roma1.infn.it, which failed to load because of an SSL certificate error; searches across Sapienza pages; and Sapienza's MSCA and SAPI…"
+    },
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "I found no open postdoc vacancy in Martin Leijnse's group. Lund's recruitment portal (lu.varbi.com) lists only unrelated physics posts as of 2026-12-28: an X-ray ferroelectrics postdoc (deadline 2027-01-31, experimental, not a fit), an X-ray battery imaging postdoc, and a PhD position on theory for…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "research-council-finland-postdoc",
+     "status": "closed",
+     "deadline": "2027-11"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 1,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "notified_via": [
+    "github"
+   ],
+   "ai": {
+    "requests": 4,
+    "input_tokens": 42,
+    "output_tokens": 10371,
+    "cache_read_tokens": 163494,
+    "cache_write_tokens": 44850,
+    "web_searches": 14,
+    "web_fetches": 0,
+    "cost_usd": 0.7855,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
   }
  ]
 }

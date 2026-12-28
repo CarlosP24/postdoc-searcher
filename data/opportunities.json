@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -492,7 +492,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -785,7 +785,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -862,7 +862,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -927,7 +927,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -992,7 +992,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1057,7 +1057,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1257,7 +1257,7 @@
   ],
   "relevance": 88,
   "relevance_reason": "This is a prestigious independent fellowship hosted by a listed PI whose group works on Majoranas, hybrid devices and quantum transport, Carlos's core topics, and he appears eligible.",
-  "summary": "This is an independent fellowship under Horizon Europe: the candidate writes a proposal together with a host supervisor (here Flensberg at the NBI condensed matter theory group). The 2027 call is scheduled to open on 7 April 2027 and close on 8 September 2027; the Commission still marks these dates as to be confirmed. European Fellowships last 12-24 months and pay EU allowances. This is the last PF call under the current EU funding framework (Horizon Europe). The proposal should be prepared with the host from spring 2027, and the KU Faculty of Science research support office usually helps applicants.",
+  "summary": "This is the EU Marie Skłodowska-Curie individual postdoctoral fellowship. You write the proposal together with a host supervisor, here Martin Leijnse, whose theory group works on Majorana bound states, poor man's Majorana / quantum-dot Kitaev chains, quantum transport and the superconducting proximity effect. It works closely with the NanoLund experimental groups. The 2027 call is expected to open on 2027-04-07 and close on 2027-09-08, but these dates are indicative until the official call text is published. The fellowship covers a living allowance, mobility allowance and research costs at EU rates. Contact the PI well before the deadline to agree a project.",
   "eligibility": "Must hold a PhD by the call deadline and have at most 8 years of research experience since the PhD. Must also meet the MSCA mobility rule, which requires an international move to the host country. Applicants of any nationality may apply.",
   "duration": "12-24 months (European Fellowship)",
   "salary": "MSCA living, mobility and family allowances under EU rules",
@@ -1280,7 +1280,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": "upcoming",
   "notified_on": "2026-12-03"
  },
@@ -1367,7 +1367,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1613,7 +1613,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1648,7 +1648,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1683,7 +1683,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1718,7 +1718,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1753,7 +1753,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1788,7 +1788,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1823,7 +1823,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1840,24 +1840,25 @@
   "topics": [],
   "relevance": 30,
   "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-  "summary": "Early-career postdocs (check years-since-PhD limits in the current call). Duration: 3 years. Funding: Salary plus research costs. Call: Main call ~September.",
-  "eligibility": "Early-career postdocs (check years-since-PhD limits in the current call).",
-  "duration": "3 years",
-  "salary": "Salary plus research costs.",
+  "summary": "The Research Council of Finland no longer runs a separate \"Postdoctoral Researcher\" call. In 2022 it merged that scheme, the old Academy Research Fellow and the early-career Academy Project into one scheme, the Academy Research Fellowship (ARF), which opens once a year in autumn. RCF pages now treat the Postdoctoral Researcher scheme as a legacy scheme, for example in the 2026 Proof of Concept exclusion list. The latest ARF round (the \"2027\" call) was scheduled to open 2026-10-14 and close 2026-11-11 (marked TBC in the advance notice), so it is now closed. The RCF calls page lists the next ARF as \"in preparation, planned to open autumn 2027\", with no dates yet. Following past cycles, I estimate it opens in mid-October 2027 and closes in mid-November 2027. The candidate is NOT eligible for now: the ARF requires a first PhD completed 2–7 years before the start of the calendar year closest to the deadline. With a PhD expected in March 2027, he would first qualify around the autumn 2029 call (my estimate), so this is a mid-term option, not a current postdoc route.",
+  "eligibility": "Academy Research Fellowship (the successor scheme): first doctoral degree completed 2–7 years before the start of the calendar year closest to the call deadline. For the 2026 winter call this meant PhD dated 2019-01-01 to 2024-01-31. Exceptions are allowed for parental leave, service or illness. Applicants must not hold a permanent senior research post (career stage 3–4); a fixed-term tenure track is fine. The search turned up no nationality requirement and no rule requiring prior mobility into Finland. The fellow must keep a close connection with Finland, work mainly in Finland and be employed full-time by the host. Only one winter-call application per person (ARF or Academy Project). Candidate (PhD 2027-03) is currently ineligible: too early after the PhD.",
+  "duration": "4 years (e.g. 2026 call: 2026-09-01 to 2030-08-31)",
+  "salary": "Up to €700,000 over 4 years from the RCF, covering at most 70% of total costs; the host covers at least 30%. Can pay the fellow's salary, research team salaries, travel, collaboration, mobility and other research costs.",
   "start_date": null,
-  "call_opens": "2027-08-01",
-  "deadline": "2027-09-30",
+  "call_opens": "2027-10",
+  "deadline": "2027-11",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": null,
+  "dates_checked": "2026-12-28T14:38:51+00:00",
   "status": "upcoming",
   "url": "https://www.aka.fi/en/research-funding/apply-for-funding/calls-for-applications/",
   "sources": [
-   "fellowship catalog"
+   "fellowship catalog",
+   "web check"
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1894,7 +1895,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1931,7 +1932,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -1969,7 +1970,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
@@ -2015,6 +2016,49 @@
   "last_seen": "2026-12-17",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
+ },
+ {
+  "id": "7af463402594",
+  "kind": "fellowship",
+  "title": "MSCA Postdoctoral Fellowship (European Fellowship) hosted at Sapienza – van Heck group, Dipartimento di Fisica",
+  "institution": "Sapienza Università di Roma, Dipartimento di Fisica",
+  "country": "Italy",
+  "location": "Rome",
+  "pi": "Bernard van Heck",
+  "matched_pis": [
+   "Bernard van Heck"
+  ],
+  "pi_notes": {
+   "Bernard van Heck": "★ PI of this offer"
+  },
+  "topics": [
+   "Topological superconductivity & Majorana modes",
+   "Hybrid semiconductor–superconductor nanostructures",
+   "Quantum transport in mesoscopic systems",
+   "Theory of quantum devices & qubits"
+  ],
+  "relevance": 85,
+  "relevance_reason": "Van Heck is on your list of PIs and works on Majoranas and Andreev qubits, a direct match to your research. You meet the mobility rule, and your expected March 2027 PhD should be in time for a September 2027 deadline, but the 2027 call dates are not published yet.",
+  "summary": "An MSCA Postdoctoral Fellowship (12–24 months) hosted at Sapienza, with Bernard van Heck as supervisor. The deadline on Sapienza's page (9 September, 17:00 Brussels time) was for the 2026 call and has passed; the next call (MSCA-PF-2027) is expected to open around spring 2027 with a deadline around September 2027, but no dates are published yet. To apply through Sapienza, email ricercainternazionale@uniroma1.it with a self-declaration of eligibility, a pre-acceptance letter signed by the supervisor and an academic CV. The Grant Office offers help with writing the proposal and pre-screening. Separately, Sapienza runs SAPIExcellence 'Seal' fellowships (EUR 50,000 per year; 12 were offered in 2026) for Seal of Excellence MSCA-PF proposals with a Sapienza supervisor, which acts as a fallback.",
+  "eligibility": "PhD holder with no more than 8 years of research experience since the PhD. Must not have lived or worked mainly in Italy for more than 12 months in the 3 years before the deadline. Must apply jointly with a Sapienza supervisor.",
+  "duration": "12-24 months (European Fellowship)",
+  "salary": null,
+  "start_date": null,
+  "call_opens": null,
+  "deadline": null,
+  "rolling": false,
+  "dates_estimated": false,
+  "dates_checked": null,
+  "status": "unknown",
+  "url": "https://www.uniroma1.it/en/node/538873",
+  "sources": [
+   "Web search (pi: Bernard van Heck)"
+  ],
+  "fellowship_id": null,
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "notified_status": "unknown",
+  "notified_on": "2026-12-28"
  },
  {
   "id": "3cff846b0775",
@@ -2496,7 +2540,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "notified_status": null,
   "notified_on": null
  },
