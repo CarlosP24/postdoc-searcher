@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-28T14:38:53+00:00",
+ "generated_at": "2026-12-29T13:50:31+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -496,7 +496,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -789,7 +789,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -866,7 +866,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -931,7 +931,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -996,7 +996,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1061,7 +1061,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1200,8 +1200,8 @@ window.POSTDOC_DATA = {
    "duration": "12-24 months (European Fellowship)",
    "salary": "EU living allowance plus mobility, research and family allowances (MSCA rates)",
    "start_date": null,
-   "call_opens": "2027-04",
-   "deadline": "2027-09",
+   "call_opens": "2027-04-07",
+   "deadline": "2027-09-08",
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": null,
@@ -1221,7 +1221,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1240,6 +1240,7 @@ window.POSTDOC_DATA = {
     "Karsten Flensberg",
     "Martin Leijnse",
     "Michael Wimmer",
+    "Pascal Simon",
     "Piet Brouwer"
    ],
    "pi_notes": {
@@ -1249,7 +1250,8 @@ window.POSTDOC_DATA = {
     "Bernard van Heck": "★ PI of this offer",
     "Michael Wimmer": "★ PI of this offer",
     "Piet Brouwer": "★ PI of this offer",
-    "Annica Black-Schaffer": "★ PI of this offer"
+    "Annica Black-Schaffer": "★ PI of this offer",
+    "Pascal Simon": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1280,11 +1282,12 @@ window.POSTDOC_DATA = {
     "Web search (pi: Karsten Flensberg)",
     "Web search (pi: Martin Leijnse)",
     "Web search (pi: Michael Wimmer)",
+    "Web search (pi: Pascal Simon)",
     "Web search (pi: Piet Brouwer)"
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1371,7 +1374,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1617,7 +1620,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1652,7 +1655,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1687,7 +1690,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1722,7 +1725,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1739,25 +1742,25 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 30,
    "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-   "summary": "The 2026 call (HORIZON-MSCA-2026-PF-01) opened on 9 April 2026 and closed on 9 September 2026, so it is now closed. The 2027 call (HORIZON-MSCA-2027-PF-01) is expected to open on 7 April 2027 and close on 8 September 2027 at 17:00 CEST; these dates are listed as provisional, so check them on the official EU funding portal. It is said to be the last call before the EU's next budget period. In a Global Fellowship you spend 12–24 months at a host outside Europe and its associated countries (for example the US or Canada), then a mandatory 12-month return phase at the European organisation that employs you for the whole fellowship. Carlos appears eligible for the 2027 call. He is Spanish, so he meets the nationality rule. His PhD is expected in March 2027, before the September 2027 deadline; a thesis defended unconditionally by the deadline counts even if the degree hasn't been formally awarded. He has never lived in the US or Canada, so he meets the rule on recent residence in the outgoing country. Because Carlos only wants to leave Europe for outstanding matches, this suits him only if he finds a top US or Canadian theory host in Majorana or hybrid-device physics, with a European return host such as one of his listed PIs. A Spanish return host is also allowed.",
-   "eligibility": "Open only to nationals or long-term residents (at least 5 consecutive years) of an EU member state or a country associated with Horizon Europe. You must hold a PhD by the call deadline; a thesis defended successfully and unconditionally counts even before the formal award. You can have at most 8 years of full-time research experience after the PhD; career breaks, non-research work and, for returning Europeans, research done outside Europe do not count toward this limit. Mobility rule for Global Fellowships: in the 36 months before the deadline you must not have lived or had your main activity in the outgoing-host country for more than 12 months. You apply jointly with a European organisation (academic or not) that employs you for the whole fellowship. From 2026, applicants whose previous-year proposal scored below 80% face restrictions on resubmitting.",
-   "duration": "24–36 months in total: a 12–24 month outgoing phase outside Europe, then a mandatory 12-month return phase in the EU or an associated country. Secondments of up to half the outgoing phase are possible, but none during the return phase. An optional extra placement of up to 6 months at a non-academic organisation can be added at the end.",
-   "salary": "Per month: a living allowance of about €6,350 (adjusted by a country coefficient), a mobility allowance of €710 and, where applicable, a family allowance of €660. These figures come from European Commission and national-agency slides for the 2026–27 calls; I couldn't confirm them in the official work programme. Long-term leave and special-needs allowances may also apply. The grant also covers research, training and networking costs, plus management and indirect costs. Proposals scoring at least 85% that are not funded receive a Seal of Excellence. The 2027 Global Fellowships budget is about €58.3M.",
+   "summary": "The call is closed now. The 2026 round (HORIZON-MSCA-2026-PF-01) opened on 9 Apr 2026 and closed on 9 Sep 2026, with results expected in Feb 2027. The next round is HORIZON-MSCA-2027-PF-01. Third-party trackers say it opens on 7 Apr 2027 and closes on 8 Sep 2027 at 17:00 Brussels time. These dates are not yet confirmed by the EC, but they fit the usual April–September cycle. Carlos looks eligible: as a Spanish national he can apply for a Global Fellowship, and his PhD is expected in March 2027, before the 2027 deadline. A defended thesis counts even if the degree is not formally awarded yet. He would also easily meet the mobility rule for a non-European outgoing host. One caveat: the 12–24-month outgoing phase must be in a non-associated third country. Under his destination rule, that realistically means only the USA or Canada, and only with an outstanding host. The mandatory 12-month return phase could be with a European PI such as Flensberg, Brouwer or Wimmer. If he would rather stay in Europe, a European Fellowship within the same call may suit him better.",
+   "eligibility": "Applicants must hold a PhD by the call deadline. A successfully defended thesis that has not yet been formally awarded also counts. They can have at most 8 years of full-time-equivalent research experience after the PhD; career breaks and time outside research are not counted. Global Fellowships are open only to nationals or long-term residents of EU Member States or Horizon Europe Associated Countries. Mobility rule: the applicant must not have lived or carried out their main activity in the country of the outgoing-phase host for more than 12 months in the 36 months before the deadline. From 2026, applications that scored below 80% the previous year face resubmission restrictions.",
+   "duration": "2–3 years in total: an outgoing phase of 12–24 months at a host in a non-associated third country (e.g. USA or Canada), then a mandatory 12-month return phase at a host in an EU Member State or Associated Country. Short secondments are possible, but not during the return phase. An optional non-academic placement of up to 6 months is possible at the end.",
+   "salary": "EU unit costs: living allowance (adjusted by a country correction coefficient), mobility allowance, family/long-term leave/special needs allowances where applicable, research, training and networking costs, and management and indirect costs. Third-party sources cite €6,350/month living allowance, €710/month mobility allowance and €660/month family allowance under the 2026–2027 Work Programme. These amounts are not confirmed on the official pages I fetched; check the 2026–2027 Work Programme.",
    "start_date": null,
    "call_opens": "2027-04-07",
    "deadline": "2027-09-08",
    "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": "2026-11-14T12:23:58+00:00",
+   "dates_estimated": true,
+   "dates_checked": "2026-12-29T13:50:31+00:00",
    "status": "upcoming",
-   "url": "https://www.euacc.ai/calls/HORIZON-MSCA-2027-PF-01-01",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
    "sources": [
     "fellowship catalog",
     "web check"
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1792,7 +1795,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1827,7 +1830,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1862,7 +1865,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1899,7 +1902,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1936,7 +1939,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -1974,7 +1977,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -2020,6 +2023,49 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-12-17",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
+  },
+  {
+   "id": "7af463402594",
+   "kind": "fellowship",
+   "title": "MSCA Postdoctoral Fellowship (European Fellowship) hosted at Sapienza – van Heck group, Dipartimento di Fisica",
+   "institution": "Sapienza Università di Roma, Dipartimento di Fisica",
+   "country": "Italy",
+   "location": "Rome",
+   "pi": "Bernard van Heck",
+   "matched_pis": [
+    "Bernard van Heck"
+   ],
+   "pi_notes": {
+    "Bernard van Heck": "★ PI of this offer"
+   },
+   "topics": [
+    "Topological superconductivity & Majorana modes",
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Quantum transport in mesoscopic systems",
+    "Theory of quantum devices & qubits"
+   ],
+   "relevance": 85,
+   "relevance_reason": "Van Heck is on your list of PIs and works on Majoranas and Andreev qubits, a direct match to your research. You meet the mobility rule, and your expected March 2027 PhD should be in time for a September 2027 deadline, but the 2027 call dates are not published yet.",
+   "summary": "An MSCA Postdoctoral Fellowship (12–24 months) hosted at Sapienza, with Bernard van Heck as supervisor. The deadline on Sapienza's page (9 September, 17:00 Brussels time) was for the 2026 call and has passed; the next call (MSCA-PF-2027) is expected to open around spring 2027 with a deadline around September 2027, but no dates are published yet. To apply through Sapienza, email ricercainternazionale@uniroma1.it with a self-declaration of eligibility, a pre-acceptance letter signed by the supervisor and an academic CV. The Grant Office offers help with writing the proposal and pre-screening. Separately, Sapienza runs SAPIExcellence 'Seal' fellowships (EUR 50,000 per year; 12 were offered in 2026) for Seal of Excellence MSCA-PF proposals with a Sapienza supervisor, which acts as a fallback.",
+   "eligibility": "PhD holder with no more than 8 years of research experience since the PhD. Must not have lived or worked mainly in Italy for more than 12 months in the 3 years before the deadline. Must apply jointly with a Sapienza supervisor.",
+   "duration": "12-24 months (European Fellowship)",
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "unknown",
+   "url": "https://www.uniroma1.it/en/node/538873",
+   "sources": [
+    "Web search (pi: Bernard van Heck)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "notified_status": "unknown",
+   "notified_on": "2026-12-28"
   },
   {
    "id": "3cff846b0775",
@@ -2501,7 +2547,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-29",
    "notified_status": null,
    "notified_on": null
   },
@@ -3228,49 +3274,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
-  },
-  {
-   "id": "7af463402594",
-   "kind": "fellowship",
-   "title": "MSCA Postdoctoral Fellowship (European Fellowship) hosted at Sapienza – van Heck group, Dipartimento di Fisica",
-   "institution": "Sapienza Università di Roma, Dipartimento di Fisica",
-   "country": "Italy",
-   "location": "Rome",
-   "pi": "Bernard van Heck",
-   "matched_pis": [
-    "Bernard van Heck"
-   ],
-   "pi_notes": {
-    "Bernard van Heck": "★ PI of this offer"
-   },
-   "topics": [
-    "Topological superconductivity & Majorana modes",
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Quantum transport in mesoscopic systems",
-    "Theory of quantum devices & qubits"
-   ],
-   "relevance": 85,
-   "relevance_reason": "Van Heck is on your list of PIs and works on Majoranas and Andreev qubits, a direct match to your research. You meet the mobility rule, and your expected March 2027 PhD should be in time for a September 2027 deadline, but the 2027 call dates are not published yet.",
-   "summary": "An MSCA Postdoctoral Fellowship (12–24 months) hosted at Sapienza, with Bernard van Heck as supervisor. The deadline on Sapienza's page (9 September, 17:00 Brussels time) was for the 2026 call and has passed; the next call (MSCA-PF-2027) is expected to open around spring 2027 with a deadline around September 2027, but no dates are published yet. To apply through Sapienza, email ricercainternazionale@uniroma1.it with a self-declaration of eligibility, a pre-acceptance letter signed by the supervisor and an academic CV. The Grant Office offers help with writing the proposal and pre-screening. Separately, Sapienza runs SAPIExcellence 'Seal' fellowships (EUR 50,000 per year; 12 were offered in 2026) for Seal of Excellence MSCA-PF proposals with a Sapienza supervisor, which acts as a fallback.",
-   "eligibility": "PhD holder with no more than 8 years of research experience since the PhD. Must not have lived or worked mainly in Italy for more than 12 months in the 3 years before the deadline. Must apply jointly with a Sapienza supervisor.",
-   "duration": "12-24 months (European Fellowship)",
-   "salary": null,
-   "start_date": null,
-   "call_opens": null,
-   "deadline": null,
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "unknown",
-   "url": "https://www.uniroma1.it/en/node/538873",
-   "sources": [
-    "Web search (pi: Bernard van Heck)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "notified_status": "unknown",
-   "notified_on": "2026-12-28"
   }
  ],
  "pis": [
@@ -3280,7 +3283,7 @@ window.POSTDOC_DATA = {
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "high",
-   "last_searched": "2026-12-25T12:28:20+00:00"
+   "last_searched": "2026-12-29T13:45:49+00:00"
   },
   {
    "name": "Fabian Hassler",
@@ -3352,7 +3355,7 @@ window.POSTDOC_DATA = {
    "country": "Switzerland",
    "website": "https://www.physik.uzh.ch/en/groups/neupert.html",
    "priority": "normal",
-   "last_searched": "2026-12-17T11:51:52+00:00"
+   "last_searched": "2026-12-29T13:48:20+00:00"
   },
   {
    "name": "Pascal Simon",
@@ -3360,7 +3363,7 @@ window.POSTDOC_DATA = {
    "country": "France",
    "website": "https://www.universite-paris-saclay.fr/en/pascal-simon",
    "priority": "normal",
-   "last_searched": "2026-12-18T11:32:00+00:00"
+   "last_searched": "2026-12-29T13:49:34+00:00"
   },
   {
    "name": "Martin Leijnse",
@@ -6458,6 +6461,62 @@ window.POSTDOC_DATA = {
     "web_searches": 14,
     "web_fetches": 0,
     "cost_usd": 0.7855,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
+  },
+  {
+   "date": "2026-12-29T13:42:29+00:00",
+   "ai_enabled": true,
+   "raw_items": 218,
+   "candidates": 4,
+   "triaged": 4,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "I found no open postdoc in Karsten Flensberg's group right now. I used 5 searches and 4 page fetches.\n\n**What I checked:**\n- **Theory postdocs at NBI:** The only theory postings that mention Flensberg are old and closed:\n  - an ERC Synergy–funded theory postdoc on hybrid systems at the Center for Q…"
+    },
+    {
+     "task": "pi:Titus Neupert",
+     "found": 0,
+     "notes": "I found no new postdoc openings in Titus Neupert's group beyond the one you already know about: \"PostDoc-Neupert-20260923.pdf\". I couldn't check its deadline or any other details, because every attempt to load physik.uzh.ch and research.uzh.ch (the group page, the department jobs page and the PDF i…"
+    },
+    {
+     "task": "pi:Pascal Simon",
+     "found": 1,
+     "notes": "I found no open or upcoming funded postdoc in Pascal Simon's group (LPS Orsay) as of 2026-12-29. This is based on 5 searches; neither page fetch worked.\n\n1. **Group ad:** The last theory postdoc ad under Pascal Simon and Andrej Mesaros was in 2023, on unconventional/topological superconductivity an…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "msca-pf-gf",
+     "status": "upcoming",
+     "deadline": "2027-09-08"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 54,
+    "output_tokens": 10678,
+    "cache_read_tokens": 234870,
+    "cache_write_tokens": 55005,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.9002,
     "refusals": 0,
     "backend": "claude-code"
    },

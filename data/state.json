@@ -1174,18 +1174,37 @@
   "83556927f9b4": "2026-12-28",
   "4349ab12a2c8": "2026-12-28",
   "74a1079cc177": "2026-12-28",
-  "7f76ad6eec61": "2026-12-28"
+  "7f76ad6eec61": "2026-12-28",
+  "a9a86d8680a2": "2026-12-29",
+  "43b845b7baee": "2026-12-29",
+  "f71a8e30664a": "2026-12-29",
+  "f6ec61e8be6f": "2026-12-29",
+  "e28a5bf1db33": "2026-12-29",
+  "ef0361fcb61e": "2026-12-29",
+  "cf0672e8cc90": "2026-12-29",
+  "0f11dbb06ad3": "2026-12-29",
+  "f5bfce8be64b": "2026-12-29",
+  "d47d95ec8ea5": "2026-12-29",
+  "a7e7ad6ea9f0": "2026-12-29",
+  "34675001af52": "2026-12-29",
+  "77541e4d14f9": "2026-12-29",
+  "db2049059938": "2026-12-29",
+  "b6a5ebbc9cda": "2026-12-29",
+  "459ae04427c3": "2026-12-29",
+  "c855f4f79f8b": "2026-12-29",
+  "7d23b0c9c68a": "2026-12-29",
+  "6218a8410a69": "2026-12-29"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-28T14:34:45+00:00",
+   "checked": "2026-12-29T13:43:56+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-28T14:34:47+00:00",
+   "checked": "2026-12-29T13:43:57+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1200,7 +1219,7 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-28T14:34:55+00:00",
+   "checked": "2026-12-29T13:44:05+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
@@ -1210,7 +1229,7 @@
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-28T14:35:19+00:00",
+   "checked": "2026-12-29T13:44:28+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1220,17 +1239,17 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-28T14:35:22+00:00",
+   "checked": "2026-12-29T13:44:30+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-28T14:34:48+00:00",
+   "checked": "2026-12-29T13:43:58+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-28T14:34:56+00:00",
+   "checked": "2026-12-29T13:44:06+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
@@ -1240,12 +1259,12 @@
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-28T14:34:58+00:00",
+   "checked": "2026-12-29T13:44:08+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
-  "pi:Karsten Flensberg": "2026-12-25T12:28:20+00:00",
+  "pi:Karsten Flensberg": "2026-12-29T13:45:49+00:00",
   "pi:Piet Brouwer": "2026-12-28T14:36:11+00:00",
   "pi:Bernard van Heck": "2026-12-28T14:36:58+00:00",
   "pi:Michael Wimmer": "2026-12-26T11:50:44+00:00",
@@ -1261,8 +1280,8 @@
   "pi:Felix von Oppen": "2026-12-25T12:27:20+00:00",
   "pi:Annica Black-Schaffer": "2026-12-27T11:58:14+00:00",
   "pi:Michele Burrello": "2026-12-27T11:59:12+00:00",
-  "pi:Titus Neupert": "2026-12-17T11:51:52+00:00",
-  "pi:Pascal Simon": "2026-12-18T11:32:00+00:00",
+  "pi:Titus Neupert": "2026-12-29T13:48:20+00:00",
+  "pi:Pascal Simon": "2026-12-29T13:49:34+00:00",
   "pi:Bruno Amorim": "2026-12-19T10:57:35+00:00",
   "pi:Jelena Klinovaja": "2026-12-20T10:59:43+00:00"
  },
@@ -1454,25 +1473,22 @@
    ]
   },
   "msca-pf-gf": {
-   "checked": "2026-11-14T12:23:58+00:00",
+   "checked": "2026-12-29T13:50:31+00:00",
    "status": "upcoming",
    "call_opens": "2027-04-07",
    "deadline": "2027-09-08",
-   "dates_estimated": false,
-   "summary": "The 2026 call (HORIZON-MSCA-2026-PF-01) opened on 9 April 2026 and closed on 9 September 2026, so it is now closed. The 2027 call (HORIZON-MSCA-2027-PF-01) is expected to open on 7 April 2027 and close on 8 September 2027 at 17:00 CEST; these dates are listed as provisional, so check them on the official EU funding portal. It is said to be the last call before the EU's next budget period. In a Global Fellowship you spend 12–24 months at a host outside Europe and its associated countries (for example the US or Canada), then a mandatory 12-month return phase at the European organisation that employs you for the whole fellowship. Carlos appears eligible for the 2027 call. He is Spanish, so he meets the nationality rule. His PhD is expected in March 2027, before the September 2027 deadline; a thesis defended unconditionally by the deadline counts even if the degree hasn't been formally awarded. He has never lived in the US or Canada, so he meets the rule on recent residence in the outgoing country. Because Carlos only wants to leave Europe for outstanding matches, this suits him only if he finds a top US or Canadian theory host in Majorana or hybrid-device physics, with a European return host such as one of his listed PIs. A Spanish return host is also allowed.",
-   "eligibility": "Open only to nationals or long-term residents (at least 5 consecutive years) of an EU member state or a country associated with Horizon Europe. You must hold a PhD by the call deadline; a thesis defended successfully and unconditionally counts even before the formal award. You can have at most 8 years of full-time research experience after the PhD; career breaks, non-research work and, for returning Europeans, research done outside Europe do not count toward this limit. Mobility rule for Global Fellowships: in the 36 months before the deadline you must not have lived or had your main activity in the outgoing-host country for more than 12 months. You apply jointly with a European organisation (academic or not) that employs you for the whole fellowship. From 2026, applicants whose previous-year proposal scored below 80% face restrictions on resubmitting.",
-   "duration": "24–36 months in total: a 12–24 month outgoing phase outside Europe, then a mandatory 12-month return phase in the EU or an associated country. Secondments of up to half the outgoing phase are possible, but none during the return phase. An optional extra placement of up to 6 months at a non-academic organisation can be added at the end.",
-   "funding": "Per month: a living allowance of about €6,350 (adjusted by a country coefficient), a mobility allowance of €710 and, where applicable, a family allowance of €660. These figures come from European Commission and national-agency slides for the 2026–27 calls; I couldn't confirm them in the official work programme. Long-term leave and special-needs allowances may also apply. The grant also covers research, training and networking costs, plus management and indirect costs. Proposals scoring at least 85% that are not funded receive a Seal of Excellence. The 2027 Global Fellowships budget is about €58.3M.",
-   "url": "https://www.euacc.ai/calls/HORIZON-MSCA-2027-PF-01-01",
+   "dates_estimated": true,
+   "summary": "The call is closed now. The 2026 round (HORIZON-MSCA-2026-PF-01) opened on 9 Apr 2026 and closed on 9 Sep 2026, with results expected in Feb 2027. The next round is HORIZON-MSCA-2027-PF-01. Third-party trackers say it opens on 7 Apr 2027 and closes on 8 Sep 2027 at 17:00 Brussels time. These dates are not yet confirmed by the EC, but they fit the usual April–September cycle. Carlos looks eligible: as a Spanish national he can apply for a Global Fellowship, and his PhD is expected in March 2027, before the 2027 deadline. A defended thesis counts even if the degree is not formally awarded yet. He would also easily meet the mobility rule for a non-European outgoing host. One caveat: the 12–24-month outgoing phase must be in a non-associated third country. Under his destination rule, that realistically means only the USA or Canada, and only with an outstanding host. The mandatory 12-month return phase could be with a European PI such as Flensberg, Brouwer or Wimmer. If he would rather stay in Europe, a European Fellowship within the same call may suit him better.",
+   "eligibility": "Applicants must hold a PhD by the call deadline. A successfully defended thesis that has not yet been formally awarded also counts. They can have at most 8 years of full-time-equivalent research experience after the PhD; career breaks and time outside research are not counted. Global Fellowships are open only to nationals or long-term residents of EU Member States or Horizon Europe Associated Countries. Mobility rule: the applicant must not have lived or carried out their main activity in the country of the outgoing-phase host for more than 12 months in the 36 months before the deadline. From 2026, applications that scored below 80% the previous year face resubmission restrictions.",
+   "duration": "2–3 years in total: an outgoing phase of 12–24 months at a host in a non-associated third country (e.g. USA or Canada), then a mandatory 12-month return phase at a host in an EU Member State or Associated Country. Short secondments are possible, but not during the return phase. An optional non-academic placement of up to 6 months is possible at the end.",
+   "funding": "EU unit costs: living allowance (adjusted by a country correction coefficient), mobility allowance, family/long-term leave/special needs allowances where applicable, research, training and networking costs, and management and indirect costs. Third-party sources cite €6,350/month living allowance, €710/month mobility allowance and €660/month family allowance under the 2026–2027 Work Programme. These amounts are not confirmed on the official pages I fetched; check the 2026–2027 Work Programme.",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
    "sources": [
     "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
+    "https://marie-sklodowska-curie-actions.ec.europa.eu/calls/msca-postdoctoral-fellowships-2026",
     "https://www.euacc.ai/calls/HORIZON-MSCA-2027-PF-01-01",
-    "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-postdoctoral-fellowships_en",
-    "https://www.imperial.ac.uk/research-and-innovation/research-office/funder-information/european-commission/horizon-europe/marie-sklodowska-curie-actions-postdoctoral-fellowships/",
-    "https://www.ffg.at/en/europa/heu/msca/calls/PF_2027",
-    "https://www.horizon-europe.gouv.fr/msca-postdoctoral-fellowships-2027-42993",
-    "https://www.ffg.at/sites/default/files/2026-10/MSCA_PF_2026_27_Update_Call_27.pdf",
-    "https://nawa.gov.pl/images/MSCA/MSCA-Aktualnosci/MSCA-PF_PL_24_April_2026.pdf"
+    "https://marie-sklodowska-curie-actions.ec.europa.eu/whats-new/news/msca-opens-eur399-million-call-for-postdoctoral-fellowships",
+    "https://nextapply.co.uk/msca-postdoctoral-fellowships-2027"
    ]
   },
   "juan-de-la-cierva": {
@@ -4699,6 +4715,62 @@
     "web_searches": 14,
     "web_fetches": 0,
     "cost_usd": 0.7855,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
+  },
+  {
+   "date": "2026-12-29T13:42:29+00:00",
+   "ai_enabled": true,
+   "raw_items": 218,
+   "candidates": 4,
+   "triaged": 4,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "I found no open postdoc in Karsten Flensberg's group right now. I used 5 searches and 4 page fetches.\n\n**What I checked:**\n- **Theory postdocs at NBI:** The only theory postings that mention Flensberg are old and closed:\n  - an ERC Synergy–funded theory postdoc on hybrid systems at the Center for Q…"
+    },
+    {
+     "task": "pi:Titus Neupert",
+     "found": 0,
+     "notes": "I found no new postdoc openings in Titus Neupert's group beyond the one you already know about: \"PostDoc-Neupert-20260923.pdf\". I couldn't check its deadline or any other details, because every attempt to load physik.uzh.ch and research.uzh.ch (the group page, the department jobs page and the PDF i…"
+    },
+    {
+     "task": "pi:Pascal Simon",
+     "found": 1,
+     "notes": "I found no open or upcoming funded postdoc in Pascal Simon's group (LPS Orsay) as of 2026-12-29. This is based on 5 searches; neither page fetch worked.\n\n1. **Group ad:** The last theory postdoc ad under Pascal Simon and Andrej Mesaros was in 2023, on unconventional/topological superconductivity an…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "msca-pf-gf",
+     "status": "upcoming",
+     "deadline": "2027-09-08"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 54,
+    "output_tokens": 10678,
+    "cache_read_tokens": 234870,
+    "cache_write_tokens": 55005,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.9002,
     "refusals": 0,
     "backend": "claude-code"
    },
