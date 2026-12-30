@@ -1193,18 +1193,26 @@
   "459ae04427c3": "2026-12-29",
   "c855f4f79f8b": "2026-12-29",
   "7d23b0c9c68a": "2026-12-29",
-  "6218a8410a69": "2026-12-29"
+  "6218a8410a69": "2026-12-29",
+  "2e0ae0be515c": "2026-12-30",
+  "6f286477c290": "2026-12-30",
+  "1d2cf42e957d": "2026-12-30",
+  "971f114049b0": "2026-12-30",
+  "150e2139bdc5": "2026-12-30",
+  "c45b5b6e90ac": "2026-12-30",
+  "879e954095ae": "2026-12-30",
+  "a34f53b48c89": "2026-12-30"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-29T13:43:56+00:00",
+   "checked": "2026-12-30T12:58:42+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-29T13:43:57+00:00",
+   "checked": "2026-12-30T12:58:44+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1219,7 +1227,7 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-29T13:44:05+00:00",
+   "checked": "2026-12-30T12:58:51+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
@@ -1229,7 +1237,7 @@
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-29T13:44:28+00:00",
+   "checked": "2026-12-30T12:59:14+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1239,17 +1247,17 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-29T13:44:30+00:00",
+   "checked": "2026-12-30T12:59:16+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-29T13:43:58+00:00",
+   "checked": "2026-12-30T12:58:44+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-29T13:44:06+00:00",
+   "checked": "2026-12-30T12:58:52+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
@@ -1259,7 +1267,7 @@
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-29T13:44:08+00:00",
+   "checked": "2026-12-30T12:58:54+00:00",
    "pi": "Michele Burrello"
   }
  },
@@ -1267,13 +1275,13 @@
   "pi:Karsten Flensberg": "2026-12-29T13:45:49+00:00",
   "pi:Piet Brouwer": "2026-12-28T14:36:11+00:00",
   "pi:Bernard van Heck": "2026-12-28T14:36:58+00:00",
-  "pi:Michael Wimmer": "2026-12-26T11:50:44+00:00",
+  "pi:Michael Wimmer": "2026-12-30T13:00:26+00:00",
   "pi:Anton Akhmerov": "2026-12-27T11:57:28+00:00",
   "pi:Martin Leijnse": "2026-12-28T14:37:50+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-26T11:52:37+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-26T11:53:29+00:00",
-  "topic:Quantum transport in mesoscopic systems": "2026-12-23T12:33:34+00:00",
-  "topic:Non-Hermitian physics & open quantum systems": "2026-12-22T12:54:27+00:00",
+  "topic:Quantum transport in mesoscopic systems": "2026-12-30T13:02:25+00:00",
+  "topic:Non-Hermitian physics & open quantum systems": "2026-12-30T13:01:21+00:00",
   "topic:Theory of quantum devices & qubits": "2026-12-25T12:26:23+00:00",
   "topic:Theoretical & computational condensed matter (broad)": "2026-12-21T13:18:11+00:00",
   "pi:Fabian Hassler": "2026-12-23T12:32:05+00:00",
@@ -1287,23 +1295,23 @@
  },
  "fellowships": {
   "msca-pf-ef": {
-   "checked": "2026-12-16T01:26:57+00:00",
+   "checked": "2026-12-30T13:03:22+00:00",
    "status": "upcoming",
    "call_opens": "2027-04-07",
    "deadline": "2027-09-08",
-   "dates_estimated": true,
-   "summary": "No call is open right now. The 2026 call (HORIZON-MSCA-2026-PF-01) opened on 9 April 2026 and closed on 9 September 2026. Its results are due around February 2027. The next call is HORIZON-MSCA-2027-PF-01-01, listed as forthcoming. Third-party listings give a planned opening of 7 April 2027 and a deadline of 8 September 2027 at 17:00 Brussels time, but these are not yet confirmed on the EC Funding & Tenders Portal. They do match the usual April–September pattern, and results would come around February 2028. Carlos appears eligible for the 2027 call. His PhD is expected in March 2027, before the September 2027 deadline, and a successful defence counts even before the formal award. He would be at 0 years past the PhD, well under the 8-year cap. Because he has lived in Spain only, every preferred host country except Spain passes the mobility rule (no more than 12 months of residence or main activity in the host country in the 36 months before the deadline). The 2025 research visit to Copenhagen should be checked against this rule if Denmark is the host, but a short visit is very unlikely to reach 12 months. The European Fellowship must be held in an EU Member State or a Horizon Europe Associated Country. Under the 2026–27 rules, the UK and Switzerland should qualify as associated countries. Hosts such as Flensberg or Burrello (Copenhagen), the FU Berlin groups, TU Delft, Basel, Uppsala and Lund are all possible. He should agree a host PI by spring 2027. If a previous proposal scored below 80%, new resubmission restrictions apply from 2026.",
-   "eligibility": "Applicants must hold a PhD by the call deadline; a successfully defended thesis counts even without the formal award. They may have at most 8 years of full-time research experience after the PhD. Career breaks, time outside research and, for EU nationals or long-term residents returning to Europe, research years in third countries are not counted. Any nationality may apply. Mobility rule for European Fellowships: no more than 12 months of residence or main activity in the host's country during the 36 months before the deadline. From 2026, resubmission restrictions apply to proposals that previously scored below 80%.",
-   "duration": "European Fellowships last 12–24 months at a host in an EU Member State or Horizon Europe Associated Country. Short secondments are allowed, plus an optional non-academic placement of up to 6 months at the end.",
-   "funding": "Under the 2026–27 Work Programme, the fellow receives a living allowance of €6,350 per month multiplied by the host country's correction coefficient (the 2024–25 calls used €5,990). On top of that come a mobility allowance of €710 per month and a family allowance of €660 per month where applicable. Long-term leave and special-needs allowances are optional. The host institution receives unit contributions for research, training and networking costs (about €1,000 per person-month) and for management and indirect costs (about €650 per person-month).",
+   "dates_estimated": false,
+   "summary": "The 2026 call (HORIZON-MSCA-2026-PF-01) opened on 9 April 2026 and closed on 9 September 2026, with results expected around February 2027. The next call, HORIZON-MSCA-2027-PF-01 under the 2026–2027 Work Programme, is planned to open on 7 April 2027 and close on 8 September 2027. These are the published planned dates; confirm them on the Funding & Tenders Portal. Carlos appears eligible for the 2027 call if he defends his PhD (expected March 2027) before the 8 September 2027 deadline. A successfully defended thesis counts even if the degree has not been formally awarded. He would have far less than the 8-year post-PhD cap. Because he has lived in Spain throughout, the mobility rule (no more than 12 months of residence or main activity in the host country in the 36 months before the deadline) excludes only Spanish hosts. Denmark (the Flensberg or Burrello groups), Germany, the Netherlands, Sweden, France, Italy, Switzerland and the UK all work, provided his 2025 Copenhagen visit was under 12 months. The supervisor at the host writes the proposal together with him, so he should agree on a host PI by spring 2027. From 2026 on, resubmissions of proposals that scored below 80% the previous year are restricted.",
+   "eligibility": "Must hold a PhD by the call deadline; a successfully defended thesis counts even if the degree is not yet formally awarded. At most 8 years of research experience after the PhD. Career breaks and time outside research do not count, and neither does research time in third countries for EU nationals or long-term residents returning to Europe. Any nationality. Mobility rule for European Fellowships: the researcher must not have resided or carried out their main activity in the host (beneficiary) country for more than 12 months in the 36 months before the deadline. From 2026, proposals that scored below 80% the previous year face resubmission restrictions.",
+   "duration": "12–24 months (European Fellowships). Optional secondments are possible for up to half the duration, plus an optional placement of up to 6 months at a non-academic organisation in the EU or an associated country.",
+   "funding": "The researcher receives a monthly living allowance (country-corrected) and a mobility allowance, plus family, long-term leave and special-needs allowances where they apply. The host receives funding for research, training and networking costs, plus management and indirect costs. The 2027 amounts were not stated on the pages consulted. Indicative call budget: about €460M per an FFG listing, about €330M per the French national contact point page.",
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
    "sources": [
     "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
-    "https://callwindowgrants.com/call/horizon-msca-2027-pf-01-01/",
-    "https://grantsby.eu/grants/marie-sk-odowska-curie-actions-msca-msca-postdoctoral-fellowships-2027",
-    "https://horizoneuropencpportal.eu/ssh-opportunities/msca-postdoctoral-fellowships-2027",
-    "https://www.emdesk.com/horizon-2020-horizon-europe-basics-guide/msca-postdoctoral-fellowships-2026-handbook-call",
-    "https://www.uni-kassel.de/uni/en/research/research-and-graduate-support/research-support/finding-funding/marie-sklodowska-curie-postdoctoral-fellowships-msca-pf/good-to-know"
+    "https://marie-sklodowska-curie-actions.ec.europa.eu/calls/msca-postdoctoral-fellowships-2026",
+    "https://www.horizon-europe.gouv.fr/msca-postdoctoral-fellowships-2027-42993",
+    "https://www.ffg.at/sites/default/files/2026-10/MSCA_PF_2026_27_Update_Call_27.pdf",
+    "https://www.euacc.ai/calls/HORIZON-MSCA-2027-PF-01-01",
+    "https://euraxess.ec.europa.eu/worldwide/lac/news/2026-msca-postdoctoral-fellowships-call-open-what-it-means-lac-researchers-and"
    ]
   },
   "humboldt-rf": {
@@ -4771,6 +4779,65 @@
     "web_searches": 16,
     "web_fetches": 0,
     "cost_usd": 0.9002,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
+  },
+  {
+   "date": "2026-12-30T12:57:19+00:00",
+   "ai_enabled": true,
+   "raw_items": 188,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Michael Wimmer",
+     "found": 1,
+     "notes": "I used 5 searches and 4 fetches. I found no open postdoc vacancy in Michael Wimmer's group. The Quantum Tinkerer open-positions page (https://quantumtinkerer.tudelft.nl/open_positions, which Wimmer co-leads with Akhmerov) says the group currently has no open positions but may look for funding for n…"
+    },
+    {
+     "task": "topic:Non-Hermitian physics & open quantum systems",
+     "found": 1,
+     "notes": "I found one new opportunity: a fellowship co-application with Annica Black-Schaffer's group at Uppsala. Your own postdoc-searcher already flagged it on 2026-12-04 (GitHub issue #13), so you may have seen it.\n\n**Checked and left out:**\n- **Expired:** Jyväskylä condensed-matter theory postdoc, OIST M…"
+    },
+    {
+     "task": "topic:Quantum transport in mesoscopic systems",
+     "found": 1,
+     "notes": "I used the full budget of 5 searches and 4 fetches. Most results were closed, experimental or outside Europe. Closed: Jyväskylä mesoscopic Keldysh theory postdoc (deadline 2026-11-01), MPI Halle chiral quantum materials (2026-08-03), Black-Schaffer unconventional superconductivity theory (2026-11-2…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "msca-pf-ef",
+     "status": "upcoming",
+     "deadline": "2027-09-08"
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 1,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "notified_via": [
+    "github"
+   ],
+   "ai": {
+    "requests": 4,
+    "input_tokens": 56,
+    "output_tokens": 12513,
+    "cache_read_tokens": 274027,
+    "cache_write_tokens": 51731,
+    "web_searches": 18,
+    "web_fetches": 0,
+    "cost_usd": 0.9456,
     "refusals": 0,
     "backend": "claude-code"
    },
