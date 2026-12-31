@@ -1201,18 +1201,33 @@
   "150e2139bdc5": "2026-12-30",
   "c45b5b6e90ac": "2026-12-30",
   "879e954095ae": "2026-12-30",
-  "a34f53b48c89": "2026-12-30"
+  "a34f53b48c89": "2026-12-30",
+  "c3cef33749ec": "2026-12-31",
+  "4addd4dbc206": "2026-12-31",
+  "5b596f4655c5": "2026-12-31",
+  "faf7a6a18b11": "2026-12-31",
+  "c17d5ca3b4b5": "2026-12-31",
+  "3ebf680ca6c7": "2026-12-31",
+  "9abbbe0e51f6": "2026-12-31",
+  "0c3904f1d62e": "2026-12-31",
+  "7ec9283333b4": "2026-12-31",
+  "449e563ceaea": "2026-12-31",
+  "ac1e1b2e7021": "2026-12-31",
+  "98cc35c6e665": "2026-12-31",
+  "4255a2f6f237": "2026-12-31",
+  "d5a82b158fe5": "2026-12-31",
+  "2b7625cc2c73": "2026-12-31"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-30T12:58:42+00:00",
+   "checked": "2026-12-31T13:17:42+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-30T12:58:44+00:00",
+   "checked": "2026-12-31T13:17:43+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1227,7 +1242,7 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-30T12:58:51+00:00",
+   "checked": "2026-12-31T13:17:50+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
@@ -1237,7 +1252,7 @@
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-30T12:59:14+00:00",
+   "checked": "2026-12-31T13:18:12+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1247,17 +1262,17 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-30T12:59:16+00:00",
+   "checked": "2026-12-31T13:18:14+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-30T12:58:44+00:00",
+   "checked": "2026-12-31T13:17:43+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-30T12:58:52+00:00",
+   "checked": "2026-12-31T13:17:51+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
@@ -1267,7 +1282,7 @@
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-30T12:58:54+00:00",
+   "checked": "2026-12-31T13:17:52+00:00",
    "pi": "Michele Burrello"
   }
  },
@@ -1276,7 +1291,7 @@
   "pi:Piet Brouwer": "2026-12-28T14:36:11+00:00",
   "pi:Bernard van Heck": "2026-12-28T14:36:58+00:00",
   "pi:Michael Wimmer": "2026-12-30T13:00:26+00:00",
-  "pi:Anton Akhmerov": "2026-12-27T11:57:28+00:00",
+  "pi:Anton Akhmerov": "2026-12-31T13:19:17+00:00",
   "pi:Martin Leijnse": "2026-12-28T14:37:50+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-26T11:52:37+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-26T11:53:29+00:00",
@@ -1290,8 +1305,8 @@
   "pi:Michele Burrello": "2026-12-27T11:59:12+00:00",
   "pi:Titus Neupert": "2026-12-29T13:48:20+00:00",
   "pi:Pascal Simon": "2026-12-29T13:49:34+00:00",
-  "pi:Bruno Amorim": "2026-12-19T10:57:35+00:00",
-  "pi:Jelena Klinovaja": "2026-12-20T10:59:43+00:00"
+  "pi:Bruno Amorim": "2026-12-31T13:19:55+00:00",
+  "pi:Jelena Klinovaja": "2026-12-31T13:21:05+00:00"
  },
  "fellowships": {
   "msca-pf-ef": {
@@ -1407,22 +1422,21 @@
    ]
   },
   "snsf-ambizione": {
-   "checked": "2026-12-16T16:11:48+00:00",
+   "checked": "2026-12-31T13:21:39+00:00",
    "status": "closed",
-   "call_opens": null,
-   "deadline": null,
-   "dates_estimated": true,
-   "summary": "The SNSF Ambizione call is closed. The 2026 call opened on 2026-08-03 and closed on 2026-11-03 at 17:00 CET. SNSF has said this was the final Ambizione call: there will be no call in 2027, and a new postdoctoral scheme will launch in 2028. SNSF has not yet named that scheme or given its dates or rules, so call_opens and deadline are null. For the 2026 call, decisions come in May–August 2027 and projects start between 2027-09-01 and 2028-09-01.\n\nCarlos does not appear eligible, and the scheme no longer exists in any case. Applicants had to submit within 4 years of their PhD defence and needed at least 12 months of postdoctoral research by the deadline. His PhD is expected in 2027-03. He also lacks the Swiss link that was newly required: Swiss nationality, a Swiss degree, or at least 12 months of research in Switzerland after the PhD. He should watch for the 2028 successor scheme. Its Swiss-link rule may apply, so he would probably need to work in Switzerland first.",
-   "eligibility": "These are the rules for the 2026 call, the last one. You need a PhD (or completed medical studies). You must apply no later than 4 years after your PhD defence (9 years after the medical exam for clinicians with at least 3 years of clinical work). You need at least 12 months of research after the PhD by the deadline, with no exceptions. You also need a Swiss link, meaning one of: Swiss nationality, a Swiss master's or doctorate (or equivalent), or at least 12 months of research or clinical work at a Swiss institution between the PhD and the deadline. Non-professorial academic staff can apply. Anyone who applies to Ambizione 2026 cannot apply to SNSF Starting Grants 2027.",
-   "duration": "Up to 4 years (minimum 0.8 FTE, so part-time is possible)",
-   "funding": "A full Ambizione grant covers your own salary plus project funds. A project-only grant covers project funds without salary.",
+   "call_opens": "2026-08-03",
+   "deadline": "2026-11-03",
+   "dates_estimated": false,
+   "summary": "Ambizione's 2026 call was its last. It opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET, so it is closed now. There will be no Ambizione call in 2027. Results come out in 2027: phase 1 in early April, MINT interviews on 17–18 June, final results in mid-July, and projects start between 1 September 2027 and 1 September 2028. The SNSF will replace Ambizione and Postdoc.Mobility with a single new postdoc scheme that launches in early 2028. Its name and exact dates are not announced yet. Instead of fixed year limits after the PhD, it will take researchers at the R2 (postdoc) level who are ready to lead their own projects, and grantees must be employed by a Swiss host institution. Carlos could not have applied to this last call. He has no PhD yet (expected March 2027), so he lacks the required 12 months of research after the PhD. He also has none of the new links with Switzerland: Swiss nationality, a Swiss degree, or 12 months of research in Switzerland. He should watch the new 2028 scheme, for example with a host such as Jelena Klinovaja (Basel) or Titus Neupert (Zurich). Check whether it keeps the link-with-Switzerland rule, which he does not currently meet.",
+   "eligibility": "Final 2026 call: you had to apply no later than 4 years after the PhD defence and have at least 12 months of research after the PhD by the deadline, with no exceptions. A new rule required a link with Switzerland: Swiss nationality, or a Swiss higher-education degree (master's or doctorate), or at least 12 months of research at a Swiss institution between the PhD and the deadline. A mobility statement was required and counted in the evaluation. The successor scheme (from early 2028) will use R2-career-stage criteria instead of fixed year limits, and grantees must be employed by a Swiss host for the whole grant.",
+   "duration": "Up to 4 years",
+   "funding": "Covers the grantee's own salary plus project funds. A separate \"Ambizione project grant\" covers project funds only. The page gives no amounts. Part-time work of at least 0.8 FTE is possible for family-care reasons.",
    "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
    "sources": [
     "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
-    "https://www.snf.ch/en/3P7pzbPX0iyOtYDo/news/call-for-projects-ambizione",
-    "https://www.unibe.ch/forschung/dienstleistungen/external/ambizione/index_ger.html",
-    "https://www.unifr.ch/research/en/funding/snsf/ambizione/",
-    "https://newsletter.usi.ch/published/Research_2026.08.04_SNSFAmbizione.html"
+    "https://www.snf.ch/en/jcm85VTr3a7XDkK0/news/",
+    "https://newsletter.usi.ch/published/Research_2026.08.04_SNSFAmbizione.html",
+    "https://www.unige.ch/recherche/en/grants-office/individual-projects/ambizione"
    ]
   },
   "branco-weiss": {
@@ -4838,6 +4852,62 @@
     "web_searches": 18,
     "web_fetches": 0,
     "cost_usd": 0.9456,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
+  },
+  {
+   "date": "2026-12-31T13:16:19+00:00",
+   "ai_enabled": true,
+   "raw_items": 188,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 1,
+     "notes": "I found no open postdoc position in Anton Akhmerov's group. The group's page (https://quantumtinkerer.tudelft.nl/join/) says \"We do not have open positions at the moment\" for both PhD and postdoc posts. It adds that people applying for their own fellowship should get in touch with a CV and a short…"
+    },
+    {
+     "task": "pi:Bruno Amorim",
+     "found": 1,
+     "notes": "I found no open or upcoming postdoc in Bruno Amorim's group. I used 3 searches and 2 page fetches.\n\n- **Group website:** Neither the home page nor the projects page (amorimbruno.weebly.com) mentions any openings. The projects listed are older FCT-funded grants on excitons, single-photon emitters ma…"
+    },
+    {
+     "task": "pi:Jelena Klinovaja",
+     "found": 1,
+     "notes": "I found one new opportunity: the NCCR SPIN Postdoctoral Fellowship, an independent three-year fellowship in Basel. Jelena Klinovaja and Daniel Loss co-direct the programme and are the contacts.\n\n**The deadline is today, 2026-12-31 (23:59).** To apply you need a cover letter, CV, a research statemen…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "snsf-ambizione",
+     "status": "closed",
+     "deadline": "2026-11-03"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 34,
+    "output_tokens": 8827,
+    "cache_read_tokens": 125465,
+    "cache_write_tokens": 40769,
+    "web_searches": 11,
+    "web_fetches": 0,
+    "cost_usd": 0.6664,
     "refusals": 0,
     "backend": "claude-code"
    },

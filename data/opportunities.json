@@ -60,7 +60,7 @@
   ],
   "fellowship_id": "branco-weiss",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": "open",
   "notified_on": "2026-11-10"
  },
@@ -456,7 +456,7 @@
   ],
   "fellowship_id": "dfg-walter-benjamin",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": "rolling",
   "notified_on": "2026-11-05"
  },
@@ -559,7 +559,7 @@
    "Jelena Klinovaja"
   ],
   "pi_notes": {
-   "Jelena Klinovaja": "found while searching this PI's institution"
+   "Jelena Klinovaja": "★ PI of this offer"
   },
   "topics": [
    "Hybrid semiconductor–superconductor nanostructures",
@@ -569,7 +569,7 @@
   ],
   "relevance": 85,
   "relevance_reason": "This is a prestigious independent fellowship led by your listed PI's centre, with topological systems in scope, though the centre prefers spin-qubit projects and the dates in the posting contradict each other.",
-  "summary": "This is a three-year independent postdoctoral fellowship in condensed matter theory within the Swiss NCCR SPIN. Fellows have full freedom to choose their research direction. Topics include quantum information processing (spin qubits preferred, but other qubit platforms are welcome), topological systems and quantum materials. Apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to two pages, a publication list and two reference letters. The listed deadline is 2026-12-31, and applications are evaluated until the positions are filled. The ad still says 'start in 2024', so confirm the start date with the contacts.",
+  "summary": "Independent three-year postdoctoral fellowship at the University of Basel within NCCR SPIN, co-directed by Jelena Klinovaja and Daniel Loss. The fellow sets their own research direction in quantum computing and simulation (preferably spin-based), complex quantum systems, topological systems or quantum materials, working with NCCR SPIN groups. You apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to 2 pages, a publication list and two reference letters. The listing was last updated 2026-11-20 and its deadline is 2026-12-31 at 23:59. It also says applications are assessed until the positions are filled, which suggests it may be re-advertised.",
   "eligibility": "Recent PhD in theoretical physics or a related area. Selection is based on early-career excellence and on the quality of a proposed project in NCCR SPIN target areas (spin qubits preferred; complex quantum systems, topological systems and quantum materials also count).",
   "duration": "3 years",
   "salary": null,
@@ -591,7 +591,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-31",
   "notified_status": "rolling",
   "notified_on": "2026-11-10"
  },
@@ -788,7 +788,7 @@
   ],
   "fellowship_id": "fwf-esprit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -865,7 +865,7 @@
   ],
   "fellowship_id": "humboldt-rf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": "rolling",
   "notified_on": "2026-11-15"
  },
@@ -930,7 +930,7 @@
   ],
   "fellowship_id": "martin-escudero-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -995,7 +995,7 @@
   ],
   "fellowship_id": "msca-pf-ef",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1060,7 +1060,7 @@
   ],
   "fellowship_id": "ramon-areces-abroad",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1166,6 +1166,7 @@
   "pi": "Karsten Flensberg",
   "matched_pis": [
    "Bernard van Heck",
+   "Bruno Amorim",
    "Felix von Oppen",
    "Karsten Flensberg",
    "Martin Leijnse",
@@ -1182,7 +1183,8 @@
    "Felix von Oppen": "★ PI of this offer",
    "Michael Wimmer": "★ PI of this offer",
    "Michele Burrello": "★ PI of this offer",
-   "Titus Neupert": "★ PI of this offer"
+   "Titus Neupert": "★ PI of this offer",
+   "Bruno Amorim": "★ PI of this offer"
   },
   "topics": [
    "Hybrid semiconductor–superconductor nanostructures",
@@ -1208,6 +1210,7 @@
   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
   "sources": [
    "Web search (pi: Bernard van Heck)",
+   "Web search (pi: Bruno Amorim)",
    "Web search (pi: Felix von Oppen)",
    "Web search (pi: Karsten Flensberg)",
    "Web search (pi: Martin Leijnse)",
@@ -1220,7 +1223,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-31",
   "notified_status": "upcoming",
   "notified_on": "2026-11-05"
  },
@@ -1286,7 +1289,7 @@
   ],
   "fellowship_id": null,
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": "upcoming",
   "notified_on": "2026-12-03"
  },
@@ -1373,7 +1376,7 @@
   ],
   "fellowship_id": "nwo-veni",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": "unknown",
   "notified_on": "2026-11-05"
  },
@@ -1619,7 +1622,7 @@
   ],
   "fellowship_id": "banting",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1654,7 +1657,7 @@
   ],
   "fellowship_id": "fwo-junior-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1689,7 +1692,7 @@
   ],
   "fellowship_id": "leverhulme-ecf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1724,7 +1727,7 @@
   ],
   "fellowship_id": "miller-berkeley",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1759,7 +1762,7 @@
   ],
   "fellowship_id": "msca-pf-gf",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1794,7 +1797,7 @@
   ],
   "fellowship_id": "newton-international",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1829,7 +1832,7 @@
   ],
   "fellowship_id": "pappalardo-mit",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1864,7 +1867,7 @@
   ],
   "fellowship_id": "research-council-finland-postdoc",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1901,7 +1904,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-incoming",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1938,7 +1941,7 @@
   ],
   "fellowship_id": "la-caixa-junior-leader-retaining",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -1958,16 +1961,16 @@
   "topics": [],
   "relevance": 20,
   "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-  "summary": "The SNSF Ambizione call is closed. The 2026 call opened on 2026-08-03 and closed on 2026-11-03 at 17:00 CET. SNSF has said this was the final Ambizione call: there will be no call in 2027, and a new postdoctoral scheme will launch in 2028. SNSF has not yet named that scheme or given its dates or rules, so call_opens and deadline are null. For the 2026 call, decisions come in May–August 2027 and projects start between 2027-09-01 and 2028-09-01.\n\nCarlos does not appear eligible, and the scheme no longer exists in any case. Applicants had to submit within 4 years of their PhD defence and needed at least 12 months of postdoctoral research by the deadline. His PhD is expected in 2027-03. He also lacks the Swiss link that was newly required: Swiss nationality, a Swiss degree, or at least 12 months of research in Switzerland after the PhD. He should watch for the 2028 successor scheme. Its Swiss-link rule may apply, so he would probably need to work in Switzerland first.",
-  "eligibility": "These are the rules for the 2026 call, the last one. You need a PhD (or completed medical studies). You must apply no later than 4 years after your PhD defence (9 years after the medical exam for clinicians with at least 3 years of clinical work). You need at least 12 months of research after the PhD by the deadline, with no exceptions. You also need a Swiss link, meaning one of: Swiss nationality, a Swiss master's or doctorate (or equivalent), or at least 12 months of research or clinical work at a Swiss institution between the PhD and the deadline. Non-professorial academic staff can apply. Anyone who applies to Ambizione 2026 cannot apply to SNSF Starting Grants 2027.",
-  "duration": "Up to 4 years (minimum 0.8 FTE, so part-time is possible)",
-  "salary": "A full Ambizione grant covers your own salary plus project funds. A project-only grant covers project funds without salary.",
+  "summary": "Ambizione's 2026 call was its last. It opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET, so it is closed now. There will be no Ambizione call in 2027. Results come out in 2027: phase 1 in early April, MINT interviews on 17–18 June, final results in mid-July, and projects start between 1 September 2027 and 1 September 2028. The SNSF will replace Ambizione and Postdoc.Mobility with a single new postdoc scheme that launches in early 2028. Its name and exact dates are not announced yet. Instead of fixed year limits after the PhD, it will take researchers at the R2 (postdoc) level who are ready to lead their own projects, and grantees must be employed by a Swiss host institution. Carlos could not have applied to this last call. He has no PhD yet (expected March 2027), so he lacks the required 12 months of research after the PhD. He also has none of the new links with Switzerland: Swiss nationality, a Swiss degree, or 12 months of research in Switzerland. He should watch the new 2028 scheme, for example with a host such as Jelena Klinovaja (Basel) or Titus Neupert (Zurich). Check whether it keeps the link-with-Switzerland rule, which he does not currently meet.",
+  "eligibility": "Final 2026 call: you had to apply no later than 4 years after the PhD defence and have at least 12 months of research after the PhD by the deadline, with no exceptions. A new rule required a link with Switzerland: Swiss nationality, or a Swiss higher-education degree (master's or doctorate), or at least 12 months of research at a Swiss institution between the PhD and the deadline. A mobility statement was required and counted in the evaluation. The successor scheme (from early 2028) will use R2-career-stage criteria instead of fixed year limits, and grantees must be employed by a Swiss host for the whole grant.",
+  "duration": "Up to 4 years",
+  "salary": "Covers the grantee's own salary plus project funds. A separate \"Ambizione project grant\" covers project funds only. The page gives no amounts. Part-time work of at least 0.8 FTE is possible for family-care reasons.",
   "start_date": null,
   "call_opens": "2027-09-01",
   "deadline": "2027-11-30",
   "rolling": false,
   "dates_estimated": true,
-  "dates_checked": "2026-12-16T16:11:48+00:00",
+  "dates_checked": "2026-12-31T13:21:39+00:00",
   "status": "upcoming",
   "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
   "sources": [
@@ -1976,7 +1979,7 @@
   ],
   "fellowship_id": "snsf-ambizione",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },
@@ -2546,7 +2549,7 @@
   ],
   "fellowship_id": "juan-de-la-cierva",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "notified_status": null,
   "notified_on": null
  },

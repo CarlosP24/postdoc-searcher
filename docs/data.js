@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-30T13:03:23+00:00",
+ "generated_at": "2026-12-31T13:21:39+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -187,42 +187,6 @@ window.POSTDOC_DATA = {
    "fellowship_id": null,
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
-   "id": "b9cbd95ee71f",
-   "kind": "position",
-   "title": "Postdoctoral Researcher, Theoretical Physics (Condensed Matter Theory)",
-   "institution": "KTH Royal Institute of Technology, AlbaNova University Center",
-   "country": "Sweden",
-   "location": "Stockholm",
-   "pi": "Egor Babaev",
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 58,
-   "relevance_reason": "This is a superconductivity theory group in one of your preferred countries. It is adjacent to your field, but its focus is not on hybrid nanowires or mesoscopic transport.",
-   "summary": "Egor Babaev's group expects to have postdoctoral openings in condensed matter theory. The group mainly works on the theory of superconductivity. The listing does not state duration, salary or start date. Apply through AcademicJobsOnline with a cover letter, CV, publication list and three reference letters by 2026-12-29.",
-   "eligibility": "Background in condensed matter theory (applicants from ultracold atoms or mathematical physics are also considered)",
-   "duration": null,
-   "salary": null,
-   "start_date": null,
-   "call_opens": null,
-   "deadline": "2026-12-29",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "closed",
-   "url": "https://academicjobsonline.org/ajo/jobs/33504",
-   "sources": [
-    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
    "notified_status": null,
    "notified_on": null
   },
@@ -496,7 +460,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -545,6 +509,49 @@ window.POSTDOC_DATA = {
    "notified_on": "2026-11-10"
   },
   {
+   "id": "36b0d6235848",
+   "kind": "fellowship",
+   "title": "Fellowship co-application to join the Black-Schaffer group (e.g. MSCA Postdoctoral Fellowship) – Quantum Matter Theory, Uppsala University",
+   "institution": "Department of Physics and Astronomy, Uppsala University",
+   "country": "Sweden",
+   "location": "Uppsala",
+   "pi": "Annica Black-Schaffer",
+   "matched_pis": [
+    "Annica Black-Schaffer"
+   ],
+   "pi_notes": {
+    "Annica Black-Schaffer": "★ PI of this offer"
+   },
+   "topics": [
+    "Non-Hermitian physics & open quantum systems",
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 85,
+   "relevance_reason": "Annica Black-Schaffer is one of your listed PIs, and her group works on both topological superconductivity and non-Hermitian physics. It is only a fellowship co-application route, with no funded post.",
+   "summary": "The group's vacancies page says there are no open positions right now. It also says the group will discuss other routes for outstanding candidates, including co-applications for fellowships to join the group. Research covers unconventional and topological superconductivity, non-Hermitian effects on electronic ordering, quantum geometry and flat bands, and nanoscale inhomogeneity. To start, email annica.black-schaffer@physics.uu.se. A typical route is the MSCA Postdoctoral Fellowship: the 2027 call has not been announced, but in past years it opened in spring with a deadline in September.",
+   "eligibility": "Outstanding candidates. Contact the PI to arrange a joint fellowship application. The usual MSCA PF rules apply: a PhD by the call deadline, up to 8 years of experience after the PhD, and no more than 12 months' residence in Sweden in the 36 months before the deadline. The candidate meets these.",
+   "duration": null,
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": null,
+   "rolling": true,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "rolling",
+   "url": "https://materials-theory.physics.uu.se/black-schaffer/index.php/home/vacancies/",
+   "sources": [
+    "Web search (pi: Annica Black-Schaffer)",
+    "Web search (topic: Non-Hermitian physics & open quantum systems)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-30",
+   "notified_status": "rolling",
+   "notified_on": "2026-12-04"
+  },
+  {
    "id": "84077a795644",
    "kind": "fellowship",
    "title": "NCCR SPIN Postdoctoral Fellowship",
@@ -556,7 +563,7 @@ window.POSTDOC_DATA = {
     "Jelena Klinovaja"
    ],
    "pi_notes": {
-    "Jelena Klinovaja": "found while searching this PI's institution"
+    "Jelena Klinovaja": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -566,7 +573,7 @@ window.POSTDOC_DATA = {
    ],
    "relevance": 85,
    "relevance_reason": "This is a prestigious independent fellowship led by your listed PI's centre, with topological systems in scope, though the centre prefers spin-qubit projects and the dates in the posting contradict each other.",
-   "summary": "This is a three-year independent postdoctoral fellowship in condensed matter theory within the Swiss NCCR SPIN. Fellows have full freedom to choose their research direction. Topics include quantum information processing (spin qubits preferred, but other qubit platforms are welcome), topological systems and quantum materials. Apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to two pages, a publication list and two reference letters. The listed deadline is 2026-12-31, and applications are evaluated until the positions are filled. The ad still says 'start in 2024', so confirm the start date with the contacts.",
+   "summary": "Independent three-year postdoctoral fellowship at the University of Basel within NCCR SPIN, co-directed by Jelena Klinovaja and Daniel Loss. The fellow sets their own research direction in quantum computing and simulation (preferably spin-based), complex quantum systems, topological systems or quantum materials, working with NCCR SPIN groups. You apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to 2 pages, a publication list and two reference letters. The listing was last updated 2026-11-20 and its deadline is 2026-12-31 at 23:59. It also says applications are assessed until the positions are filled, which suggests it may be re-advertised.",
    "eligibility": "Recent PhD in theoretical physics or a related area. Selection is based on early-career excellence and on the quality of a proposed project in NCCR SPIN target areas (spin qubits preferred; complex quantum systems, topological systems and quantum materials also count).",
    "duration": "3 years",
    "salary": null,
@@ -588,7 +595,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-31",
    "notified_status": "rolling",
    "notified_on": "2026-11-10"
   },
@@ -638,29 +645,25 @@ window.POSTDOC_DATA = {
    "notified_on": "2026-11-10"
   },
   {
-   "id": "36b0d6235848",
-   "kind": "fellowship",
-   "title": "Fellowship co-application to join the Black-Schaffer group (e.g. MSCA Postdoctoral Fellowship) – Quantum Matter Theory, Uppsala University",
-   "institution": "Department of Physics and Astronomy, Uppsala University",
-   "country": "Sweden",
-   "location": "Uppsala",
-   "pi": "Annica Black-Schaffer",
-   "matched_pis": [
-    "Annica Black-Schaffer"
-   ],
-   "pi_notes": {
-    "Annica Black-Schaffer": "★ PI of this offer"
-   },
+   "id": "2b6d8ee0bf53",
+   "kind": "position",
+   "title": "Postdoctoral researcher in Quantum Transport (open invitation, Belzig group)",
+   "institution": "University of Konstanz, Department of Physics",
+   "country": "Germany",
+   "location": "Konstanz",
+   "pi": "Wolfgang Belzig",
+   "matched_pis": [],
+   "pi_notes": {},
    "topics": [
-    "Non-Hermitian physics & open quantum systems",
-    "Theoretical & computational condensed matter (broad)",
-    "Topological superconductivity & Majorana modes"
+    "Quantum transport in mesoscopic systems",
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Theoretical & computational condensed matter (broad)"
    ],
-   "relevance": 85,
-   "relevance_reason": "Annica Black-Schaffer is one of your listed PIs, and her group works on both topological superconductivity and non-Hermitian physics. It is only a fellowship co-application route, with no funded post.",
-   "summary": "The group's vacancies page says there are no open positions right now. It also says the group will discuss other routes for outstanding candidates, including co-applications for fellowships to join the group. Research covers unconventional and topological superconductivity, non-Hermitian effects on electronic ordering, quantum geometry and flat bands, and nanoscale inhomogeneity. To start, email annica.black-schaffer@physics.uu.se. A typical route is the MSCA Postdoctoral Fellowship: the 2027 call has not been announced, but in past years it opened in spring with a deadline in September.",
-   "eligibility": "Outstanding candidates. Contact the PI to arrange a joint fellowship application. The usual MSCA PF rules apply: a PhD by the call deadline, up to 8 years of experience after the PhD, and no more than 12 months' residence in Sweden in the 36 months before the deadline. The candidate meets these.",
-   "duration": null,
+   "relevance": 72,
+   "relevance_reason": "This leading mesoscopic transport theory group works on superconducting nanostructures, close to your expertise, but the opening is a standing invitation with no specific funded project or deadline.",
+   "summary": "The Quantum Transport theory group invites postdoctoral researchers to work on advanced quantum transport, superconducting nanostructures and nonequilibrium effects in interacting systems. Contracts last at least two years and can be extended. To apply, email Prof. Belzig a motivation letter, a CV with your publication list, and references. The group also suggests using Humboldt or MSCA fellowships to fund a stay there.",
+   "eligibility": "PhD in physics; outstanding candidates encouraged to apply for Humboldt or Marie Curie fellowships with the group",
+   "duration": "Minimum 2 years, extendable by mutual agreement",
    "salary": null,
    "start_date": null,
    "call_opens": null,
@@ -669,16 +672,15 @@ window.POSTDOC_DATA = {
    "dates_estimated": false,
    "dates_checked": null,
    "status": "rolling",
-   "url": "https://materials-theory.physics.uu.se/black-schaffer/index.php/home/vacancies/",
+   "url": "https://www.belzig.uni-konstanz.de/people/join-the-team/",
    "sources": [
-    "Web search (pi: Annica Black-Schaffer)",
-    "Web search (topic: Non-Hermitian physics & open quantum systems)"
+    "Web search (topic: Quantum transport in mesoscopic systems)"
    ],
    "fellowship_id": null,
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30",
    "notified_status": "rolling",
-   "notified_on": "2026-12-04"
+   "notified_on": "2026-12-30"
   },
   {
    "id": "7945036e8191",
@@ -790,7 +792,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -867,7 +869,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -932,7 +934,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -997,7 +999,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1062,7 +1064,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1168,6 +1170,7 @@ window.POSTDOC_DATA = {
    "pi": "Karsten Flensberg",
    "matched_pis": [
     "Bernard van Heck",
+    "Bruno Amorim",
     "Felix von Oppen",
     "Karsten Flensberg",
     "Martin Leijnse",
@@ -1184,7 +1187,8 @@ window.POSTDOC_DATA = {
     "Felix von Oppen": "★ PI of this offer",
     "Michael Wimmer": "★ PI of this offer",
     "Michele Burrello": "★ PI of this offer",
-    "Titus Neupert": "★ PI of this offer"
+    "Titus Neupert": "★ PI of this offer",
+    "Bruno Amorim": "★ PI of this offer"
    },
    "topics": [
     "Hybrid semiconductor–superconductor nanostructures",
@@ -1210,6 +1214,7 @@ window.POSTDOC_DATA = {
    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
    "sources": [
     "Web search (pi: Bernard van Heck)",
+    "Web search (pi: Bruno Amorim)",
     "Web search (pi: Felix von Oppen)",
     "Web search (pi: Karsten Flensberg)",
     "Web search (pi: Martin Leijnse)",
@@ -1222,7 +1227,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1288,7 +1293,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1375,7 +1380,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1621,7 +1626,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1656,7 +1661,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1691,7 +1696,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1726,7 +1731,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1761,7 +1766,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1796,7 +1801,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1831,7 +1836,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1866,7 +1871,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1903,7 +1908,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1940,7 +1945,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -1960,16 +1965,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 20,
    "relevance_reason": "Your listed PIs in eligible host countries are excluded by the rules (see notes).",
-   "summary": "The SNSF Ambizione call is closed. The 2026 call opened on 2026-08-03 and closed on 2026-11-03 at 17:00 CET. SNSF has said this was the final Ambizione call: there will be no call in 2027, and a new postdoctoral scheme will launch in 2028. SNSF has not yet named that scheme or given its dates or rules, so call_opens and deadline are null. For the 2026 call, decisions come in May–August 2027 and projects start between 2027-09-01 and 2028-09-01.\n\nCarlos does not appear eligible, and the scheme no longer exists in any case. Applicants had to submit within 4 years of their PhD defence and needed at least 12 months of postdoctoral research by the deadline. His PhD is expected in 2027-03. He also lacks the Swiss link that was newly required: Swiss nationality, a Swiss degree, or at least 12 months of research in Switzerland after the PhD. He should watch for the 2028 successor scheme. Its Swiss-link rule may apply, so he would probably need to work in Switzerland first.",
-   "eligibility": "These are the rules for the 2026 call, the last one. You need a PhD (or completed medical studies). You must apply no later than 4 years after your PhD defence (9 years after the medical exam for clinicians with at least 3 years of clinical work). You need at least 12 months of research after the PhD by the deadline, with no exceptions. You also need a Swiss link, meaning one of: Swiss nationality, a Swiss master's or doctorate (or equivalent), or at least 12 months of research or clinical work at a Swiss institution between the PhD and the deadline. Non-professorial academic staff can apply. Anyone who applies to Ambizione 2026 cannot apply to SNSF Starting Grants 2027.",
-   "duration": "Up to 4 years (minimum 0.8 FTE, so part-time is possible)",
-   "salary": "A full Ambizione grant covers your own salary plus project funds. A project-only grant covers project funds without salary.",
+   "summary": "Ambizione's 2026 call was its last. It opened on 3 August 2026 and closed on 3 November 2026 at 17:00 CET, so it is closed now. There will be no Ambizione call in 2027. Results come out in 2027: phase 1 in early April, MINT interviews on 17–18 June, final results in mid-July, and projects start between 1 September 2027 and 1 September 2028. The SNSF will replace Ambizione and Postdoc.Mobility with a single new postdoc scheme that launches in early 2028. Its name and exact dates are not announced yet. Instead of fixed year limits after the PhD, it will take researchers at the R2 (postdoc) level who are ready to lead their own projects, and grantees must be employed by a Swiss host institution. Carlos could not have applied to this last call. He has no PhD yet (expected March 2027), so he lacks the required 12 months of research after the PhD. He also has none of the new links with Switzerland: Swiss nationality, a Swiss degree, or 12 months of research in Switzerland. He should watch the new 2028 scheme, for example with a host such as Jelena Klinovaja (Basel) or Titus Neupert (Zurich). Check whether it keeps the link-with-Switzerland rule, which he does not currently meet.",
+   "eligibility": "Final 2026 call: you had to apply no later than 4 years after the PhD defence and have at least 12 months of research after the PhD by the deadline, with no exceptions. A new rule required a link with Switzerland: Swiss nationality, or a Swiss higher-education degree (master's or doctorate), or at least 12 months of research at a Swiss institution between the PhD and the deadline. A mobility statement was required and counted in the evaluation. The successor scheme (from early 2028) will use R2-career-stage criteria instead of fixed year limits, and grantees must be employed by a Swiss host for the whole grant.",
+   "duration": "Up to 4 years",
+   "salary": "Covers the grantee's own salary plus project funds. A separate \"Ambizione project grant\" covers project funds only. The page gives no amounts. Part-time work of at least 0.8 FTE is possible for family-care reasons.",
    "start_date": null,
    "call_opens": "2027-09-01",
    "deadline": "2027-11-30",
    "rolling": false,
    "dates_estimated": true,
-   "dates_checked": "2026-12-16T16:11:48+00:00",
+   "dates_checked": "2026-12-31T13:21:39+00:00",
    "status": "upcoming",
    "url": "https://www.snf.ch/en/N18L3oGWomTSSGkF/funding/careers/ambizione",
    "sources": [
@@ -1978,7 +1983,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -2548,7 +2553,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "notified_status": null,
    "notified_on": null
   },
@@ -2803,6 +2808,42 @@ window.POSTDOC_DATA = {
    "fellowship_id": null,
    "first_seen": "2026-11-20",
    "last_seen": "2026-11-20",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "b9cbd95ee71f",
+   "kind": "position",
+   "title": "Postdoctoral Researcher, Theoretical Physics (Condensed Matter Theory)",
+   "institution": "KTH Royal Institute of Technology, AlbaNova University Center",
+   "country": "Sweden",
+   "location": "Stockholm",
+   "pi": "Egor Babaev",
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 58,
+   "relevance_reason": "This is a superconductivity theory group in one of your preferred countries. It is adjacent to your field, but its focus is not on hybrid nanowires or mesoscopic transport.",
+   "summary": "Egor Babaev's group expects to have postdoctoral openings in condensed matter theory. The group mainly works on the theory of superconductivity. The listing does not state duration, salary or start date. Apply through AcademicJobsOnline with a cover letter, CV, publication list and three reference letters by 2026-12-29.",
+   "eligibility": "Background in condensed matter theory (applicants from ultracold atoms or mathematical physics are also considered)",
+   "duration": null,
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2026-12-29",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "closed",
+   "url": "https://academicjobsonline.org/ajo/jobs/33504",
+   "sources": [
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
    "notified_status": null,
    "notified_on": null
   },
@@ -3275,44 +3316,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
-  },
-  {
-   "id": "2b6d8ee0bf53",
-   "kind": "position",
-   "title": "Postdoctoral researcher in Quantum Transport (open invitation, Belzig group)",
-   "institution": "University of Konstanz, Department of Physics",
-   "country": "Germany",
-   "location": "Konstanz",
-   "pi": "Wolfgang Belzig",
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [
-    "Quantum transport in mesoscopic systems",
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Theoretical & computational condensed matter (broad)"
-   ],
-   "relevance": 72,
-   "relevance_reason": "This leading mesoscopic transport theory group works on superconducting nanostructures, close to your expertise, but the opening is a standing invitation with no specific funded project or deadline.",
-   "summary": "The Quantum Transport theory group invites postdoctoral researchers to work on advanced quantum transport, superconducting nanostructures and nonequilibrium effects in interacting systems. Contracts last at least two years and can be extended. To apply, email Prof. Belzig a motivation letter, a CV with your publication list, and references. The group also suggests using Humboldt or MSCA fellowships to fund a stay there.",
-   "eligibility": "PhD in physics; outstanding candidates encouraged to apply for Humboldt or Marie Curie fellowships with the group",
-   "duration": "Minimum 2 years, extendable by mutual agreement",
-   "salary": null,
-   "start_date": null,
-   "call_opens": null,
-   "deadline": null,
-   "rolling": true,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "rolling",
-   "url": "https://www.belzig.uni-konstanz.de/people/join-the-team/",
-   "sources": [
-    "Web search (topic: Quantum transport in mesoscopic systems)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "notified_status": "rolling",
-   "notified_on": "2026-12-30"
   }
  ],
  "pis": [
@@ -3370,7 +3373,7 @@ window.POSTDOC_DATA = {
    "country": "Netherlands",
    "website": "https://quantumtinkerer.tudelft.nl/",
    "priority": "high",
-   "last_searched": "2026-12-27T11:57:28+00:00"
+   "last_searched": "2026-12-31T13:19:17+00:00"
   },
   {
    "name": "Annica Black-Schaffer",
@@ -3418,7 +3421,7 @@ window.POSTDOC_DATA = {
    "country": "Portugal",
    "website": "https://amorimbruno.weebly.com/",
    "priority": "normal",
-   "last_searched": "2026-12-19T10:57:35+00:00"
+   "last_searched": "2026-12-31T13:19:55+00:00"
   },
   {
    "name": "Jelena Klinovaja",
@@ -3426,7 +3429,7 @@ window.POSTDOC_DATA = {
    "country": "Switzerland",
    "website": "https://www.quantumtheory.unibas.ch/people/klinovaja/#",
    "priority": "normal",
-   "last_searched": "2026-12-20T10:59:43+00:00"
+   "last_searched": "2026-12-31T13:21:05+00:00"
   }
  ],
  "topics": [
@@ -3456,22 +3459,6 @@ window.POSTDOC_DATA = {
   }
  ],
  "runs": [
-  {
-   "date": "2026-11-04T17:40:15+00:00",
-   "ai_enabled": false,
-   "raw_items": 233,
-   "candidates": 14,
-   "triaged": 0,
-   "lab_pages_changed": 0,
-   "search_tasks": [],
-   "fellowship_checks": [],
-   "new_positions": 13,
-   "emailed": 0,
-   "errors": [
-    "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/: HTTPSConnectionPool(host='nbi.ku.dk', port=443): Max retries exceeded with url: /english/research/condensed-matte…"
-   ],
-   "open_total": 26
-  },
   {
    "date": "2026-11-04T22:37:42+00:00",
    "ai_enabled": false,
@@ -6615,6 +6602,62 @@ window.POSTDOC_DATA = {
     "web_searches": 18,
     "web_fetches": 0,
     "cost_usd": 0.9456,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 35
+  },
+  {
+   "date": "2026-12-31T13:16:19+00:00",
+   "ai_enabled": true,
+   "raw_items": 188,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Anton Akhmerov",
+     "found": 1,
+     "notes": "I found no open postdoc position in Anton Akhmerov's group. The group's page (https://quantumtinkerer.tudelft.nl/join/) says \"We do not have open positions at the moment\" for both PhD and postdoc posts. It adds that people applying for their own fellowship should get in touch with a CV and a short…"
+    },
+    {
+     "task": "pi:Bruno Amorim",
+     "found": 1,
+     "notes": "I found no open or upcoming postdoc in Bruno Amorim's group. I used 3 searches and 2 page fetches.\n\n- **Group website:** Neither the home page nor the projects page (amorimbruno.weebly.com) mentions any openings. The projects listed are older FCT-funded grants on excitons, single-photon emitters ma…"
+    },
+    {
+     "task": "pi:Jelena Klinovaja",
+     "found": 1,
+     "notes": "I found one new opportunity: the NCCR SPIN Postdoctoral Fellowship, an independent three-year fellowship in Basel. Jelena Klinovaja and Daniel Loss co-direct the programme and are the contacts.\n\n**The deadline is today, 2026-12-31 (23:59).** To apply you need a cover letter, CV, a research statemen…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "snsf-ambizione",
+     "status": "closed",
+     "deadline": "2026-11-03"
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 34,
+    "output_tokens": 8827,
+    "cache_read_tokens": 125465,
+    "cache_write_tokens": 40769,
+    "web_searches": 11,
+    "web_fetches": 0,
+    "cost_usd": 0.6664,
     "refusals": 0,
     "backend": "claude-code"
    },
