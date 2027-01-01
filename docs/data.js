@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2026-12-31T13:21:39+00:00",
+ "generated_at": "2027-01-01T13:53:51+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,7 +64,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": "open",
    "notified_on": "2026-11-10"
   },
@@ -132,7 +132,7 @@ window.POSTDOC_DATA = {
    ],
    "relevance": 80,
    "relevance_reason": "This is a postdoc jointly in a listed PI's group, working on mesoscopic and topological theory, but the first-year focus is topological metals rather than superconducting hybrids, and your PhD (expected 2027-03) may not be finished by the time the post starts.",
-   "summary": "Full-time, 3-year fixed-term postdoc in theoretical condensed matter physics, paid at E 13 TV-L FU. For the first 12 months the post sits in Maxim Breitkreiz's Emmy Noether group 'Microscale and Nanoscale Physics of Topological Metals', with an initial focus on the electronic properties of topological metals. After that it becomes joint with Piet Brouwer's group and adds teaching duties. Research areas are mesoscopic physics, topological states of matter and spintronics. Reference DM-PHY-989.",
+   "summary": "A full-time, 3-year postdoc in condensed matter theory covering mesoscopic physics, topological states of matter and spintronics. For the first 12 months you work in Maxim Breitkreiz's Emmy Noether group on the electronic properties of topological metals. After that the post is shared with Piet Brouwer and adds teaching and time for your own research. To apply, upload a CV, cover letter and degree certificate through the FU online career portal, and have three reference letters sent directly to brouwer@physik.fu-berlin.de and breitkr@zedat.fu-berlin.de.",
    "eligibility": "Master's/diploma and doctorate in theoretical physics required; excellent research in theoretical solid-state physics desirable.",
    "duration": "3 years",
    "salary": "E 13 TV-L FU",
@@ -150,7 +150,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2027-01-01",
    "notified_status": "open",
    "notified_on": "2026-12-21"
   },
@@ -460,7 +460,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -583,7 +583,7 @@ window.POSTDOC_DATA = {
    "rolling": true,
    "dates_estimated": false,
    "dates_checked": null,
-   "status": "rolling",
+   "status": "closed",
    "url": "https://academicjobsonline.org/ajo/jobs/27103",
    "sources": [
     "Web search (pi: Jelena Klinovaja)",
@@ -792,7 +792,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -851,16 +851,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Fabian Hassler, Piet Brouwer, Felix von Oppen from your PI list.",
-   "summary": "Applications are closed right now. The 15 November 2026 call has already reached its cap of 800 applications, and the official page says the next call opens on 15 March 2027. There are now three calls a year (March, July and November), each about 8 months before a selection meeting. A call has no fixed deadline: it closes as soon as 800 applications are in, so you need to be ready to submit on opening day. Applications started in a closed round can be saved but only submitted in the next one. If you submit in the March 2027 call, your application would go to the selection meeting expected in November 2027. Expect 4–8 weeks of formal checks, then 3–6 months of peer review. You appear eligible. You are Spanish (not German), you have lived only in Spain, and you must not have spent more than 90 days in Germany in the 18 months before applying. Your PhD (expected March 2027) falls within the 4-year postdoc window. You can apply before your defence if you provide a written summary of your findings, and you will have the doctorate well before the meeting. Good German hosts for your topics are Fabian Hassler (RWTH Aachen) and Piet Brouwer or Felix von Oppen (FU Berlin). Note that hosts who were your doctoral supervisor or a long-term mentor are generally not accepted. The success rate is about 20–25%.",
-   "eligibility": "Open to non-German nationals. Postdoc track: doctorate within the last 4 years, extendable for childcare or other recognised career breaks; you may apply before finishing the PhD if you can give a written summary of your findings. Germans and 'educational residents' of Germany are ineligible unless they have lived abroad long enough. You must not have spent more than 90 days in Germany in the 18 months before applying, and you must not be in Germany when you apply. You need a German academic host who provides facilities, a mentoring agreement, a host statement and a confirmation of facilities. The application can only be submitted after the host has uploaded these documents. You also need reviews from your doctoral supervisor and one other academic, no more than 12 months old. Returning to your doctoral supervisor or a long-term mentor as host is generally rejected.",
-   "duration": "6–24 months for postdocs, which can be split into up to three stays within three years. Up to about 25% of the time can be spent abroad. The fellowship starts 2 months at the earliest (3 if a visa is needed) and 12 months at the latest after the selection decision.",
-   "salary": "€3,000/month for postdocs. On top of this: family allowances for an accompanying partner and children (stays over 3 months), health-insurance subsidy, travel allowance, an optional 2–4 month German course before the start, and a lump sum for return travel. The host can apply for a research-cost allowance of €800/month in the natural sciences.",
+   "summary": "The Humboldt Research Fellowship for Postdocs is closed right now. The November 2026 call reached its cap of 800 applications in less than a day. The next call is due to open on 15 March 2027. Calls open on 15 March, 15 July and 15 November, each about 8 months before a selection meeting. There is no fixed deadline: a call stays open until the cap is reached. The Foundation will announce a new call procedure and timeline in February 2027, so the March date could change. The fellowship pays €3,000 a month for 6–24 months at a German host of the applicant's choice. Decisions come about 5–8 months after submission (4–8 weeks formal check, then 3–6 months review), with letters about 5 weeks after the meeting. Carlos appears eligible: he is Spanish, he may apply before finishing his PhD (expected March 2027) if he completes it before the selection meeting, and Hassler, Brouwer or von Oppen could host him. He must also have spent no more than 90 days in Germany in the 18 months before applying. He should have everything ready and submit on the day the call opens.",
+   "eligibility": "PhD within the last 4 years. You can apply before finishing if the PhD is completed before the selection meeting and you provide a written summary of your findings. Child-rearing periods can extend the window (mothers get 2 years per child born after the PhD; capped at 6 years). Non-German nationals are eligible. Germans, and people who got their school-leaving qualification and degree in Germany, are generally excluded unless they have lived abroad for a long time. You may have spent no more than 90 days in Germany in the 18 months before applying. The host must be a researcher at a German university or research institution. It cannot be your PhD supervisor, a long-term postdoc mentor, or someone with a close personal or family relationship to you. Two hosts at different institutes are possible.",
+   "duration": "6–24 months, in up to three stays within three years (at least 6 months in total). The fellowship can start no earlier than 2 months after approval (3 months if a visa is needed), and usually no later than 12 months after the selection meeting.",
+   "salary": "€3,000 per month, plus family allowances, a subsidy for private health insurance, and travel and mobility allowances. An optional 2–4 month language course before the start is available. The host institute also receives €800 per month for research costs (natural sciences).",
    "start_date": null,
    "call_opens": "2027-03-15",
    "deadline": null,
    "rolling": true,
    "dates_estimated": false,
-   "dates_checked": "2026-12-17T11:52:29+00:00",
+   "dates_checked": "2027-01-01T13:53:51+00:00",
    "status": "upcoming",
    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
    "sources": [
@@ -869,7 +869,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -934,7 +934,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -999,7 +999,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1056,7 +1056,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": true,
    "dates_checked": "2026-12-24T12:43:19+00:00",
-   "status": "upcoming",
+   "status": "open",
    "url": "https://www.fundacionareces.es/",
    "sources": [
     "fellowship catalog",
@@ -1064,7 +1064,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "ramon-areces-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1227,7 +1227,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1293,7 +1293,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": "upcoming",
    "notified_on": "2026-12-03"
   },
@@ -1380,7 +1380,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1626,7 +1626,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1661,7 +1661,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1688,7 +1688,7 @@ window.POSTDOC_DATA = {
    "rolling": false,
    "dates_estimated": false,
    "dates_checked": "2026-11-29T14:29:50+00:00",
-   "status": "upcoming",
+   "status": "open",
    "url": "https://www.leverhulme.ac.uk/early-career-fellowships",
    "sources": [
     "fellowship catalog",
@@ -1696,7 +1696,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "leverhulme-ecf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1731,7 +1731,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1766,7 +1766,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1801,7 +1801,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1836,7 +1836,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1871,7 +1871,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1908,7 +1908,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1945,7 +1945,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -1983,7 +1983,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -2553,7 +2553,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "notified_status": null,
    "notified_on": null
   },
@@ -3341,7 +3341,7 @@ window.POSTDOC_DATA = {
    "country": "Germany",
    "website": "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/",
    "priority": "high",
-   "last_searched": "2026-12-28T14:36:11+00:00"
+   "last_searched": "2027-01-01T13:50:39+00:00"
   },
   {
    "name": "Felix von Oppen",
@@ -3357,7 +3357,7 @@ window.POSTDOC_DATA = {
    "country": "Italy",
    "website": "https://www.roma1.infn.it/~vanheckb/",
    "priority": "high",
-   "last_searched": "2026-12-28T14:36:58+00:00"
+   "last_searched": "2027-01-01T13:52:14+00:00"
   },
   {
    "name": "Michael Wimmer",
@@ -3413,7 +3413,7 @@ window.POSTDOC_DATA = {
    "country": "Sweden",
    "website": "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/",
    "priority": "high",
-   "last_searched": "2026-12-28T14:37:50+00:00"
+   "last_searched": "2027-01-01T13:53:17+00:00"
   },
   {
    "name": "Bruno Amorim",
@@ -3459,26 +3459,6 @@ window.POSTDOC_DATA = {
   }
  ],
  "runs": [
-  {
-   "date": "2026-11-04T22:37:42+00:00",
-   "ai_enabled": false,
-   "raw_items": 241,
-   "candidates": 2,
-   "triaged": 0,
-   "lab_pages_changed": 9,
-   "search_tasks": [],
-   "fellowship_checks": [],
-   "new_positions": 1,
-   "emailed": 0,
-   "errors": [
-    "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/: HTTPSConnectionPool(host='nbi.ku.dk', port=443): Max retries exceeded with url: /english/research/condensed-matte…",
-    "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-vonoppen/: HTTP 404",
-    "https://www.physics.uu.se/research/materials-theory/: HTTP 404",
-    "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/: HTTPSConnectionPool(host='nbi.ku.dk', port=443): Max retries exceeded with url: /english/research/condensed-matte…"
-   ],
-   "dropped_location": 1,
-   "open_total": 27
-  },
   {
    "date": "2026-11-04T22:39:47+00:00",
    "ai_enabled": false,
@@ -6662,6 +6642,62 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2027-01-01T13:47:26+00:00",
+   "ai_enabled": true,
+   "raw_items": 189,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Piet Brouwer",
+     "found": 1,
+     "notes": "I found nothing new. The Brouwer group has no open postdoc post other than the one you already know about, DM-PHY-989. That one is mainly in Maxim Breitkreiz's Emmy Noether group for the first year and then shared with Brouwer, and it closes on 2027-01-05, four days from now. I'm listing it again o…"
+    },
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "No open postdoc position in Bernard van Heck's group (Sapienza Physics) was found as of 2027-01-01. His group website could not be loaded because of a security-certificate error. His only past postdoc call was a research-fellowship contract (Bando DD 297/2024, published 2024-12-11, closed 2025-01-1…"
+    },
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "Searches: 5 of 5. Fetches: 4 of 4. I found no open postdoc post in Martin Leijnse's group.\n\nWhat I checked:\n- **Lund's job portal (lu.varbi.com):** the only open physics postdoc is experimental (nanofocused X-ray work on ferroelectric domains, deadline 2027-01-31), so I left it out.\n- **Past theory…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "humboldt-rf",
+     "status": "upcoming",
+     "deadline": null
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 48,
+    "output_tokens": 11811,
+    "cache_read_tokens": 211385,
+    "cache_write_tokens": 47889,
+    "web_searches": 13,
+    "web_fetches": 0,
+    "cost_usd": 0.8347,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 36
   }
  ]
 };

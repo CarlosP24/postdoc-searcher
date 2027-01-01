@@ -1216,18 +1216,35 @@
   "98cc35c6e665": "2026-12-31",
   "4255a2f6f237": "2026-12-31",
   "d5a82b158fe5": "2026-12-31",
-  "2b7625cc2c73": "2026-12-31"
+  "2b7625cc2c73": "2026-12-31",
+  "71fdcaa05c90": "2027-01-01",
+  "35d5f8d12aef": "2027-01-01",
+  "84803ab432d6": "2027-01-01",
+  "b90556c53dd7": "2027-01-01",
+  "d3586fa63c8a": "2027-01-01",
+  "d406d97254bc": "2027-01-01",
+  "6d128b71e570": "2027-01-01",
+  "1db42ce73ce9": "2027-01-01",
+  "edb347ebcd6c": "2027-01-01",
+  "dccd446d5e71": "2027-01-01",
+  "5f017951a87e": "2027-01-01",
+  "62e47fb82517": "2027-01-01",
+  "bec698eb9fd8": "2027-01-01",
+  "081c58374fac": "2027-01-01",
+  "9606794ebc0e": "2027-01-01",
+  "3adb2c42acfe": "2027-01-01",
+  "8ba6eb89dc51": "2027-01-01"
  },
  "seen_kw": {},
  "lab_pages": {
   "https://www.quantuminfo.physik.rwth-aachen.de/": {
    "hash": "4a9f180d4d2e392a494a",
-   "checked": "2026-12-31T13:17:42+00:00",
+   "checked": "2027-01-01T13:49:03+00:00",
    "pi": "Fabian Hassler"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-brouwer/": {
    "hash": "ac511209524428df3127",
-   "checked": "2026-12-31T13:17:43+00:00",
+   "checked": "2027-01-01T13:49:05+00:00",
    "pi": "Piet Brouwer"
   },
   "https://www.roma1.infn.it/~vanheckb/": {
@@ -1242,7 +1259,7 @@
   },
   "https://quantumtinkerer.tudelft.nl/": {
    "hash": "9b37b3cbe10cb0938dea",
-   "checked": "2026-12-31T13:17:50+00:00",
+   "checked": "2027-01-01T13:49:14+00:00",
    "pi": "Anton Akhmerov"
   },
   "https://www.physik.uzh.ch/en/groups/neupert.html": {
@@ -1252,7 +1269,7 @@
   },
   "https://www.universite-paris-saclay.fr/en/pascal-simon": {
    "hash": "65c9a39d50f850fe63b9",
-   "checked": "2026-12-31T13:18:12+00:00",
+   "checked": "2027-01-01T13:49:36+00:00",
    "pi": "Pascal Simon"
   },
   "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/": {
@@ -1262,17 +1279,17 @@
   },
   "https://amorimbruno.weebly.com/": {
    "hash": "56a4561822d8b03b4c2c",
-   "checked": "2026-12-31T13:18:14+00:00",
+   "checked": "2027-01-01T13:49:39+00:00",
    "pi": "Bruno Amorim"
   },
   "https://www.physik.fu-berlin.de/en/einrichtungen/ag/ag-von-oppen/": {
    "hash": "f68c7dd726ec03f87706",
-   "checked": "2026-12-31T13:17:43+00:00",
+   "checked": "2027-01-01T13:49:05+00:00",
    "pi": "Felix von Oppen"
   },
   "https://materials-theory.physics.uu.se/black-schaffer/": {
    "hash": "f37f1243de89de1ef531",
-   "checked": "2026-12-31T13:17:51+00:00",
+   "checked": "2027-01-01T13:49:15+00:00",
    "pi": "Annica Black-Schaffer"
   },
   "https://www.quantumtheory.unibas.ch/people/klinovaja/#": {
@@ -1282,17 +1299,17 @@
   },
   "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/": {
    "hash": "a3a22fbd3ce27fe7f039",
-   "checked": "2026-12-31T13:17:52+00:00",
+   "checked": "2027-01-01T13:49:16+00:00",
    "pi": "Michele Burrello"
   }
  },
  "tasks": {
   "pi:Karsten Flensberg": "2026-12-29T13:45:49+00:00",
-  "pi:Piet Brouwer": "2026-12-28T14:36:11+00:00",
-  "pi:Bernard van Heck": "2026-12-28T14:36:58+00:00",
+  "pi:Piet Brouwer": "2027-01-01T13:50:39+00:00",
+  "pi:Bernard van Heck": "2027-01-01T13:52:14+00:00",
   "pi:Michael Wimmer": "2026-12-30T13:00:26+00:00",
   "pi:Anton Akhmerov": "2026-12-31T13:19:17+00:00",
-  "pi:Martin Leijnse": "2026-12-28T14:37:50+00:00",
+  "pi:Martin Leijnse": "2027-01-01T13:53:17+00:00",
   "topic:Topological superconductivity & Majorana modes": "2026-12-26T11:52:37+00:00",
   "topic:Hybrid semiconductor–superconductor nanostructures": "2026-12-26T11:53:29+00:00",
   "topic:Quantum transport in mesoscopic systems": "2026-12-30T13:02:25+00:00",
@@ -1330,20 +1347,18 @@
    ]
   },
   "humboldt-rf": {
-   "checked": "2026-12-17T11:52:29+00:00",
-   "status": "closed",
+   "checked": "2027-01-01T13:53:51+00:00",
+   "status": "upcoming",
    "call_opens": "2027-03-15",
    "deadline": null,
    "dates_estimated": false,
-   "summary": "Applications are closed right now. The 15 November 2026 call has already reached its cap of 800 applications, and the official page says the next call opens on 15 March 2027. There are now three calls a year (March, July and November), each about 8 months before a selection meeting. A call has no fixed deadline: it closes as soon as 800 applications are in, so you need to be ready to submit on opening day. Applications started in a closed round can be saved but only submitted in the next one. If you submit in the March 2027 call, your application would go to the selection meeting expected in November 2027. Expect 4–8 weeks of formal checks, then 3–6 months of peer review. You appear eligible. You are Spanish (not German), you have lived only in Spain, and you must not have spent more than 90 days in Germany in the 18 months before applying. Your PhD (expected March 2027) falls within the 4-year postdoc window. You can apply before your defence if you provide a written summary of your findings, and you will have the doctorate well before the meeting. Good German hosts for your topics are Fabian Hassler (RWTH Aachen) and Piet Brouwer or Felix von Oppen (FU Berlin). Note that hosts who were your doctoral supervisor or a long-term mentor are generally not accepted. The success rate is about 20–25%.",
-   "eligibility": "Open to non-German nationals. Postdoc track: doctorate within the last 4 years, extendable for childcare or other recognised career breaks; you may apply before finishing the PhD if you can give a written summary of your findings. Germans and 'educational residents' of Germany are ineligible unless they have lived abroad long enough. You must not have spent more than 90 days in Germany in the 18 months before applying, and you must not be in Germany when you apply. You need a German academic host who provides facilities, a mentoring agreement, a host statement and a confirmation of facilities. The application can only be submitted after the host has uploaded these documents. You also need reviews from your doctoral supervisor and one other academic, no more than 12 months old. Returning to your doctoral supervisor or a long-term mentor as host is generally rejected.",
-   "duration": "6–24 months for postdocs, which can be split into up to three stays within three years. Up to about 25% of the time can be spent abroad. The fellowship starts 2 months at the earliest (3 if a visa is needed) and 12 months at the latest after the selection decision.",
-   "funding": "€3,000/month for postdocs. On top of this: family allowances for an accompanying partner and children (stays over 3 months), health-insurance subsidy, travel allowance, an optional 2–4 month German course before the start, and a lump sum for return travel. The host can apply for a research-cost allowance of €800/month in the natural sciences.",
+   "summary": "The Humboldt Research Fellowship for Postdocs is closed right now. The November 2026 call reached its cap of 800 applications in less than a day. The next call is due to open on 15 March 2027. Calls open on 15 March, 15 July and 15 November, each about 8 months before a selection meeting. There is no fixed deadline: a call stays open until the cap is reached. The Foundation will announce a new call procedure and timeline in February 2027, so the March date could change. The fellowship pays €3,000 a month for 6–24 months at a German host of the applicant's choice. Decisions come about 5–8 months after submission (4–8 weeks formal check, then 3–6 months review), with letters about 5 weeks after the meeting. Carlos appears eligible: he is Spanish, he may apply before finishing his PhD (expected March 2027) if he completes it before the selection meeting, and Hassler, Brouwer or von Oppen could host him. He must also have spent no more than 90 days in Germany in the 18 months before applying. He should have everything ready and submit on the day the call opens.",
+   "eligibility": "PhD within the last 4 years. You can apply before finishing if the PhD is completed before the selection meeting and you provide a written summary of your findings. Child-rearing periods can extend the window (mothers get 2 years per child born after the PhD; capped at 6 years). Non-German nationals are eligible. Germans, and people who got their school-leaving qualification and degree in Germany, are generally excluded unless they have lived abroad for a long time. You may have spent no more than 90 days in Germany in the 18 months before applying. The host must be a researcher at a German university or research institution. It cannot be your PhD supervisor, a long-term postdoc mentor, or someone with a close personal or family relationship to you. Two hosts at different institutes are possible.",
+   "duration": "6–24 months, in up to three stays within three years (at least 6 months in total). The fellowship can start no earlier than 2 months after approval (3 months if a visa is needed), and usually no later than 12 months after the selection meeting.",
+   "funding": "€3,000 per month, plus family allowances, a subsidy for private health insurance, and travel and mobility allowances. An optional 2–4 month language course before the start is available. The host institute also receives €800 per month for research costs (natural sciences).",
    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
    "sources": [
-    "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
-    "https://blogs.uni-bielefeld.de/blog/international/entry/15-03-2026-frist-neue",
-    "https://phdtalks.org/?p=29996"
+    "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship"
    ]
   },
   "dfg-walter-benjamin": {
@@ -4912,6 +4927,62 @@
     "backend": "claude-code"
    },
    "open_total": 35
+  },
+  {
+   "date": "2027-01-01T13:47:26+00:00",
+   "ai_enabled": true,
+   "raw_items": 189,
+   "candidates": 1,
+   "triaged": 1,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Piet Brouwer",
+     "found": 1,
+     "notes": "I found nothing new. The Brouwer group has no open postdoc post other than the one you already know about, DM-PHY-989. That one is mainly in Maxim Breitkreiz's Emmy Noether group for the first year and then shared with Brouwer, and it closes on 2027-01-05, four days from now. I'm listing it again o…"
+    },
+    {
+     "task": "pi:Bernard van Heck",
+     "found": 1,
+     "notes": "No open postdoc position in Bernard van Heck's group (Sapienza Physics) was found as of 2027-01-01. His group website could not be loaded because of a security-certificate error. His only past postdoc call was a research-fellowship contract (Bando DD 297/2024, published 2024-12-11, closed 2025-01-1…"
+    },
+    {
+     "task": "pi:Martin Leijnse",
+     "found": 1,
+     "notes": "Searches: 5 of 5. Fetches: 4 of 4. I found no open postdoc post in Martin Leijnse's group.\n\nWhat I checked:\n- **Lund's job portal (lu.varbi.com):** the only open physics postdoc is experimental (nanofocused X-ray work on ferroelectric domains, deadline 2027-01-31), so I left it out.\n- **Past theory…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "humboldt-rf",
+     "status": "upcoming",
+     "deadline": null
+    }
+   ],
+   "new_positions": 0,
+   "emailed": 0,
+   "errors": [
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 5,
+    "input_tokens": 48,
+    "output_tokens": 11811,
+    "cache_read_tokens": 211385,
+    "cache_write_tokens": 47889,
+    "web_searches": 13,
+    "web_fetches": 0,
+    "cost_usd": 0.8347,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 36
   }
  ]
 }
