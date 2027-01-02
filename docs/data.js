@@ -1,5 +1,5 @@
 window.POSTDOC_DATA = {
- "generated_at": "2027-01-01T13:53:51+00:00",
+ "generated_at": "2027-01-02T12:31:03+00:00",
  "title": "Postdoc Radar",
  "notify_threshold": 65,
  "opportunities": [
@@ -64,9 +64,74 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "branco-weiss",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": "open",
    "notified_on": "2026-11-10"
+  },
+  {
+   "id": "fellowship-ramon-areces-abroad",
+   "kind": "fellowship",
+   "title": "Fundación Ramón Areces — Postdoctoral grants abroad (Life & Matter Sciences)",
+   "institution": "Fundación Ramón Areces",
+   "country": "Outside Spain",
+   "location": null,
+   "pi": null,
+   "matched_pis": [
+    "Karsten Flensberg",
+    "Fabian Hassler",
+    "Piet Brouwer",
+    "Felix von Oppen",
+    "Bernard van Heck",
+    "Michael Wimmer",
+    "Anton Akhmerov",
+    "Annica Black-Schaffer",
+    "Michele Burrello",
+    "Titus Neupert",
+    "Pascal Simon",
+    "Martin Leijnse",
+    "Bruno Amorim",
+    "Jelena Klinovaja"
+   ],
+   "pi_notes": {
+    "Karsten Flensberg": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Fabian Hassler": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Piet Brouwer": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Felix von Oppen": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Bernard van Heck": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Michael Wimmer": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Anton Akhmerov": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Annica Black-Schaffer": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Michele Burrello": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Titus Neupert": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Pascal Simon": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Martin Leijnse": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Bruno Amorim": "✓ eligible — The foreign host PI provides an acceptance letter.",
+    "Jelena Klinovaja": "✓ eligible — The foreign host PI provides an acceptance letter."
+   },
+   "topics": [],
+   "relevance": 95,
+   "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
+   "summary": "Status: closed now, next call expected soon. The latest round I found was the XXXVIII call for 2026-27, published in the BOE on 2026-01-21 with applications open until 2026-02-23. It is now finished. I found no announcement yet for a XXXIX call for 2027-28. Based on the 2025 and 2026 rounds (BOE notices in late January, deadlines in late February), I estimate it will open around late January 2027 and close around late February 2027. These dates are estimates.\n\nThe grant pays €2,800 net per month for 1 year, renewable for a second year if the Scientific Council approves. It also covers one economy round-trip flight per year, booked through the Foundation's travel agency, plus travel and medical insurance. The grant runs from 1 October to 30 September. Physics & Mathematics is one of the eligible areas. Shortlisted candidates have an online interview, and awards are announced in May.\n\nEligibility for Carlos: he meets the nationality rule because he is Spanish. However, applicants must already hold the PhD when they apply, and his defence is expected in March 2027, after the estimated deadline. So he probably can't apply in the 2027 round unless he defends earlier. The 2028 round (expected Jan–Feb 2028, for a start in October 2028) looks realistic. In that round he would also be within the preferred window of a PhD from the last ~4 years.\n\nHe must not have completed a stay abroad of one year or more before the cut-off date. His 2025 visit to Copenhagen should be fine if it was shorter than a year. Hosts such as Flensberg in Copenhagen or Wimmer and Akhmerov at TU Delft would work.",
+   "eligibility": "Spanish nationality required. Applicants must hold a PhD from a Spanish or foreign university at the time of applying, dated by thesis defence. Recent doctors get priority; the 2026 call favoured PhDs from 2022–2026. This must be a first long postdoc stay abroad: anyone who completed a stay abroad of 1 year or more by the cut-off (30 June of the call year) is excluded. Applicants need excellent English or the host country's language, and cannot hold another grant for the same studies. Eligible areas include Physics & Mathematics, Biomedicine, Chemistry and Biosphere Preservation.",
+   "duration": "1 year (1 October – 30 September), extendable by a second year on request with a favourable report from the Foundation's Scientific Council.",
+   "salary": "€2,800 net per month, the same amount for all destinations. Also covers one round-trip economy flight per academic year booked through the Foundation's travel agency, plus travel and medical insurance. The host must not charge bench fees.",
+   "start_date": null,
+   "call_opens": "2027-01",
+   "deadline": "2027-02",
+   "rolling": false,
+   "dates_estimated": true,
+   "dates_checked": "2026-12-24T12:43:19+00:00",
+   "status": "open",
+   "url": "https://www.fundacionareces.es/",
+   "sources": [
+    "fellowship catalog",
+    "web check"
+   ],
+   "fellowship_id": "ramon-areces-abroad",
+   "first_seen": "2026-11-04",
+   "last_seen": "2027-01-02",
+   "notified_status": "unknown",
+   "notified_on": "2026-11-05"
   },
   {
    "id": "af9f4467c894",
@@ -422,6 +487,41 @@ window.POSTDOC_DATA = {
    "notified_on": null
   },
   {
+   "id": "fellowship-leverhulme-ecf",
+   "kind": "fellowship",
+   "title": "Leverhulme Early Career Fellowships",
+   "institution": "Leverhulme Trust",
+   "country": "United Kingdom",
+   "location": null,
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [],
+   "relevance": 30,
+   "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
+   "summary": "The 2027 round of the Leverhulme Early Career Fellowships is not open yet. Several UK universities say the Leverhulme online form opens on 1 January 2027 and closes at 4pm on 18 February 2027. Fellowships last 3 years, must start between 1 September 2027 and 1 May 2028, and outcomes come from mid-May 2027. Most hosts run internal selection rounds that close in autumn 2026, and many of these have already passed. I could not open the official Leverhulme page (it returned an error), so these dates come from the universities' own pages. The candidate appears NOT eligible as things stand: applicants without a UK degree must have held a UK academic post that started at least 4 months before the deadline. He has a Spanish PhD and no UK post. His thesis would also have to be submitted for examination by the deadline, and his expected PhD date is March 2027. He could only become eligible in a later round, for example if he takes up a UK postdoc first, as long as he has not had 3 or more years of postdoc posts by then.",
+   "eligibility": "Thesis submitted for examination no more than 4 years before the deadline (for 2027: on or after 18 Feb 2023 and by 18 Feb 2027; career breaks can extend this), and the doctorate must be held by the time the fellowship starts. You must hold a degree from a UK university. If you do not, you must hold a UK academic post that began at least 4 months before the deadline (for 2027 this means the post must have started by October 2026). Not eligible: anyone who has held a permanent full-time academic post, or postdoc posts adding up to 3 or more years. Applicants who have not moved institution since their undergraduate studies are normally expected to choose a new host. All subjects are eligible except clinical medicine.",
+   "duration": "3 years, full-time, not renewable (start between 1 Sep 2027 and 1 May 2028)",
+   "salary": "Leverhulme pays 100% of salary in Year 1, up to £56,000, and 50% in Years 2 and 3, up to £28,000 a year. The host institution must pay the other 50% in Years 2 and 3, plus any salary above £56,000, and this match cannot come from UKRI or other public funds. Research expenses are also available; the amount was not confirmed on the pages I could read.",
+   "start_date": null,
+   "call_opens": "2027-01-01",
+   "deadline": "2027-02-18",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": "2026-11-29T14:29:50+00:00",
+   "status": "open",
+   "url": "https://www.leverhulme.ac.uk/early-career-fellowships",
+   "sources": [
+    "fellowship catalog",
+    "web check"
+   ],
+   "fellowship_id": "leverhulme-ecf",
+   "first_seen": "2026-11-04",
+   "last_seen": "2027-01-02",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
    "id": "fellowship-dfg-walter-benjamin",
    "kind": "fellowship",
    "title": "DFG Walter Benjamin Programme",
@@ -442,16 +542,16 @@ window.POSTDOC_DATA = {
    "topics": [],
    "relevance": 95,
    "relevance_reason": "Could be hosted by Fabian Hassler, Piet Brouwer, Felix von Oppen from your PI list.",
-   "summary": "The DFG Walter Benjamin Programme has no call cycle. It is permanently open and proposals can be submitted at any time through the DFG's elan portal. You write your own research proposal and choose a host institution. It funds the early postdoctoral phase for generally up to 2 years, either as a \"postdoctoral researcher\" position at a German host or as a fellowship abroad. Both options also include an allowance for direct project costs, travel and publications. Carlos looks eligible for the Germany position option once his PhD is finished (expected March 2027). The programme requires a completed doctorate and gives no fixed limit on years since the PhD, and moving from ICMM-CSIC to a German host meets the rule that you change institution. He is not eligible for the abroad fellowship option, which needs three years of continuous research in Germany or schooling and university mainly in Germany. Natural hosts would be Fabian Hassler (RWTH Aachen) or Piet Brouwer and Felix von Oppen (FU Berlin). He would need to agree the project and host commitment before submitting. Because review takes several months, he would have to submit soon after his defence for a start in late 2027 or 2028.",
-   "eligibility": "This is for researchers in the early postdoctoral phase, and the doctorate must be completed. DFG documents say there is no fixed cutoff of a certain number of years after the PhD. Nationality is not restricted. The programme generally requires moving to a different research institution. The host must be non-profit and must allow the results to be published openly. The Germany position option (the one relevant to Carlos) is open to researchers coming from abroad. The fellowship-abroad option has two routes. One requires at least 3 years of continuous research work in Germany immediately before submission. The other is for applicants who did most of their schooling and higher education in Germany, have spent no more than 3 years abroad on research since the doctorate, and have worked no more than 1 year at the host. Carlos would not meet the abroad requirements.",
-   "duration": "Generally up to 2 years. Fellowships at French institutions are generally limited to 12 months, or up to 24 months if the researcher moves to a second French institution.",
-   "salary": "In Germany, a position in the \"postdoctoral researcher and comparable\" staff category at the host, usually on the TV-L E13 public-sector pay scale (the exact grade is not on the page). Abroad, a fellowship made up of a monthly basic amount plus foreign, cost-of-living, travel and child-related allowances, which can be estimated with the DFG Award Calculator. Both options add an allowance for direct project costs, travel and publications.",
+   "summary": "The DFG Walter Benjamin Programme has no call cycle: proposals can be submitted at any time through the elan portal. Decisions take about 6 months on average, and funding must start within one year of approval. You write the project yourself and can ask for a Walter Benjamin position at a German host for up to 2 years, paid at 100% of the normal salary for a postdoc there, plus a €250/month allowance for project costs. Carlos appears eligible for the position in Germany. The position has no limits on nationality or previous work in Germany. Moving from ICMM-CSIC to a German host (for example Hassler at RWTH Aachen, or Brouwer or von Oppen at FU Berlin) also meets the rule that you must change institution. He can apply once his thesis has been submitted to the examinations office (PhD expected 2027-03), but funding can only start after he has the doctorate. He is not eligible for the fellowship abroad, because he has not spent 3 years in the German research system.",
+   "eligibility": "Open to postdocs at an early stage after the doctorate. There is no fixed limit on years since the PhD: DFG uses the EU 'recognised researcher' (R2) stage, adapted to each field, and takes parental leave into account. You can apply once the dissertation has been submitted to the examinations office. You then need to include the electronic dissertation, proof of submission and a statement from your supervisor, and funding starts only after the doctorate is complete. You generally have to move to a different institution from where you did your PhD or currently work; exceptions need special justification. The position in Germany has no limits on nationality or previous work in Germany. The fellowship abroad is different: you need 3 years working in the German research system right before applying, or, if you are already abroad, mostly German schooling and higher education, no more than 3 years abroad after the PhD, and no more than 1 year at the chosen host.",
+   "duration": "Up to 24 months, with extensions only in a few exceptional cases. Fellowships in France are generally limited to 12 months.",
+   "salary": "The position is in the DFG staff category 'postdoctoral researcher and comparable' and is generally paid at 100%, with a €250/month allowance for project costs. The fellowship abroad pays a monthly basic amount plus foreign, cost-of-living, travel and child allowances, with €313/month for project costs. Book publication costs of up to €5,000 per year can also be covered. Max Planck, Fraunhofer and Helmholtz institutes, and some Leibniz institutes, must generally pay 45% of the position themselves.",
    "start_date": null,
    "call_opens": null,
    "deadline": null,
    "rolling": true,
    "dates_estimated": false,
-   "dates_checked": "2026-12-18T11:32:53+00:00",
+   "dates_checked": "2027-01-02T12:31:03+00:00",
    "status": "rolling",
    "url": "https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/walter-benjamin",
    "sources": [
@@ -460,7 +560,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "dfg-walter-benjamin",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": "rolling",
    "notified_on": "2026-11-05"
   },
@@ -550,54 +650,6 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-12-30",
    "notified_status": "rolling",
    "notified_on": "2026-12-04"
-  },
-  {
-   "id": "84077a795644",
-   "kind": "fellowship",
-   "title": "NCCR SPIN Postdoctoral Fellowship",
-   "institution": "University of Basel, NCCR SPIN, Department of Physics",
-   "country": "Switzerland",
-   "location": "Basel",
-   "pi": "Jelena Klinovaja",
-   "matched_pis": [
-    "Jelena Klinovaja"
-   ],
-   "pi_notes": {
-    "Jelena Klinovaja": "★ PI of this offer"
-   },
-   "topics": [
-    "Hybrid semiconductor–superconductor nanostructures",
-    "Theoretical & computational condensed matter (broad)",
-    "Theory of quantum devices & qubits",
-    "Topological superconductivity & Majorana modes"
-   ],
-   "relevance": 85,
-   "relevance_reason": "This is a prestigious independent fellowship led by your listed PI's centre, with topological systems in scope, though the centre prefers spin-qubit projects and the dates in the posting contradict each other.",
-   "summary": "Independent three-year postdoctoral fellowship at the University of Basel within NCCR SPIN, co-directed by Jelena Klinovaja and Daniel Loss. The fellow sets their own research direction in quantum computing and simulation (preferably spin-based), complex quantum systems, topological systems or quantum materials, working with NCCR SPIN groups. You apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to 2 pages, a publication list and two reference letters. The listing was last updated 2026-11-20 and its deadline is 2026-12-31 at 23:59. It also says applications are assessed until the positions are filled, which suggests it may be re-advertised.",
-   "eligibility": "Recent PhD in theoretical physics or a related area. Selection is based on early-career excellence and on the quality of a proposed project in NCCR SPIN target areas (spin qubits preferred; complex quantum systems, topological systems and quantum materials also count).",
-   "duration": "3 years",
-   "salary": null,
-   "start_date": null,
-   "call_opens": "2026-01-15",
-   "deadline": "2026-12-31",
-   "rolling": true,
-   "dates_estimated": false,
-   "dates_checked": null,
-   "status": "closed",
-   "url": "https://academicjobsonline.org/ajo/jobs/27103",
-   "sources": [
-    "Web search (pi: Jelena Klinovaja)",
-    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
-    "Web search (topic: Non-Hermitian physics & open quantum systems)",
-    "Web search (topic: Theoretical & computational condensed matter (broad))",
-    "Web search (topic: Theory of quantum devices & qubits)",
-    "Web search (topic: Topological superconductivity & Majorana modes)"
-   ],
-   "fellowship_id": null,
-   "first_seen": "2026-11-10",
-   "last_seen": "2026-12-31",
-   "notified_status": "rolling",
-   "notified_on": "2026-11-10"
   },
   {
    "id": "92ff48125587",
@@ -792,7 +844,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwf-esprit",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -869,7 +921,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "humboldt-rf",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": "rolling",
    "notified_on": "2026-11-15"
   },
@@ -934,7 +986,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "martin-escudero-abroad",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -999,73 +1051,8 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-ef",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": "upcoming",
-   "notified_on": "2026-11-05"
-  },
-  {
-   "id": "fellowship-ramon-areces-abroad",
-   "kind": "fellowship",
-   "title": "Fundación Ramón Areces — Postdoctoral grants abroad (Life & Matter Sciences)",
-   "institution": "Fundación Ramón Areces",
-   "country": "Outside Spain",
-   "location": null,
-   "pi": null,
-   "matched_pis": [
-    "Karsten Flensberg",
-    "Fabian Hassler",
-    "Piet Brouwer",
-    "Felix von Oppen",
-    "Bernard van Heck",
-    "Michael Wimmer",
-    "Anton Akhmerov",
-    "Annica Black-Schaffer",
-    "Michele Burrello",
-    "Titus Neupert",
-    "Pascal Simon",
-    "Martin Leijnse",
-    "Bruno Amorim",
-    "Jelena Klinovaja"
-   ],
-   "pi_notes": {
-    "Karsten Flensberg": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Fabian Hassler": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Piet Brouwer": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Felix von Oppen": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Bernard van Heck": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Michael Wimmer": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Anton Akhmerov": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Annica Black-Schaffer": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Michele Burrello": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Titus Neupert": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Pascal Simon": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Martin Leijnse": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Bruno Amorim": "✓ eligible — The foreign host PI provides an acceptance letter.",
-    "Jelena Klinovaja": "✓ eligible — The foreign host PI provides an acceptance letter."
-   },
-   "topics": [],
-   "relevance": 95,
-   "relevance_reason": "Could be hosted by Karsten Flensberg, Fabian Hassler, Piet Brouwer, Felix von Oppen… from your PI list.",
-   "summary": "Status: closed now, next call expected soon. The latest round I found was the XXXVIII call for 2026-27, published in the BOE on 2026-01-21 with applications open until 2026-02-23. It is now finished. I found no announcement yet for a XXXIX call for 2027-28. Based on the 2025 and 2026 rounds (BOE notices in late January, deadlines in late February), I estimate it will open around late January 2027 and close around late February 2027. These dates are estimates.\n\nThe grant pays €2,800 net per month for 1 year, renewable for a second year if the Scientific Council approves. It also covers one economy round-trip flight per year, booked through the Foundation's travel agency, plus travel and medical insurance. The grant runs from 1 October to 30 September. Physics & Mathematics is one of the eligible areas. Shortlisted candidates have an online interview, and awards are announced in May.\n\nEligibility for Carlos: he meets the nationality rule because he is Spanish. However, applicants must already hold the PhD when they apply, and his defence is expected in March 2027, after the estimated deadline. So he probably can't apply in the 2027 round unless he defends earlier. The 2028 round (expected Jan–Feb 2028, for a start in October 2028) looks realistic. In that round he would also be within the preferred window of a PhD from the last ~4 years.\n\nHe must not have completed a stay abroad of one year or more before the cut-off date. His 2025 visit to Copenhagen should be fine if it was shorter than a year. Hosts such as Flensberg in Copenhagen or Wimmer and Akhmerov at TU Delft would work.",
-   "eligibility": "Spanish nationality required. Applicants must hold a PhD from a Spanish or foreign university at the time of applying, dated by thesis defence. Recent doctors get priority; the 2026 call favoured PhDs from 2022–2026. This must be a first long postdoc stay abroad: anyone who completed a stay abroad of 1 year or more by the cut-off (30 June of the call year) is excluded. Applicants need excellent English or the host country's language, and cannot hold another grant for the same studies. Eligible areas include Physics & Mathematics, Biomedicine, Chemistry and Biosphere Preservation.",
-   "duration": "1 year (1 October – 30 September), extendable by a second year on request with a favourable report from the Foundation's Scientific Council.",
-   "salary": "€2,800 net per month, the same amount for all destinations. Also covers one round-trip economy flight per academic year booked through the Foundation's travel agency, plus travel and medical insurance. The host must not charge bench fees.",
-   "start_date": null,
-   "call_opens": "2027-01",
-   "deadline": "2027-02",
-   "rolling": false,
-   "dates_estimated": true,
-   "dates_checked": "2026-12-24T12:43:19+00:00",
-   "status": "open",
-   "url": "https://www.fundacionareces.es/",
-   "sources": [
-    "fellowship catalog",
-    "web check"
-   ],
-   "fellowship_id": "ramon-areces-abroad",
-   "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
-   "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
   {
@@ -1205,7 +1192,7 @@ window.POSTDOC_DATA = {
    "duration": "12-24 months (European Fellowship)",
    "salary": "EU living allowance plus mobility, research and family allowances (MSCA rates)",
    "start_date": null,
-   "call_opens": "2027-04-07",
+   "call_opens": "2027-04",
    "deadline": "2027-09-08",
    "rolling": false,
    "dates_estimated": false,
@@ -1227,7 +1214,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": "upcoming",
    "notified_on": "2026-11-05"
   },
@@ -1380,7 +1367,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "nwo-veni",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": "unknown",
    "notified_on": "2026-11-05"
   },
@@ -1626,7 +1613,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "banting",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1661,42 +1648,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "fwo-junior-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
-   "notified_status": null,
-   "notified_on": null
-  },
-  {
-   "id": "fellowship-leverhulme-ecf",
-   "kind": "fellowship",
-   "title": "Leverhulme Early Career Fellowships",
-   "institution": "Leverhulme Trust",
-   "country": "United Kingdom",
-   "location": null,
-   "pi": null,
-   "matched_pis": [],
-   "pi_notes": {},
-   "topics": [],
-   "relevance": 30,
-   "relevance_reason": "None of your listed PIs is in an eligible host country/institution.",
-   "summary": "The 2027 round of the Leverhulme Early Career Fellowships is not open yet. Several UK universities say the Leverhulme online form opens on 1 January 2027 and closes at 4pm on 18 February 2027. Fellowships last 3 years, must start between 1 September 2027 and 1 May 2028, and outcomes come from mid-May 2027. Most hosts run internal selection rounds that close in autumn 2026, and many of these have already passed. I could not open the official Leverhulme page (it returned an error), so these dates come from the universities' own pages. The candidate appears NOT eligible as things stand: applicants without a UK degree must have held a UK academic post that started at least 4 months before the deadline. He has a Spanish PhD and no UK post. His thesis would also have to be submitted for examination by the deadline, and his expected PhD date is March 2027. He could only become eligible in a later round, for example if he takes up a UK postdoc first, as long as he has not had 3 or more years of postdoc posts by then.",
-   "eligibility": "Thesis submitted for examination no more than 4 years before the deadline (for 2027: on or after 18 Feb 2023 and by 18 Feb 2027; career breaks can extend this), and the doctorate must be held by the time the fellowship starts. You must hold a degree from a UK university. If you do not, you must hold a UK academic post that began at least 4 months before the deadline (for 2027 this means the post must have started by October 2026). Not eligible: anyone who has held a permanent full-time academic post, or postdoc posts adding up to 3 or more years. Applicants who have not moved institution since their undergraduate studies are normally expected to choose a new host. All subjects are eligible except clinical medicine.",
-   "duration": "3 years, full-time, not renewable (start between 1 Sep 2027 and 1 May 2028)",
-   "salary": "Leverhulme pays 100% of salary in Year 1, up to £56,000, and 50% in Years 2 and 3, up to £28,000 a year. The host institution must pay the other 50% in Years 2 and 3, plus any salary above £56,000, and this match cannot come from UKRI or other public funds. Research expenses are also available; the amount was not confirmed on the pages I could read.",
-   "start_date": null,
-   "call_opens": "2027-01-01",
-   "deadline": "2027-02-18",
-   "rolling": false,
-   "dates_estimated": false,
-   "dates_checked": "2026-11-29T14:29:50+00:00",
-   "status": "open",
-   "url": "https://www.leverhulme.ac.uk/early-career-fellowships",
-   "sources": [
-    "fellowship catalog",
-    "web check"
-   ],
-   "fellowship_id": "leverhulme-ecf",
-   "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1731,7 +1683,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "miller-berkeley",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1766,7 +1718,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "msca-pf-gf",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1801,7 +1753,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "newton-international",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1836,7 +1788,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "pappalardo-mit",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1871,7 +1823,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "research-council-finland-postdoc",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1908,7 +1860,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-incoming",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1945,7 +1897,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "la-caixa-junior-leader-retaining",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -1983,7 +1935,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "snsf-ambizione",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -2553,7 +2505,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": "juan-de-la-cierva",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -2690,6 +2642,54 @@ window.POSTDOC_DATA = {
    "notified_on": "2026-11-07"
   },
   {
+   "id": "84077a795644",
+   "kind": "fellowship",
+   "title": "NCCR SPIN Postdoctoral Fellowship",
+   "institution": "University of Basel, NCCR SPIN, Department of Physics",
+   "country": "Switzerland",
+   "location": "Basel",
+   "pi": "Jelena Klinovaja",
+   "matched_pis": [
+    "Jelena Klinovaja"
+   ],
+   "pi_notes": {
+    "Jelena Klinovaja": "★ PI of this offer"
+   },
+   "topics": [
+    "Hybrid semiconductor–superconductor nanostructures",
+    "Theoretical & computational condensed matter (broad)",
+    "Theory of quantum devices & qubits",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 85,
+   "relevance_reason": "This is a prestigious independent fellowship led by your listed PI's centre, with topological systems in scope, though the centre prefers spin-qubit projects and the dates in the posting contradict each other.",
+   "summary": "Independent three-year postdoctoral fellowship at the University of Basel within NCCR SPIN, co-directed by Jelena Klinovaja and Daniel Loss. The fellow sets their own research direction in quantum computing and simulation (preferably spin-based), complex quantum systems, topological systems or quantum materials, working with NCCR SPIN groups. You apply on AcademicJobsOnline with a cover letter, CV, a research statement of up to 2 pages, a publication list and two reference letters. The listing was last updated 2026-11-20 and its deadline is 2026-12-31 at 23:59. It also says applications are assessed until the positions are filled, which suggests it may be re-advertised.",
+   "eligibility": "Recent PhD in theoretical physics or a related area. Selection is based on early-career excellence and on the quality of a proposed project in NCCR SPIN target areas (spin qubits preferred; complex quantum systems, topological systems and quantum materials also count).",
+   "duration": "3 years",
+   "salary": null,
+   "start_date": null,
+   "call_opens": "2026-01-15",
+   "deadline": "2026-12-31",
+   "rolling": true,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "closed",
+   "url": "https://academicjobsonline.org/ajo/jobs/27103",
+   "sources": [
+    "Web search (pi: Jelena Klinovaja)",
+    "Web search (topic: Hybrid semiconductor–superconductor nanostructures)",
+    "Web search (topic: Non-Hermitian physics & open quantum systems)",
+    "Web search (topic: Theoretical & computational condensed matter (broad))",
+    "Web search (topic: Theory of quantum devices & qubits)",
+    "Web search (topic: Topological superconductivity & Majorana modes)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2026-11-10",
+   "last_seen": "2026-12-31",
+   "notified_status": "rolling",
+   "notified_on": "2026-11-10"
+  },
+  {
    "id": "53db7a097f28",
    "kind": "position",
    "title": "CMTC Postdoctoral Position (Condensed Matter Theory Center), incl. Janet Lynn Das Sarma Prize Postdoctoral Position",
@@ -2771,7 +2771,7 @@ window.POSTDOC_DATA = {
    ],
    "fellowship_id": null,
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-22",
+   "last_seen": "2027-01-02",
    "notified_status": null,
    "notified_on": null
   },
@@ -3316,6 +3316,79 @@ window.POSTDOC_DATA = {
    "last_seen": "2026-11-04",
    "notified_status": null,
    "notified_on": null
+  },
+  {
+   "id": "dd04e97d60e4",
+   "kind": "position",
+   "title": "CMSP Postdoctoral Position 2027 (Condensed Matter and Statistical Physics)",
+   "institution": "The Abdus Salam International Centre for Theoretical Physics (ICTP), Condensed Matter and Statistical Physics section",
+   "country": "Italy",
+   "location": "Trieste",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)"
+   ],
+   "relevance": 62,
+   "relevance_reason": "A respected, broad theory centre in one of your preferred countries and a realistic application, but it is not specifically about hybrid or topological superconductivity.",
+   "summary": "ICTP's yearly general call for postdocs in its Condensed Matter and Statistical Physics section. The appointment is for 2 years and can be extended by 1 more. Applications go through ICTP's online system, and the deadline is 28 Feb 2027. The index page did not give the start date, salary or eligibility, so check the posting itself.",
+   "eligibility": null,
+   "duration": "2 years initially (+1 year extension possible)",
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2027-02-28",
+   "rolling": false,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "open",
+   "url": "https://www.ictp.it/opportunity/cmsp-postdoctoral-position-2027",
+   "sources": [
+    "Web search (topic: Theoretical & computational condensed matter (broad))"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "notified_status": null,
+   "notified_on": null
+  },
+  {
+   "id": "17fba10daa55",
+   "kind": "fellowship",
+   "title": "HER (Hosting Excellent Researchers) initiative – open call",
+   "institution": "Donostia International Physics Center (DIPC)",
+   "country": "Spain",
+   "location": "San Sebastián, Spain",
+   "pi": null,
+   "matched_pis": [],
+   "pi_notes": {},
+   "topics": [
+    "Theoretical & computational condensed matter (broad)",
+    "Topological superconductivity & Majorana modes"
+   ],
+   "relevance": 45,
+   "relevance_reason": "A possible route to hosting for a Spanish condensed-matter theorist at a strong theory centre, but its conditions are unverified, it may not be at postdoc level, and it doesn't add international mobility.",
+   "summary": "DIPC's open call for hosting researchers, listed on its careers page as an 'Other Research position' with a deadline of 2027-12-31. I could not check the exact conditions (whether it is for postdocs, or for researchers seeking external fellowships such as MSCA or Marie Curie-type grants hosted at DIPC). DIPC has theory groups working on topology and superconductivity. Read the call page for eligibility and how to apply.",
+   "eligibility": null,
+   "duration": null,
+   "salary": null,
+   "start_date": null,
+   "call_opens": null,
+   "deadline": "2027-12-31",
+   "rolling": true,
+   "dates_estimated": false,
+   "dates_checked": null,
+   "status": "rolling",
+   "url": "https://dipc.ehu.eus/en/dipc/join-us/her-hosting-excellent-researchers-initiative-open-call",
+   "sources": [
+    "Web search (topic: Topological superconductivity & Majorana modes)"
+   ],
+   "fellowship_id": null,
+   "first_seen": "2027-01-02",
+   "last_seen": "2027-01-02",
+   "notified_status": null,
+   "notified_on": null
   }
  ],
  "pis": [
@@ -3325,7 +3398,7 @@ window.POSTDOC_DATA = {
    "country": "Denmark",
    "website": "https://nbi.ku.dk/english/research/condensed-matter-physics/condensed-matter-theory/",
    "priority": "high",
-   "last_searched": "2026-12-29T13:45:49+00:00"
+   "last_searched": "2027-01-02T12:27:52+00:00"
   },
   {
    "name": "Fabian Hassler",
@@ -3435,7 +3508,7 @@ window.POSTDOC_DATA = {
  "topics": [
   {
    "name": "Topological superconductivity & Majorana modes",
-   "last_searched": "2026-12-26T11:52:37+00:00"
+   "last_searched": "2027-01-02T12:30:16+00:00"
   },
   {
    "name": "Hybrid semiconductor–superconductor nanostructures",
@@ -3451,7 +3524,7 @@ window.POSTDOC_DATA = {
   },
   {
    "name": "Theoretical & computational condensed matter (broad)",
-   "last_searched": "2026-12-21T13:18:11+00:00"
+   "last_searched": "2027-01-02T12:29:05+00:00"
   },
   {
    "name": "Theory of quantum devices & qubits",
@@ -3459,21 +3532,6 @@ window.POSTDOC_DATA = {
   }
  ],
  "runs": [
-  {
-   "date": "2026-11-04T22:39:47+00:00",
-   "ai_enabled": false,
-   "raw_items": 0,
-   "candidates": 0,
-   "triaged": 0,
-   "lab_pages_changed": 0,
-   "search_tasks": [],
-   "fellowship_checks": [],
-   "new_positions": 0,
-   "emailed": 0,
-   "errors": [],
-   "dropped_location": 0,
-   "open_total": 19
-  },
   {
    "date": "2026-11-04T22:49:51+00:00",
    "ai_enabled": true,
@@ -6698,6 +6756,63 @@ window.POSTDOC_DATA = {
     "backend": "claude-code"
    },
    "open_total": 36
+  },
+  {
+   "date": "2027-01-02T12:25:00+00:00",
+   "ai_enabled": true,
+   "raw_items": 160,
+   "candidates": 0,
+   "triaged": 0,
+   "lab_pages_changed": 0,
+   "search_tasks": [
+    {
+     "task": "pi:Karsten Flensberg",
+     "found": 1,
+     "notes": "Karsten Flensberg's group at the Niels Bohr Institute has no open postdoc post right now, so the one realistic route is an MSCA Postdoctoral Fellowship with him as host.\n\n**What I checked (2027-01-02):**\n- **University of Copenhagen jobs portal, filtered for NBI:** the only vacancy is a fixed-term…"
+    },
+    {
+     "task": "topic:Theoretical & computational condensed matter (broad)",
+     "found": 2,
+     "notes": "I found two opportunities worth your time, but neither is a strong match.\n\n1. **ICTP Trieste, Italy (relevance 62):** a broad condensed-matter theory postdoc call, open until 28 Feb 2027. It is the only one here that is clearly still open. It runs 2 years, with a possible third.\n2. **TUM Munich, Ge…"
+    },
+    {
+     "task": "topic:Topological superconductivity & Majorana modes",
+     "found": 2,
+     "notes": "I found almost no new postdoc openings in topological superconductivity or Majorana physics that are open now. I used all 5 searches and 4 fetches; two fetches failed (the Jyväskylä job ad returned 403, the NBI vacancies page 404).\n\n**What I found:**\n- **MSCA Postdoctoral Fellowships 2027 (score 78…"
+    }
+   ],
+   "fellowship_checks": [
+    {
+     "id": "dfg-walter-benjamin",
+     "status": "rolling",
+     "deadline": null
+    }
+   ],
+   "new_positions": 1,
+   "emailed": 0,
+   "errors": [
+    "https://jobrxiv.org/?feed=job_feed: HTTP 403",
+    "https://www.roma1.infn.it/~vanheckb/: HTTPSConnectionPool(host='www.roma1.infn.it', port=443): Max retries exceeded with url: /~vanheckb/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF…",
+    "https://www.tudelft.nl/staff/m.t.wimmer: HTTP 403",
+    "https://www.physik.uzh.ch/en/groups/neupert.html: HTTPSConnectionPool(host='www.physik.uzh.ch', port=443): Max retries exceeded with url: /en/groups/neupert.html (Caused by ConnectTimeoutError(<HTTPS…",
+    "https://www.ftf.lth.se/research/faculty-by-name/martin-leijnse/: HTTP 404",
+    "https://www.quantumtheory.unibas.ch/people/klinovaja/#: HTTPSConnectionPool(host='www.quantumtheory.unibas.ch', port=443): Max retries exceeded with url: /people/klinovaja/ (Caused by ConnectTimeoutE…"
+   ],
+   "ai_backend": "claude-code",
+   "dropped_location": 0,
+   "ai": {
+    "requests": 4,
+    "input_tokens": 52,
+    "output_tokens": 12536,
+    "cache_read_tokens": 248751,
+    "cache_write_tokens": 50736,
+    "web_searches": 16,
+    "web_fetches": 0,
+    "cost_usd": 0.9124,
+    "refusals": 0,
+    "backend": "claude-code"
+   },
+   "open_total": 38
   }
  ]
 };
